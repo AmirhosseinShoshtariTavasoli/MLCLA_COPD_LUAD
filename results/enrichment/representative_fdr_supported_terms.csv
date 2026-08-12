@@ -1,0 +1,12 @@
+theme,resource,term,overlap,FDR,contributing_genes
+Adhesion / junction organization,GO_Cellular_Component,Cell-Substrate Junction (GO:0030055),22/252,9.179e-07,GSN;TNS1;RPL12;RPL18;YWHAZ;RPS14;RNASE1;PPIB;RPL7A;ITGB1;RRAS;LMO7;NPM1;CAV2;DDR2;CAPN2;CAV1;HSP90B1;AHNAK;ITGB2;RPL38;ANXA5
+Adhesion / junction organization,GO_Cellular_Component,Focal Adhesion (GO:0005925),22/249,9.179e-07,GSN;TNS1;RPL12;RPL18;YWHAZ;RPS14;RNASE1;PPIB;RPL7A;ITGB1;RRAS;LMO7;NPM1;CAV2;DDR2;CAPN2;CAV1;HSP90B1;AHNAK;ITGB2;RPL38;ANXA5
+Apoptotic regulation,GO_Biological_Process,Positive Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001244),6/19,0.00269,PMAIP1;SOD1;CAV1;BOK;CLU;S100A9
+Cellular stress response,Reactome,Cellular Responses To Stress R-HSA-2262752,21/356,0.00487,LMNB1;PRDX2;SYVN1;NCF4;CDKN1A;RPL12;RPL18;TXNIP;RPS14;RPL7A;RPL14;GSTP1;RPSA;TALDO1;HSP90B1;UBE2S;PSMD4;COX6B1;SOD1;RPL38;RPL35
+ROBO / guidance signaling,Reactome,Signaling By ROBO Receptors R-HSA-376176,12/133,0.00487,CXCL12;RPS14;PSMD4;RPL14;RNASE1;SLIT2;RPSA;RPL7A;RPL38;RPL35;RPL12;RPL18
+Cytoskeletal organization,GO_Cellular_Component,Actin Cytoskeleton (GO:0015629),12/180,0.00565,CLIC4;GSN;SYNPO;RNASE1;DDR2;AHNAK;CAPN2;CORO1A;LAD1;TPM1;PDLIM5;BAIAP2
+Translation / ribosomal machinery,WikiPathways_Human,Cytoplasmic Ribosomal Proteins WP477,9/75,0.00773,RPL10;RPS14;RPL14;RPSA;RPL7A;RPL38;RPL35;RPL12;RPL18
+Immune / inflammatory signaling,Reactome,Interleukin-12 Signaling R-HSA-9020591,5/25,0.00886,ANXA2;LMNB1;SOD1;TALDO1;S100A9
+Immune / inflammatory signaling,KEGG_Human,Intestinal immune network for IgA production,5/24,0.00896,HLA-DQB1;CD86;HLA-DOA;CD40;CXCL12
+Adhesion / junction organization,KEGG_Human,Cell adhesion molecules,8/81,0.0107,HLA-DQB1;CD86;PTPRF;HLA-DOA;CD40;ITGB2;ESAM;ITGB1
+Immune / inflammatory signaling,KEGG_Human,Phagosome,8/88,0.0154,HLA-DQB1;HLA-DOA;TUBA1C;CORO1A;ITGB2;NCF4;ITGB1;LAMP1

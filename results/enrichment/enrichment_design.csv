@@ -1,0 +1,17 @@
+item,value
+foreground_set,150 genuine three-layer shared genes
+foreground_source,results/selected_mlcla_outputs/genuine_three_layer_shared_genes_150.csv
+preferred_background,7084 gene-like identifiers represented in the harmonized network
+enrichment_engine,GSEApy / Enrichr
+GO_Biological_Process,GO_Biological_Process_2025
+GO_Molecular_Function,GO_Molecular_Function_2025
+GO_Cellular_Component,GO_Cellular_Component_2025
+KEGG,KEGG_2021_Human
+Reactome,Reactome_2022
+WikiPathways,WikiPathways_2024_Human
+significance_criterion,Adjusted P-value (FDR) < 0.05
+FDR_significant_annotations,78
+community_level_enrichment,Not carried forward in final harmonized analysis
+historical_miRNA_target_set_enrichment,Not carried forward in final harmonized analysis
+cross_method_biological_enrichment_scoring,Not carried forward in final harmonized analysis
+interpretation_rule,Overlapping database annotations are treated as convergent themes rather than independent discoveries

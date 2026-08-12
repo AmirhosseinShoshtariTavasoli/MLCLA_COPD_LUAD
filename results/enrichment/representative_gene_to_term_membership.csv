@@ -1,0 +1,131 @@
+gene,representative_enriched_term,resource,term_FDR
+GSN,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+TNS1,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+RPL12,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+RPL18,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+YWHAZ,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+RPS14,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+RNASE1,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+PPIB,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+RPL7A,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+ITGB1,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+RRAS,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+LMO7,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+NPM1,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+CAV2,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+DDR2,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+CAPN2,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+CAV1,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+HSP90B1,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+AHNAK,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+ITGB2,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+RPL38,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+ANXA5,Cell-Substrate Junction (GO:0030055),GO_Cellular_Component,9.179e-07
+GSN,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+TNS1,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+RPL12,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+RPL18,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+YWHAZ,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+RPS14,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+RNASE1,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+PPIB,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+RPL7A,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+ITGB1,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+RRAS,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+LMO7,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+NPM1,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+CAV2,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+DDR2,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+CAPN2,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+CAV1,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+HSP90B1,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+AHNAK,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+ITGB2,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+RPL38,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+ANXA5,Focal Adhesion (GO:0005925),GO_Cellular_Component,9.179e-07
+PMAIP1,Positive Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001244),GO_Biological_Process,0.00269
+SOD1,Positive Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001244),GO_Biological_Process,0.00269
+CAV1,Positive Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001244),GO_Biological_Process,0.00269
+BOK,Positive Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001244),GO_Biological_Process,0.00269
+CLU,Positive Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001244),GO_Biological_Process,0.00269
+S100A9,Positive Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001244),GO_Biological_Process,0.00269
+LMNB1,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+PRDX2,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+SYVN1,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+NCF4,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+CDKN1A,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+RPL12,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+RPL18,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+TXNIP,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+RPS14,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+RPL7A,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+RPL14,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+GSTP1,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+RPSA,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+TALDO1,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+HSP90B1,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+UBE2S,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+PSMD4,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+COX6B1,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+SOD1,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+RPL38,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+RPL35,Cellular Responses To Stress R-HSA-2262752,Reactome,0.00487
+CXCL12,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RPS14,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+PSMD4,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RPL14,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RNASE1,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+SLIT2,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RPSA,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RPL7A,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RPL38,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RPL35,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RPL12,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+RPL18,Signaling By ROBO Receptors R-HSA-376176,Reactome,0.00487
+CLIC4,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+GSN,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+SYNPO,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+RNASE1,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+DDR2,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+AHNAK,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+CAPN2,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+CORO1A,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+LAD1,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+TPM1,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+PDLIM5,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+BAIAP2,Actin Cytoskeleton (GO:0015629),GO_Cellular_Component,0.00565
+RPL10,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+RPS14,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+RPL14,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+RPSA,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+RPL7A,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+RPL38,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+RPL35,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+RPL12,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+RPL18,Cytoplasmic Ribosomal Proteins WP477,WikiPathways_Human,0.00773
+ANXA2,Interleukin-12 Signaling R-HSA-9020591,Reactome,0.00886
+LMNB1,Interleukin-12 Signaling R-HSA-9020591,Reactome,0.00886
+SOD1,Interleukin-12 Signaling R-HSA-9020591,Reactome,0.00886
+TALDO1,Interleukin-12 Signaling R-HSA-9020591,Reactome,0.00886
+S100A9,Interleukin-12 Signaling R-HSA-9020591,Reactome,0.00886
+HLA-DQB1,Intestinal immune network for IgA production,KEGG_Human,0.00896
+CD86,Intestinal immune network for IgA production,KEGG_Human,0.00896
+HLA-DOA,Intestinal immune network for IgA production,KEGG_Human,0.00896
+CD40,Intestinal immune network for IgA production,KEGG_Human,0.00896
+CXCL12,Intestinal immune network for IgA production,KEGG_Human,0.00896
+HLA-DQB1,Cell adhesion molecules,KEGG_Human,0.0107
+CD86,Cell adhesion molecules,KEGG_Human,0.0107
+PTPRF,Cell adhesion molecules,KEGG_Human,0.0107
+HLA-DOA,Cell adhesion molecules,KEGG_Human,0.0107
+CD40,Cell adhesion molecules,KEGG_Human,0.0107
+ITGB2,Cell adhesion molecules,KEGG_Human,0.0107
+ESAM,Cell adhesion molecules,KEGG_Human,0.0107
+ITGB1,Cell adhesion molecules,KEGG_Human,0.0107
+HLA-DQB1,Phagosome,KEGG_Human,0.0154
+HLA-DOA,Phagosome,KEGG_Human,0.0154
+TUBA1C,Phagosome,KEGG_Human,0.0154
+CORO1A,Phagosome,KEGG_Human,0.0154
+ITGB2,Phagosome,KEGG_Human,0.0154
+NCF4,Phagosome,KEGG_Human,0.0154
+ITGB1,Phagosome,KEGG_Human,0.0154
+LAMP1,Phagosome,KEGG_Human,0.0154
