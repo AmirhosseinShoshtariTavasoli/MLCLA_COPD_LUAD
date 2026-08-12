@@ -1,0 +1,62 @@
+{
+  "ConnectedComponents_assignments.csv": {
+    "sha256": "fbdf492892666f774e27c6b0685785af83e4af87d764e2ea935beb3a980d49f8",
+    "bytes": 598147
+  },
+  "GreedyModularity_assignments.csv": {
+    "sha256": "46fb4d55f58b86ba99752e34964bb3090238a680f52e1d9e346701a002ac1ed5",
+    "bytes": 569509
+  },
+  "LabelPropagation_assignments.csv": {
+    "sha256": "bbdd4bc2a7a60223fc213f6ccfaef15fb21ca14c60e4321134c8caaaf7ea2494",
+    "bytes": 569509
+  },
+  "Leiden_assignments.csv": {
+    "sha256": "09a52b7db3ea4dc8e7c9ef068cfdd1ddc80b53a53715568498a8d1592f784f24",
+    "bytes": 474049
+  },
+  "Louvain_assignments.csv": {
+    "sha256": "ea02d5d41bc2fb1c7608996304d77d8b7d5e4e8eca16b028f2302e7890332cf4",
+    "bytes": 483595
+  },
+  "MLCLA_assignments.csv": {
+    "sha256": "30456c3f273f75e84778f3effa3f3039ac8970c6b55f63e9d49935e7498dd0f0",
+    "bytes": 517419
+  },
+  "README.md": {
+    "sha256": "be72a14ab408857a043321f7049819c9295d245f6560c3629bd518a03fce1954",
+    "bytes": 3681
+  },
+  "assignment_file_validation.csv": {
+    "sha256": "50b2061dab00ee55deae63f379bb3be68ef5227598c18e9fd4ac631a00019715",
+    "bytes": 709
+  },
+  "benchmark_configuration.csv": {
+    "sha256": "2fa78608f4e83002241d961a0ef93e0fdecd48772b81baa158f3b1914385add1",
+    "bytes": 942
+  },
+  "benchmark_provenance.json": {
+    "sha256": "735edea150443038570999e88414ef947e1d995851e8ac7356d01e8bc87bd806",
+    "bytes": 902
+  },
+  "community_detail.csv": {
+    "sha256": "c346e4f7865fb531a44736bb486bec133f793bf2406109ab3a66b054917c9c93",
+    "bytes": 114016
+  },
+  "genuine_three_layer_shared_genes_150.csv": {
+    "sha256": "97066d99cad00f46403cf891bc8e6a57ed60f4d259681e0badf467463ea0e149",
+    "bytes": 931
+  },
+  "qualifying_communities.csv": {
+    "sha256": "3b8e17140ccaed5597b7870cc3f8dc914f6e472ceb4dee3b4d3b32f63826bab1",
+    "bytes": 1541
+  },
+  "shared_gene_alignment_detail.csv": {
+    "sha256": "0b515cf679b26ff89f5f16a096e30841f9ea435e3616bcd200f3c6ef1de4f1f2",
+    "bytes": 74330
+  },
+  "structural_benchmark_summary.csv": {
+    "sha256": "4c848136f2f20b59ed9129e07f0131eaa4dfe97ef378fb74e11211c6e1b22bc9",
+    "bytes": 1375
+  }
+}

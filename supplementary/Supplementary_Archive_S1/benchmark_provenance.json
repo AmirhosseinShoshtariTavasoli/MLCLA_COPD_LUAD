@@ -1,0 +1,17 @@
+{
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "networkx": "3.4.2",
+  "pandas": "2.2.2",
+  "numpy": "1.26.4",
+  "igraph": "0.11.5",
+  "leidenalg": "installed",
+  "source_network_sha256": "bdc73ad737cb8051919bc089054f5378e74bb25acff8a2475783a4c7ebb16a08",
+  "source_frozen_shared_gene_file_sha256": "98a664e07cfef305cddf66dfff56e3edda198fa3cd49c19c1bb775cc1fbd1a78",
+  "source_mlcla_assignment_sha256": "30456c3f273f75e84778f3effa3f3039ac8970c6b55f63e9d49935e7498dd0f0",
+  "seed": 42,
+  "louvain_resolution": 1.0,
+  "minimum_shared_genes": 5,
+  "network_weighting": "unweighted; all executable weights are 1.0",
+  "note": "Assignment node labels are preserved verbatim from the benchmark execution. Community labels are method-specific identifiers and should not be interpreted as biological annotations."
+}

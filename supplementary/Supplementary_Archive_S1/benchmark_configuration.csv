@@ -1,0 +1,16 @@
+parameter,value
+analysis,Structural community-detection benchmark
+node_layer_objects,9546
+total_supra_network_edges,187672
+unique_intralayer_edges,185353
+pairwise_interlayer_identity_links,2319
+frozen_genuine_three_layer_genes,150
+network_weighting,Unweighted; every executable edge weight = 1.0
+minimum_shared_genes_for_qualifying_community,5
+qualifying_community_rule,Community spans all three biological layers and contains at least 5 genes from the frozen 150-gene set
+strict_alignment_rule,"The COPD, cross-regulatory, and LUAD copies of a frozen shared gene are assigned to the same community"
+seed_for_stochastic_baselines,42
+louvain_resolution,1.0
+source_network_sha256,bdc73ad737cb8051919bc089054f5378e74bb25acff8a2475783a4c7ebb16a08
+source_frozen_shared_gene_file_sha256,98a664e07cfef305cddf66dfff56e3edda198fa3cd49c19c1bb775cc1fbd1a78
+source_mlcla_assignment_sha256,30456c3f273f75e84778f3effa3f3039ac8970c6b55f63e9d49935e7498dd0f0

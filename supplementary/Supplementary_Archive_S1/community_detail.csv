@@ -1,0 +1,1665 @@
+method,community,size,layers_n,layers,genuine_shared_all3_inside_n,genuine_shared_all3_inside,qualifies_all3_plus_ge5_shared
+MLCLA,BASE::GTF3C5,1244,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::TWISTNB,1631,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::E2F4,527,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::GAPDH,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::MAPK14,43,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::JMJD6,451,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CAV1,146,2,COPD_mRNA;LUAD_mRNA,0,,False
+MLCLA,BASE::PPP1R7,363,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::AKTIP,47,1,COPD_mRNA,0,,False
+MLCLA,BASE::COX5A,4,1,COPD_mRNA,0,,False
+MLCLA,BASE::TPM2,5,1,COPD_mRNA,0,,False
+MLCLA,BASE::PRMT2,71,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::NRSN2,135,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_NUP85,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_ADARB2,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_USP3,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_VN1R3,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::EDARADD,8,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_ANKRD22,7,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_NPHP3,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_FADS6,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_ALG9,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::SLIRP,25,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_ANKRD13D,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::MTBP,7,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_MAP3K15,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_ANKRD52,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_COL1A2,259,2,COPD_mRNA;LUAD_mRNA,0,,False
+MLCLA,BASE::AOAH,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::SLCO2B1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::C16orf89,99,2,COPD_mRNA;LUAD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_WNT5A,5,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_ARSJ,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::NSFL1C,479,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::ITGB1,31,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_LOC103344931,4,1,COPD_mRNA,0,,False
+MLCLA,BASE::IL6,12,1,COPD_mRNA,0,,False
+MLCLA,BASE::ATOH8,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::ZIC2,6,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_CWH43,45,1,COPD_mRNA,0,,False
+MLCLA,BASE::STK32C,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_PLA2G2A,4,1,COPD_mRNA,0,,False
+MLCLA,BASE::CD86,24,1,COPD_mRNA,0,,False
+MLCLA,BASE::SORBS1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_PALMD,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_TSPAN2,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_SEL1L,4,1,COPD_mRNA,0,,False
+MLCLA,BASE::DUOX1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_CACNA2D3,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_SUN1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_NRIP2,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_SLC37A3,4,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_EXOSC10,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_CCDC144B,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::RPL18A,10,1,COPD_mRNA,0,,False
+MLCLA,BASE::GLIPR2,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::CCNA2,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_ZNF425,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::PSIP1,5,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_SETD4,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-1293,18,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::HRASLS5,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_CLDN9,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_CLP1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_GATAD1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_CNOT1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_LY86-AS1,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::MORF4L1,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::FSTL1,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::ZC3H14,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::IMPAD1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::CTDSPL,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_GSTM3,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_FBXO36,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_RPIA,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_CXCR2,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::ARHGAP9,129,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,CXCR6,False
+MLCLA,BASE::MYO1E,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_MICALCL,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::AK1,4,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_DCAF15,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_DFFB,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_DHCR24,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_RAB11FIP2,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_RGP1,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::TIMP3,10,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_MVK,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_EPB41L2,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::CALR,709,2,COPD_mRNA;LUAD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_KDM2B,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::HLA-DRB1,4,1,COPD_mRNA,0,,False
+MLCLA,BASE::UCHL5,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::FKBP10,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::ANKRD36B,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::MYO1G,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::CLIC4,100,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::FAM184A,4,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_WDCP,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_FANCG,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_SAE1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_FBXL19-AS1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_FCN2,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_KAT6B,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_FOXC1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_LNX2,4,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_GABARAPL3,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_GCAT,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_GPR32P1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::VWF,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::RPL3,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_GLYR1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::DDX47,4,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_GSTTP1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::GTF2H2C_2,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_HAT1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::SCRIB,17,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_SMU1,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::PWP1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::HIST1H2BO,4,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_HLA-J,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::SUMO3,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_HYLS1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::ZNF558,4,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_MPZL2,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::IRX5,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_MSI2,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::JADE1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_KLRF1,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::HNRNPD,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_LNPK,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_PAQR7,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_PIK3C3,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_LOC400655,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::PHKB,26,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_MAML2,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_SYNE4,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::SLC16A11,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_SERPINB5,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::NFKBID,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::NOTCH2,5,2,COPD_mRNA;LUAD_mRNA,0,,False
+MLCLA,BASE::TMC6,1,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_PCOLCE2,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_PARP9,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::CEP250,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_TNNI3,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_POLE,3,1,COPD_mRNA,0,,False
+MLCLA,BASE::RABL3,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_PLSCR3,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_PTK6,3,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_RFX5,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_AHSA2P,63,2,COPD_mRNA;LUAD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_RHOF,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::RPL28,2,1,COPD_mRNA,0,,False
+MLCLA,BASE::WRN,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-590-3p/mmu-miR-590-3p,8,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MTG1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_STOML1,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_CDH5,42,2,COPD_mRNA;LUAD_mRNA,0,,False
+MLCLA,BASE::UBC,2,1,COPD_mRNA,0,,False
+MLCLA,NODE::COPD mRNA-mRNA co-expression_ZNF624,1,1,COPD_mRNA,0,,False
+MLCLA,BASE::DNAI1,88,1,LUAD_mRNA,0,,False
+MLCLA,BASE::AOC3,37,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_LINC00942,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_KCNJ8,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_TPTEP1,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::AKR1C1,36,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ACHE,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::C3AR1,286,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ACTN1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ADGRB1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RP11-76C10.6,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_GJB3,8,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_VTN,3,1,LUAD_mRNA,0,,False
+MLCLA,BASE::FENDRR,15,1,LUAD_mRNA,0,,False
+MLCLA,BASE::AHNAK,5,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_PMM1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_JAM3,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ESM1,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ANKH,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_IGKV3-11,127,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_LINC00342,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::EPS8L3,17,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_CDCA8,151,1,LUAD_mRNA,0,,False
+MLCLA,BASE::RAPGEF5,4,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ANXA8L1,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RP11-469H8.6,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ARHGEF19,5,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SLC20A1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_CALCA,7,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SEZ6L2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_NOS3,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RN7SL4P,22,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RP11-284F21.10,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_BEX4,3,1,LUAD_mRNA,0,,False
+MLCLA,BASE::FKBP11,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_BHMT2,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::BLVRB,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_HERC5,23,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_C2CD4A,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_C4B,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_LHFPL3-AS2,4,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_IRX2,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::GRN,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RP11-747H7.3,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::CBR1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_DUOXA2,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_FCGBP,10,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_CCL2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_MCIDAS,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_FMO5,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_IL17RB,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RUNDC3A,5,1,LUAD_mRNA,0,,False
+MLCLA,BASE::OVGP1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_THPO,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_CKMT1A,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_KRT5,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_CLIC6,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::SCARA3,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RP11-116O18.1,4,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_COL4A4,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::COL4A5,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::MS4A2,4,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_KLK6,4,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_CRLF1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_CRNDE,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::GABRA3,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_NR4A1,11,1,LUAD_mRNA,0,,False
+MLCLA,BASE::FCGRT,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ZNF90,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ZNF43,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RASGRF1,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::DAAM2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_USP9Y,12,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_DOK4,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_DPP10-AS1,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::ITGAV,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SERPINB3,4,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_DUSP6,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_EFS,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ARHGAP11A,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_EGR2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ELMO3,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_STUM,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ERV3-1,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::ESAM,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_FADS2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_FAM83A,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_GRAMD1A,4,1,LUAD_mRNA,0,,False
+MLCLA,BASE::FBXO17,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_HSPA7,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_TFF2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_FEZF1-AS1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_FGA,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_FNIP2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_LINC00261,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_TTN,4,1,LUAD_mRNA,0,,False
+MLCLA,BASE::FXYD5,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_FZD10-AS1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_GATA2-AS1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_PGC,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_MACROH2A2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RPH3AL,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_GSDMC,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RPS15,9,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_H2BC4,8,1,LUAD_mRNA,0,,False
+MLCLA,BASE::HBA2,6,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_HEPACAM2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_HHIP,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_HNF1A-AS1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_XKRX,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_HOXB8,8,1,LUAD_mRNA,0,,False
+MLCLA,BASE::HOXC11,4,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_HSPA1B,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_IGHV3-64D,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SLC38A11,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_KCNA3,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::MALAT1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_KLK12,5,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_KRT16,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_TRIM29,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_REG4,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_KRT6A,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_KRT86,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_LGALS4,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_LGSN,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_LINC02257,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_PCSK1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_MYH14,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_LRATD2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SLC10A2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_MSLNL,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_MST1R,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_MT1E,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_MTCO1P40,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_MUC20,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_NAMPT,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::SLC9A3R2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_NR2F1-AS1,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::NSG2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_OAS3,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::OBSCN,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ORM2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_PCDHB2,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_PCDHB13,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::SGCE,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_PER1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_TNFRSF25,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::PLEKHH2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_PRDM16-DT,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_PRSS2,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::YEATS4,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RP13-726E6.5,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RPL18AP3,7,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RPL41P1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_RPL10P9,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SLC43A3,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::S100A9,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SAA2,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SOX21,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_SPRR2D,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_STEAP1,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_TNFSF10,3,1,LUAD_mRNA,0,,False
+MLCLA,BASE::TMEM158,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_TMEM176A,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ZDHHC11,3,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_WDR86,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_WFDC5,2,1,LUAD_mRNA,0,,False
+MLCLA,NODE::LUAD mRNA-mRNA co-expression_ZNF667,2,1,LUAD_mRNA,0,,False
+MLCLA,BASE::MTMR2,30,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::AATK,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::HNRNPA1L2,43,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::ZCCHC9,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MRFAP1L1,13,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::TMEM201,29,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-95,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-30b,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CCDC57,28,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::NUP107,8,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::RAD23B,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-7702,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::VWA3B,32,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_AF131215.2,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-148a/mmu-miR-148a,41,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_CREB3L3,17,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-206/mmu-miR-206/rno-miR-206,7,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::SDF2,27,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::NWD1,26,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::RIN2,9,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_SEPSECS,13,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::GPAT4,74,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::HIST1H2BF,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::ANAPC7,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::AQP4,26,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::HMGN5,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-383,9,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-192,14,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::ANXA2P3,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_FAT2,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MAEA,8,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-223/mmu-miR-223/rno-miR-223,10,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::PPP1R26,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::DSCC1,15,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-425/mmu-miR-425/rno-miR-425,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-324-5p/mmu-miR-324-5p/rno-miR-324-5p,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::SEC23A,10,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-548k,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_ASAP1-IT2,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::ASPHD1,5,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::PPIB,18,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-31/mmu-miR-31/rno-miR-31,5,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-621,5,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::GIT2,12,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_STX11,9,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CERS2,12,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-384,10,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MAN2A1,32,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_BLACAT1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MBD4,13,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-let-7i*/mmu-let-7i*/rno-let-7i*,8,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::C15orf48,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_MYPN,15,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-892b,5,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-519d,10,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-647,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-935,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-653,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CAPN10,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-380*,5,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::RASSF8,9,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::TNRC6B,1,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-25*,11,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CCR3,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-146a/mmu-miR-146a/rno-miR-146a,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::NOL9,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CD5,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::COMMD3,21,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-449b,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_TPH1,18,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CDK5RAP1,11,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::TEP1,23,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-518f,5,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CYP4V2,8,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-362-3p,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-1274b,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::CNTROB,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::PGK1,9,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-604,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MAGEA12,8,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-578,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-516a-2,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::HUWE1,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-1245,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::DES,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-378/mmu-miR-378/rno-miR-378,10,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::NDFIP1,5,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-1247,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-326/mmu-miR-326/rno-miR-326,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_DLGAP1-AS3,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MED8,10,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::DUSP2,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::EMC1,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_EXD2,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-615-3p/mmu-miR-615-3p,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-1825,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::FAM205A,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::FAM60A,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-576-3p,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_FOXO1,8,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-224,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::SNX4,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::SLC16A10,6,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-208a/mmu-miR-208a/rno-miR-208,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::GLUD2,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_GNGT1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-515-3p,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::GZF1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-675,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-144,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-497*,7,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-200a*/mmu-miR-200a*,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_HNRNPUL1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::HOXC10,13,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-196b,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-10a,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_IFNE,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-644,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_IGF2,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_IGKJ4,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_IL18RAP,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_IQSEC3,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_KRT15,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-769-3p,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::LEMD2,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_LINC00472,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_LOC401320,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::STRA13,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::RRAS,7,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MEG3,15,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_MEG8,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::MINK1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_MIR100HG,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_MIR137HG,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-193b,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-205,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-146a,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-9-1,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-99a,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::NCKAP1,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_NLRC4,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_MYOCD,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-5698,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_NUP58,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-589,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-92b*,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-92a/mmu-miR-92a/rno-miR-92a,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-1321,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::PKD1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::POTEKP,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-579,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-34a*,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-505*,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_PXMP2,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-525-5p,5,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_RP1-45C12.1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-138-1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_RP4-555D20.4,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::RPS14,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-220c,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::RTN1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::SARNP,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_SEMA6C,4,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-381/mmu-miR-381/rno-miR-381,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-584,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::SLC30A4,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_SLC4A8,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::ST6GAL1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_TAC3,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-639,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-18b,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-331-3p/mmu-miR-331-3p/rno-miR-331,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::TMCC1,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-182/mmu-miR-182/rno-miR-182,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_TP63,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-519e,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-497/mmu-miR-497/rno-miR-497,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-181b,3,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::UTRN,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-934,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-mir-3617,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-27b/mmu-miR-27b/rno-miR-27b,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-875-3p,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-1184,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-339-5p/mmu-miR-339-5p/rno-miR-339-5p,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-133a/mmu-miR-133a/rno-miR-133a,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::ZNF569,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,BASE::ZNF786,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_ZNF826P,2,1,miRNA_cross_edges_to_mRNA,0,,False
+MLCLA,NODE::miRNA (cross edges to mRNA)_hsa-miR-744/mmu-miR-744,1,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00000,2021,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00001,7,1,COPD_mRNA,0,,False
+Louvain,Louvain_00002,1089,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00003,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00004,1225,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00005,34,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00006,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00007,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00008,10,1,COPD_mRNA,0,,False
+Louvain,Louvain_00009,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00010,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00011,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00012,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00013,3,1,COPD_mRNA,0,,False
+Louvain,Louvain_00014,422,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,KCNN3,False
+Louvain,Louvain_00015,499,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,2,DES;TXNIP,False
+Louvain,Louvain_00016,3,1,COPD_mRNA,0,,False
+Louvain,Louvain_00017,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00018,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00019,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00020,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00021,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00022,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00023,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00024,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00025,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00026,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00027,2,1,COPD_mRNA,0,,False
+Louvain,Louvain_00028,4,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00029,3,1,COPD_mRNA,0,,False
+Louvain,Louvain_00030,47,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00031,6,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00032,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00033,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00034,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00035,189,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,4,DNAI1;RSPH4A;VWA3B;ZBBX,False
+Louvain,Louvain_00036,4,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00037,9,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00038,33,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00039,1619,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,UNC13B,False
+Louvain,Louvain_00040,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00041,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00042,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00043,3,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00044,3,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00045,19,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00046,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00047,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00048,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00049,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00050,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00051,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00052,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00053,17,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00054,3,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00055,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00056,4,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00057,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00058,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00059,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00060,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00061,15,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00062,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00063,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00064,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00065,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00066,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00067,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00068,4,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00069,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00070,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00071,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00072,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00073,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00074,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00075,11,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00076,5,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00077,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00078,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00079,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00080,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00081,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00082,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00083,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00084,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00085,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00086,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00087,158,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,CENPE,False
+Louvain,Louvain_00088,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00089,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00090,538,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,2,ARHGAP9;CXCR6,False
+Louvain,Louvain_00091,49,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,CES1,False
+Louvain,Louvain_00092,3,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00093,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00094,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00095,3,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00096,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00097,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00098,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00099,3,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00100,133,2,COPD_mRNA;LUAD_mRNA,0,,False
+Louvain,Louvain_00101,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00102,758,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,RPL38,False
+Louvain,Louvain_00103,148,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,2,CACNA2D2;FAM184A,False
+Louvain,Louvain_00104,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00105,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00106,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00107,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00108,3,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00109,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00110,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00111,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00112,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00113,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+Louvain,Louvain_00114,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00115,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00116,4,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00117,4,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00118,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00119,15,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00120,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00121,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00122,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+Louvain,Louvain_00123,12,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00124,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00125,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00126,4,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00127,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00128,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00129,3,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00130,20,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00131,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00132,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00133,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00134,3,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00135,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+Louvain,Louvain_00136,79,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,2,DNHD1;KIFC2,False
+Louvain,Louvain_00137,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00138,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00139,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00140,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00141,8,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00142,8,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00143,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00144,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00145,11,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Louvain,Louvain_00146,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00147,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00148,4,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00149,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00150,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00151,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00152,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00153,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00154,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00155,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00156,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00157,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00158,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00159,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00160,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+Louvain,Louvain_00161,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00162,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00163,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00164,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00165,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00166,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00167,7,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00168,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00169,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00170,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00171,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00172,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00173,3,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00174,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00175,2,1,LUAD_mRNA,0,,False
+Louvain,Louvain_00176,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00000,1543,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00001,1484,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,ANTXR2,False
+Leiden,Leiden_00002,1122,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,3,BOK;CKB;PACSIN3,False
+Leiden,Leiden_00003,961,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,5,HOXB4;OBSCN;PMAIP1;S100A9;UNC13B,True
+Leiden,Leiden_00004,931,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00005,750,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,RPL38,False
+Leiden,Leiden_00006,531,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,3,ARHGAP9;CXCR6;NCF4,False
+Leiden,Leiden_00007,435,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,KCNN3,False
+Leiden,Leiden_00008,426,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,TXNIP,False
+Leiden,Leiden_00009,189,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,4,DNAI1;RSPH4A;VWA3B;ZBBX,False
+Leiden,Leiden_00010,157,2,COPD_mRNA;LUAD_mRNA,0,,False
+Leiden,Leiden_00011,151,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,2,CACNA2D2;FAM184A,False
+Leiden,Leiden_00012,136,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00013,81,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,2,DNHD1;KIFC2,False
+Leiden,Leiden_00014,50,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,CES1,False
+Leiden,Leiden_00015,48,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00016,46,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00017,37,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00018,33,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00019,20,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00020,19,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00021,17,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00022,15,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00023,15,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00024,12,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00025,11,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00026,8,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00027,8,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00028,7,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00029,5,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00030,4,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00031,4,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00032,4,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00033,4,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00034,4,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00035,4,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00036,4,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00037,4,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00038,3,1,COPD_mRNA,0,,False
+Leiden,Leiden_00039,3,1,COPD_mRNA,0,,False
+Leiden,Leiden_00040,3,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00041,3,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00042,3,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00043,3,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00044,3,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00045,3,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00046,3,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00047,3,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00048,3,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00049,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00050,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00051,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00052,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00053,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00054,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00055,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00056,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00057,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00058,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00059,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00060,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00061,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00062,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00063,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00064,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00065,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00066,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00067,2,1,COPD_mRNA,0,,False
+Leiden,Leiden_00068,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00069,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00070,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00071,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00072,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00073,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00074,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00075,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00076,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00077,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00078,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00079,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00080,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00081,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00082,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00083,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00084,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00085,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00086,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00087,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00088,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00089,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00090,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00091,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00092,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00093,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00094,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00095,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00096,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00097,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00098,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00099,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00100,2,1,miRNA_cross_edges_to_mRNA,0,,False
+Leiden,Leiden_00101,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00102,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00103,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00104,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00105,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00106,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00107,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00108,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00109,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00110,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00111,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00112,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00113,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00114,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00115,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00116,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00117,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00118,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00119,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00120,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00121,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00122,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00123,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00124,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00125,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00126,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00127,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00128,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00129,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00130,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00131,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00132,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00133,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00134,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00135,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00136,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00137,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00138,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00139,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00140,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00141,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00142,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00143,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00144,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00145,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00146,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00147,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00148,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00149,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00150,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00151,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00152,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00153,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00154,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00155,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00156,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00157,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00158,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00159,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00160,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00161,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00162,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00163,2,1,LUAD_mRNA,0,,False
+Leiden,Leiden_00164,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00000,4713,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,CLU,False
+LabelPropagation,LabelPropagation_00001,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00002,292,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00003,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00004,736,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,KIFC2,False
+LabelPropagation,LabelPropagation_00005,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00006,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00007,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00008,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00009,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00010,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00011,25,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00012,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00013,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00014,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00015,397,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,CXCR6,False
+LabelPropagation,LabelPropagation_00016,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00017,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00018,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00019,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00020,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00021,255,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00022,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00023,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00024,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00025,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00026,4,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00027,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00028,5,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00029,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00030,8,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00031,41,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00032,13,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00033,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00034,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00035,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00036,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00037,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00038,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00039,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00040,4,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00041,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00042,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00043,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00044,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00045,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00046,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00047,4,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00048,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00049,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00050,7,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00051,155,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,DSCC1,False
+LabelPropagation,LabelPropagation_00052,41,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00053,8,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00054,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00055,817,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00056,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00057,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00058,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00059,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00060,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00061,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00062,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00063,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00064,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00065,6,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00066,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00067,2,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00068,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00069,10,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00070,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00071,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00072,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00073,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00074,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00075,9,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00076,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00077,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00078,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00079,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00080,4,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00081,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00082,2,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00083,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00084,4,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00085,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00086,4,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00087,5,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,FAM184A,False
+LabelPropagation,LabelPropagation_00088,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00089,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00090,13,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00091,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00092,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00093,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00094,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00095,2,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00096,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00097,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00098,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00099,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00100,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00101,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00102,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00103,4,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00104,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00105,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00106,4,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00107,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00108,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00109,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00110,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00111,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00112,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00113,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00114,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00115,51,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00116,2,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00117,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00118,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00119,2,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00120,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00121,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00122,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00123,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00124,3,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00125,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00126,4,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00127,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00128,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00129,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00130,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00131,8,2,COPD_mRNA;LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00132,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00133,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00134,2,1,COPD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00135,2,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00136,52,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00137,60,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00138,29,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00139,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00140,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00141,39,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00142,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00143,5,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00144,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00145,54,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00146,8,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00147,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00148,18,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00149,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00150,17,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00151,9,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00152,5,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00153,7,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00154,14,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00155,6,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00156,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00157,14,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00158,6,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00159,13,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00160,8,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00161,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00162,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00163,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00164,8,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00165,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00166,5,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00167,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00168,6,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00169,9,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00170,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00171,8,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00172,7,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00173,8,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00174,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00175,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00176,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00177,6,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00178,19,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00179,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00180,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00181,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00182,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00183,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00184,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00185,6,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00186,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00187,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00188,16,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00189,8,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00190,38,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00191,91,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00192,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00193,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00194,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00195,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00196,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00197,8,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00198,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00199,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00200,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00201,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00202,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00203,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00204,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00205,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00206,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00207,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00208,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00209,18,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00210,4,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00211,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00212,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00213,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00214,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00215,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00216,16,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00217,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00218,6,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00219,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00220,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00221,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00222,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00223,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00224,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00225,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00226,5,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00227,3,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00228,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00229,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00230,17,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00231,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00232,11,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00233,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00234,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00235,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00236,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00237,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00238,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00239,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00240,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00241,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00242,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00243,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00244,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00245,15,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00246,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00247,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00248,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00249,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00250,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00251,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00252,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00253,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00254,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00255,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00256,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00257,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00258,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00259,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00260,3,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00261,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00262,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00263,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00264,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00265,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00266,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00267,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00268,5,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00269,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00270,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00271,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00272,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00273,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00274,3,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00275,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00276,4,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00277,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00278,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00279,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00280,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00281,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00282,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00283,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00284,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00285,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00286,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00287,2,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00288,95,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00289,3,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00290,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00291,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00292,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00293,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00294,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00295,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00296,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00297,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00298,2,1,miRNA_cross_edges_to_mRNA,0,,False
+LabelPropagation,LabelPropagation_00299,37,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00300,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00301,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00302,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00303,127,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00304,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00305,4,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00306,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00307,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00308,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00309,10,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00310,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00311,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00312,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00313,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00314,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00315,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00316,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00317,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00318,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00319,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00320,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00321,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00322,7,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00323,4,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00324,5,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00325,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00326,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00327,22,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00328,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00329,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00330,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00331,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00332,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00333,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00334,20,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00335,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00336,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00337,4,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00338,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00339,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00340,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00341,10,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00342,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00343,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00344,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00345,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00346,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00347,5,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00348,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00349,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00350,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00351,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00352,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00353,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00354,4,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00355,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00356,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00357,4,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00358,4,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00359,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00360,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00361,10,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00362,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00363,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00364,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00365,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00366,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00367,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00368,12,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00369,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00370,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00371,4,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00372,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00373,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00374,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00375,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00376,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00377,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00378,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00379,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00380,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00381,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00382,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00383,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00384,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00385,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00386,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00387,6,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00388,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00389,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00390,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00391,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00392,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00393,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00394,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00395,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00396,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00397,8,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00398,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00399,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00400,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00401,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00402,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00403,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00404,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00405,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00406,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00407,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00408,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00409,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00410,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00411,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00412,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00413,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00414,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00415,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00416,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00417,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00418,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00419,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00420,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00421,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00422,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00423,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00424,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00425,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00426,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00427,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00428,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00429,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00430,7,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00431,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00432,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00433,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00434,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00435,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00436,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00437,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00438,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00439,3,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00440,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00441,2,1,LUAD_mRNA,0,,False
+LabelPropagation,LabelPropagation_00442,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00000,71,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00001,2484,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00002,2042,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,7,ANTXR2;CAV1;CAV2;GSTP1;LMO7;PAM;PTPRB,True
+GreedyModularity,GreedyModularity_00003,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00004,975,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,4,DSCC1;KIFC2;NAPRT;SLC52A2,False
+GreedyModularity,GreedyModularity_00005,240,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,2,CACNA2D2;FAM184A,False
+GreedyModularity,GreedyModularity_00006,1720,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,5,CES1;KCNN3;PACSIN3;TXNIP;UNC13B,True
+GreedyModularity,GreedyModularity_00007,73,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,1,DNHD1,False
+GreedyModularity,GreedyModularity_00008,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00009,1022,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,4,ARHGAP9;CD37;CXCR6;NCF4,False
+GreedyModularity,GreedyModularity_00010,8,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00011,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00012,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00013,3,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00014,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00015,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00016,12,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00017,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00018,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00019,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00020,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00021,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00022,4,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00023,189,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,4,DNAI1;RSPH4A;VWA3B;ZBBX,False
+GreedyModularity,GreedyModularity_00024,5,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00025,13,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00026,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00027,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00028,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00029,3,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00030,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00031,4,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00032,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00033,4,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00034,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00035,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00036,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00037,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00038,3,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00039,3,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00040,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00041,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00042,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00043,3,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00044,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00045,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00046,3,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00047,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00048,5,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00049,4,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00050,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00051,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00052,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00053,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00054,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00055,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00056,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00057,6,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00058,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00059,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00060,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00061,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00062,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00063,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00064,2,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00065,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00066,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00067,3,1,COPD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00068,48,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00069,3,2,COPD_mRNA;LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00070,3,2,COPD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00071,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00072,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00073,4,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00074,20,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00075,9,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00076,33,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00077,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00078,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00079,19,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00080,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00081,3,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00082,3,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00083,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00084,3,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00085,11,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00086,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00087,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00088,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00089,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00090,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00091,6,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00092,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00093,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00094,8,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00095,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00096,17,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00097,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00098,11,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00099,3,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00100,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00101,4,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00102,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00103,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00104,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00105,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00106,15,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00107,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00108,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00109,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00110,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00111,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00112,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00113,4,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00114,3,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00115,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00116,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00117,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00118,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00119,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00120,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00121,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00122,5,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00123,4,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00124,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00125,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00126,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00127,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00128,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00129,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00130,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00131,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00132,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00133,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00134,2,1,miRNA_cross_edges_to_mRNA,0,,False
+GreedyModularity,GreedyModularity_00135,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00136,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00137,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00138,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00139,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00140,10,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00141,3,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00142,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00143,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00144,3,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00145,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00146,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00147,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00148,3,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00149,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00150,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00151,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00152,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00153,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00154,3,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00155,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00156,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00157,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00158,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00159,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00160,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00161,4,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00162,4,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00163,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00164,14,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00165,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00166,3,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00167,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00168,12,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00169,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00170,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00171,4,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00172,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00173,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00174,3,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00175,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00176,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00177,4,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00178,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00179,3,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00180,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00181,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00182,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00183,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00184,8,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00185,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00186,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00187,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00188,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00189,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00190,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00191,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00192,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00193,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00194,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00195,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00196,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00197,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00198,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00199,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00200,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00201,5,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00202,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00203,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00204,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00205,7,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00206,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00207,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00208,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00209,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00210,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00211,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00212,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00213,3,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00214,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00215,2,1,LUAD_mRNA,0,,False
+GreedyModularity,GreedyModularity_00216,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00000,9115,3,COPD_mRNA;LUAD_mRNA;miRNA_cross_edges_to_mRNA,150,AHNAK;ALKBH7;ANTXR2;ANXA2;ANXA5;AQP4;ARHGAP9;ARHGEF15;ASPHD1;BAIAP2;BOK;C1QTNF7;C5AR1;CACNA2D2;CAPN2;CAV1;CAV2;CCNL2;CD37;CD40;CD86;CDK5RAP3;CDKN1A;CENPE;CERS2;CES1;CKB;CLIC4;CLMP;CLU;CMKLR1;CORO1A;COX6B1;CPA3;CXCL12;CXCR6;DAD1;DDR2;DES;DKK3;DNAI1;DNHD1;DPM3;DPYSL2;DSCC1;ECE1;EPS8;ERBB2;ESAM;FAM184A;FAM189B;FENDRR;FHL1;FKBP10;FOLR1;G6PD;GPD1L;GSN;GSTP1;HAVCR2;HK3;HLA-DOA;HLA-DQB1;HOXB4;HSP90B1;ITGB1;ITGB2;KCNN3;KIFC2;LAD1;LAMP1;LGALS3BP;LMNB1;LMNB2;LMO7;MED16;MFSD10;MRPS26;NACC1;NAPRT;NCF4;NDUFB9;NEU1;NPM1;NRBP2;OBSCN;OGT;PACSIN3;PAICS;PAM;PDLIM5;PMAIP1;PMVK;PNKD;PPIB;PPP1R14B;PPP1R18;PRDX2;PSMD4;PTMA;PTPRB;PTPRF;RBMS3;RNASE1;RPL10;RPL12;RPL14;RPL18;RPL35;RPL38;RPL7A;RPS14;RPSA;RRAS;RSPH4A;RSRP1;RTN1;S100A9;SCRIB;SECTM1;SLC25A29;SLC35B2;SLC52A2;SLIT2;SOD1;SRGN;SSH3;SYNPO;SYVN1;TALDO1;TDRD10;TGFBR2;TMED9;TMEM184B;TNFAIP3;TNS1;TPM1;TRIM16L;TUBA1C;TXNIP;UBE2S;UNC13B;VWA3B;XRCC6;YWHAZ;ZBBX;ZBTB20;ZDHHC12;ZEB2;ZNF117,True
+ConnectedComponents,ConnectedComponents_00001,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00002,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00003,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00004,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00005,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00006,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00007,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00008,3,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00009,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00010,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00011,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00012,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00013,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00014,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00015,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00016,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00017,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00018,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00019,2,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00020,3,1,COPD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00021,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00022,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00023,4,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00024,20,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00025,33,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00026,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00027,19,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00028,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00029,3,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00030,3,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00031,11,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00032,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00033,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00034,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00035,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00036,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00037,8,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00038,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00039,17,2,LUAD_mRNA;miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00040,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00041,3,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00042,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00043,4,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00044,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00045,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00046,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00047,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00048,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00049,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00050,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00051,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00052,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00053,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00054,4,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00055,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00056,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00057,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00058,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00059,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00060,5,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00061,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00062,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00063,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00064,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00065,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00066,2,1,miRNA_cross_edges_to_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00067,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00068,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00069,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00070,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00071,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00072,3,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00073,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00074,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00075,3,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00076,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00077,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00078,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00079,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00080,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00081,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00082,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00083,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00084,3,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00085,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00086,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00087,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00088,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00089,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00090,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00091,4,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00092,4,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00093,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00094,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00095,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00096,12,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00097,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00098,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00099,4,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00100,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00101,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00102,3,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00103,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00104,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00105,4,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00106,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00107,3,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00108,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00109,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00110,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00111,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00112,8,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00113,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00114,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00115,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00116,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00117,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00118,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00119,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00120,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00121,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00122,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00123,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00124,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00125,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00126,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00127,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00128,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00129,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00130,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00131,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00132,7,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00133,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00134,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00135,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00136,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00137,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00138,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00139,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00140,3,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00141,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00142,2,1,LUAD_mRNA,0,,False
+ConnectedComponents,ConnectedComponents_00143,2,1,LUAD_mRNA,0,,False
