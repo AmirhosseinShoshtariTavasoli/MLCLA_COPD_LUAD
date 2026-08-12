@@ -1,0 +1,32 @@
+{
+  "Figure_S1_COPD_miRNA_mRNA_association_network.png": {
+    "sha256": "b4afc0fe72b86d34e6e7cf649f5e50a53078ca9bd505575bd8cf634251c73013",
+    "bytes": 312391,
+    "caption": "Supplementary Figure S1. COPD miRNA-mRNA association-network visualization reconstructed from GSE38974."
+  },
+  "Figure_S2_COPD_gene_coexpression_network.png": {
+    "sha256": "ee55421f5cd5c2eff580d661aa29901db5538ab7fa35eb435aecac78ac7543f6",
+    "bytes": 210073,
+    "caption": "Supplementary Figure S2. COPD gene co-expression network reconstructed from GSE38974 mRNA expression profiles."
+  },
+  "Figure_S3_LUAD_miRNA_mRNA_association_network.png": {
+    "sha256": "8dc4c87b16f39a0823d9f514799d6b23734bd82ed5380294662bf1ec6ba51fbd",
+    "bytes": 241607,
+    "caption": "Supplementary Figure S3. LUAD miRNA-mRNA association-network visualization reconstructed from matched TCGA-LUAD primary-tumor miRNA-seq and mRNA-seq profiles."
+  },
+  "Figure_S4_LUAD_gene_coexpression_network.png": {
+    "sha256": "60f37efda93009551f23c13de980209a81e7ecbe19a90ea86605900576153a28",
+    "bytes": 259560,
+    "caption": "Supplementary Figure S4. LUAD gene co-expression network reconstructed from TCGA-LUAD mRNA expression profiles."
+  },
+  "Figure_S5_COPD_LUAD_network_comparison.png": {
+    "sha256": "b5b83afab3117d991d3c0f5b8b5d8cd6331f2347186f3f753e16de54cc78359c",
+    "bytes": 672613,
+    "caption": "Supplementary Figure S5. Comparative characteristics of the disease-specific COPD and LUAD miRNA-mRNA association networks used upstream of multilayer integration."
+  },
+  "README.md": {
+    "sha256": "55d4792264274b515d1bd9a1be32ca72cbe0c13553ad92981d7f5e9addff2325",
+    "bytes": 1531,
+    "caption": ""
+  }
+}
