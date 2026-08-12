@@ -4,7 +4,7 @@ This folder contains selected compact outputs from the **final harmonized MLCLA-
 
 These files summarize the authoritative final network composition, primary MLCLA run, prespecified interlayer-coupling sensitivity analysis, cross-disease community-qualification result, and frozen set of 150 genuine three-layer shared genes.
 
-They are intended for transparent verification of reported results and should not be confused with historical MLCLA outputs generated before the harmonized supra-network correction.
+They are intended for transparent verification of reported results and should not be confused with  MLCLA outputs generated before the harmonized supra-network correction.
 
 ## Files
 
