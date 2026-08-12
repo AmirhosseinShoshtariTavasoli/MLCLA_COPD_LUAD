@@ -1,10 +1,11 @@
 # MLCLA-Net project configuration
+# Final harmonized COPD-LUAD workflow.
 # Update local paths before running the workflow.
 
 project:
   name: "MLCLA-Net-COPD-LUAD"
   version: "1.0.0"
-  description: "Multilayer transcriptomic framework for shared COPD-LUAD regulatory community discovery"
+  description: "Multilayer transcriptomic framework for evaluating cross-disease community structure and genuine molecular overlap between COPD and LUAD"
   random_seed: 42
 
 paths:
@@ -32,29 +33,44 @@ datasets:
     repository: "Genomic Data Commons"
     mirna_data_type: "miRNA-seq"
     mrna_data_type: "RNA-seq"
-    clinical_data: "TCGA-LUAD clinical survival metadata"
     network_samples: "primary tumor"
 
   external_validation:
     luad:
       - accession: "GSE32863"
         comparison: "tumor_vs_normal"
+        expected_case_samples: 58
+        expected_control_samples: 58
       - accession: "GSE19804"
         comparison: "tumor_vs_normal"
+        expected_case_samples: 60
+        expected_control_samples: 60
     copd:
       - accession: "GSE57148"
         comparison: "COPD_vs_control"
+        expected_case_samples: 98
+        expected_control_samples: 91
       - accession: "GSE76925"
         comparison: "COPD_vs_control"
+        expected_case_samples: 111
+        expected_control_samples: 40
 
 preprocessing:
-  log_transform: true
-  quantile_normalization_for_microarray: true
-  collapse_multiple_probes_by: "mean"
-  remove_low_expression_features: true
-  remove_low_variance_features: true
-  perform_pca_qc: true
-  perform_hierarchical_clustering_qc: true
+  copd_microarray:
+    log2_transform: true
+    quantile_normalization: true
+    probe_to_symbol_mapping: true
+    collapse_multiple_probes_by: "mean"
+    remove_low_expression_features: true
+    remove_low_variance_features: true
+    perform_pca_qc: true
+    perform_hierarchical_clustering_qc: true
+
+  luad_sequencing:
+    log2_normalized_abundance: true
+    remove_low_expression_features: true
+    harmonize_gene_identifiers_to_symbols: true
+    align_samples_by_tcga_barcode: true
 
 differential_expression:
   test: "Welch_t_test"
@@ -66,9 +82,11 @@ network_reconstruction:
   correlation_method: "Spearman"
 
   copd_mirna_mrna_association:
-    input: "matched COPD miRNA and mRNA expression matrices"
+    input: "sample-aligned COPD miRNA and mRNA expression matrices"
     network_type: "bipartite miRNA-gene association network"
+    interpretation: "expression association; not direct targeting evidence"
     prioritize_negative_correlations_for_interpretation: true
+    retain_positive_and_negative_supported_associations_for_topology: true
 
   copd_gene_coexpression:
     input: "COPD mRNA-derived gene expression matrix"
@@ -79,16 +97,15 @@ network_reconstruction:
     multiple_testing_correction: "Benjamini-Hochberg"
 
   luad_mirna_mrna_association:
-    input: "matched TCGA-LUAD miRNA and mRNA expression matrices"
+    input: "matched TCGA-LUAD primary-tumor miRNA and mRNA expression matrices"
     network_type: "bipartite miRNA-gene association network"
-    selected_mirnas: "top differentially expressed miRNAs ranked by FDR"
-    selected_genes: "top differentially expressed mRNA-derived genes ranked by FDR"
+    feature_selection: "top differentially expressed miRNAs and genes ranked by FDR"
     abs_spearman_threshold: 0.4
     fdr_threshold: 0.1
-    prioritize_negative_correlations_for_interpretation: true
+    interpretation: "expression association; not direct targeting evidence"
 
   luad_gene_coexpression:
-    input: "TCGA-LUAD mRNA-derived gene expression matrix"
+    input: "TCGA-LUAD primary-tumor mRNA-derived gene expression matrix"
     network_type: "gene co-expression network"
     abs_spearman_threshold: 0.6
     remove_self_correlations: true
@@ -99,77 +116,115 @@ supra_network:
     - "COPD_gene_coexpression"
     - "miRNA_associated_cross_regulatory"
     - "LUAD_gene_coexpression"
-  node_layer_objects: 24150
-  edges: 209503
-  nodes_per_layer: 8050
+
+  layer_node_counts:
+    COPD_gene_coexpression: 5076
+    miRNA_associated_cross_regulatory: 1996
+    LUAD_gene_coexpression: 2474
+
+  total_node_layer_objects: 9546
+
+  intralayer_edge_counts:
+    COPD_gene_coexpression: 138838
+    miRNA_associated_cross_regulatory: 3886
+    LUAD_gene_coexpression: 42629
+
+  unique_intralayer_edges: 185353
+  pairwise_interlayer_identity_links: 2319
+  total_edges: 187672
+
+  topology_weighted: false
+  executable_edge_weight: 1.0
+
   layer_prefixes:
     copd_gene: "COPD_gene"
     mirna_cross: "miRNA_cross"
     luad_gene: "LUAD_gene"
-  shared_identifier_rule: "remove layer-specific prefix and compare base identifier"
 
-community_retention:
+  identifier_harmonization:
+    use_base_identifier_for_cross_layer_correspondence: true
+    retain_node_only_in_genuinely_represented_layers: true
+    artificial_layer_replication: false
+    harmonize_luad_ensembl_to_gene_symbols: true
+    exclude_ambiguous_or_date_like_identifiers_from_frozen_shared_gene_set: true
+
+shared_gene_set:
+  identifiers_represented_in_at_least_two_layers: 2019
+  genuine_three_layer_shared_genes: 150
+  frozen_for_downstream_analysis: true
+  interpretation: "genuine cross-layer molecular set; not an MLCLA community"
+
+mlcla:
+  primary_interlayer_lambda: 0.10
+  sensitivity_lambdas:
+    - 0.25
+    - 0.50
+    - 1.00
+  max_iterations: 1000
+  early_stopping_patience: 40
+  reward_rate: 0.25
+  penalty_rate: 0.05
+  random_seed: 42
+
+community_qualification:
   required_number_of_layers: 3
-  minimum_shared_identifiers: 5
+  minimum_genuine_three_layer_shared_genes: 5
+  qualifying_communities_primary_lambda: 0
+  qualifying_communities_all_tested_lambdas: 0
 
-candidate_extraction:
-  classify_identifiers_as:
-    - "miRNA-like"
-    - "mRNA/gene-like"
-  use_mirna_like_identifiers_as_module_anchors: true
-  use_mrna_gene_like_candidates_for:
-    - "functional_enrichment"
-    - "external_validation"
-    - "survival_support_analysis"
-  selection_priority:
-    - "shared identifier status"
-    - "retained community membership"
-    - "total supra-network degree"
+benchmarking:
+  topology: "same corrected unweighted supra-network"
+  methods:
+    - "MLCLA-Net"
+    - "Louvain"
+    - "Leiden"
+    - "asynchronous_label_propagation"
+    - "greedy_modularity"
+    - "connected_components"
+  random_seed_where_supported: 42
+  modularity_resolution:
+    Louvain: 1.0
+    Leiden: 1.0
+  interpretation: "structural comparison only; no universal-superiority claim"
 
 enrichment:
+  input_set: "150 genuine three-layer shared genes"
+  network_background_gene_like_identifiers: 7084
   tool: "GSEApy/Enrichr"
   libraries:
-    - "GO_Biological_Process"
-    - "GO_Molecular_Function"
-    - "GO_Cellular_Component"
-    - "KEGG"
-    - "Reactome"
-    - "WikiPathways"
-    - "MSigDB_Hallmark"
-    - "miRTarBase"
-    - "TargetScan"
-  correction: "Benjamini-Hochberg"
-  primary_support_threshold: 0.05
-  interpret_mirna_target_set_enrichment_as: "hypothesis-generating"
+    - "GO_Biological_Process_2025"
+    - "GO_Molecular_Function_2025"
+    - "GO_Cellular_Component_2025"
+    - "KEGG_2021_Human"
+    - "Reactome_2022"
+    - "WikiPathways_2024_Human"
+  correction: "multiple-testing-adjusted enrichment results"
+  community_level_enrichment: false
+  mirna_anchor_enrichment: false
+  historical_module_enrichment_carried_forward: false
 
 external_validation:
-  focus: "mRNA/gene candidates"
-  reason: "independent validation datasets contain mRNA expression profiles"
+  input_set: "150 genuine three-layer shared genes"
+  focus: "gene-level expression"
+  reason: "independent validation cohorts provide gene-expression measurements suitable for harmonized validation"
   statistical_test: "Welch_t_test"
   correction: "Benjamini-Hochberg"
+  correction_scope: "all genes tested within each external dataset before subsetting the frozen 150-gene set"
   fdr_supported_threshold: 0.05
   nominal_threshold: 0.05
   directional_concordance: true
-  module_level_test: "Fisher_exact_test"
+  cross_disease_support_rule: "FDR-supported in at least one LUAD cohort and at least one COPD cohort"
+  explicit_sample_count_gates: true
 
-survival:
-  cohort: "TCGA-LUAD"
-  endpoint: "overall_survival"
-  stratification: "median_expression"
-  model: "univariate_Cox_proportional_hazards"
-  km_test: "log_rank"
-  correction: "Benjamini-Hochberg"
-  fdr_supported_threshold: 0.05
-  interpretation: "exploratory unless FDR-supported"
-  multivariate_cox: false
-  multivariate_cox_reason: "age, sex, and tumor-stage covariates unavailable in final clinical file"
-
-figures:
-  figure_1: "MLCLA-Net workflow"
-  figure_2: "COPD transcriptomic preprocessing and disease-specific network overview"
-  figure_3: "LUAD transcriptomic preprocessing and disease-specific network overview"
-  figure_4: "Three-layer retained MLCLA community visualization"
-  figure_5: "MLCLA-Net convergence profile"
-  figure_6: "Baseline community-detection comparison"
-  figure_7: "External validation summary"
-  figure_8: "Functional enrichment and pathway-support atlas"
+final_analysis_summary:
+  total_node_layer_objects: 9546
+  total_supra_network_edges: 187672
+  genuine_three_layer_shared_genes: 150
+  primary_lambda: 0.10
+  best_iteration: 92
+  termination_iteration: 132
+  best_global_objective: 0.5284
+  average_intralayer_modularity: 0.5266
+  internal_interlayer_alignment: 0.0178
+  qualifying_communities: 0
+  downstream_biological_basis: "150 genuine three-layer shared genes"
