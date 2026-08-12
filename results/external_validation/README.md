@@ -6,8 +6,6 @@ This folder contains selected machine-readable outputs from the **final harmoniz
 
 External validation was performed on the frozen set of **150 genes genuinely represented across all three layers** of the harmonized COPD–miRNA-associated–LUAD supra-network.
 
-The validation cohorts contain mRNA/gene-expression measurements; therefore, the corrected workflow evaluates the gene-level shared set rather than historical miRNA-like anchors or historical MLCLA community labels.
-
 ## Validation cohorts
 
 Two independent LUAD tumor-versus-normal cohorts:
