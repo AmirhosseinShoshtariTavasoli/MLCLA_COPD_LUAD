@@ -12,4 +12,3 @@ Greedy_implementation,igraph community_fastgreedy
 qualifying_community_rule,All 3 layers + >=5 frozen genuine three-layer shared genes
 strict_alignment_definition,All three genuine layer-specific copies assigned to the same community
 runtime_note,MLCLA runtime was not captured and should not be used for direct runtime ranking against baseline methods
-historical_composite_benchmark,Not used in the corrected final benchmark
