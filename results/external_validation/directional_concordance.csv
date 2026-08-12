@@ -1,0 +1,3 @@
+disease,dataset_A,dataset_B,genes_compared,concordant_genes,concordance_percent,interpretation
+LUAD,GSE19804,GSE32863,141,116,82.27,High within-disease directional concordance
+COPD,GSE57148,GSE76925,137,66,48.18,Lower within-disease directional concordance; interpret cautiously

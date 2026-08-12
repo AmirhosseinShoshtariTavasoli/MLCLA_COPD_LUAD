@@ -1,0 +1,15 @@
+item,final_specification
+validation_target,Frozen 150 genuine three-layer shared genes
+validation_level,Gene-level expression
+probe_mapping,Map probes to gene symbols using corresponding platform annotation
+multiple_probe_rule,Collapse multiple probes mapping to the same gene by mean expression
+log2_transform,Applied where required
+statistical_test,Welch two-sample t-test
+multiple_testing_correction,Benjamini-Hochberg
+correction_scope,All genes tested within each external dataset before extracting results for the frozen 150-gene set
+FDR_supported_rule,FDR < 0.05
+nominal_rule,P < 0.05 and FDR >= 0.05
+cross_disease_support_rule,FDR < 0.05 in at least one LUAD cohort and at least one COPD cohort
+directional_concordance,Compare sign of log2FC between independent cohorts within the same disease
+module_level_Fisher_tests,Not performed in corrected workflow
+survival_based_module_validation,Not performed in corrected workflow

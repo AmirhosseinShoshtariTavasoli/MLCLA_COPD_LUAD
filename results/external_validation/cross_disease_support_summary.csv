@@ -1,0 +1,8 @@
+metric,count,definition_or_note
+frozen_shared_gene_set,150,Genes genuinely represented across all three corrected layers
+cross_disease_FDR_supported,82,FDR < 0.05 in at least one LUAD cohort and at least one COPD cohort
+FDR_supported_in_all_four_datasets,13,"FDR < 0.05 in GSE32863, GSE19804, GSE57148, and GSE76925"
+LUAD_directionally_comparable_genes,141,Measurable in both LUAD validation cohorts for directional comparison
+LUAD_directionally_concordant_genes,116,Same log2FC direction in GSE19804 and GSE32863
+COPD_directionally_comparable_genes,137,Measurable in both COPD validation cohorts for directional comparison
+COPD_directionally_concordant_genes,66,Same log2FC direction in GSE57148 and GSE76925

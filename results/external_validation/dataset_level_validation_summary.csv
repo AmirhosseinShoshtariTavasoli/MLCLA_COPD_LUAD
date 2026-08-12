@@ -1,0 +1,5 @@
+dataset,disease,shared_genes_total,matched,FDR_supported,nominal,not_supported,up,down
+GSE19804,LUAD,150,144,105,7,38,71,73
+GSE32863,LUAD,150,147,119,2,29,56,91
+GSE57148,COPD,150,142,82,9,59,56,86
+GSE76925,COPD,150,144,39,13,98,93,51

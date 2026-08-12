@@ -1,0 +1,5 @@
+dataset,disease,comparison,platform,genes,samples,cases,controls,log2_transformed_by_analysis_script,preflight
+GSE32863,LUAD,Tumor vs normal,GPL6884,19421,116,58,58,No,PASS
+GSE19804,LUAD,Tumor vs normal,GPL570,21755,120,60,60,No,PASS
+GSE57148,COPD,COPD vs control,GPL11154,16739,189,98,91,Yes,PASS
+GSE76925,COPD,COPD vs control,GPL10558,17004,151,111,40,No,PASS
