@@ -201,8 +201,7 @@ enrichment:
   correction: "multiple-testing-adjusted enrichment results"
   community_level_enrichment: false
   mirna_anchor_enrichment: false
-  historical_module_enrichment_carried_forward: false
-
+ 
 external_validation:
   input_set: "150 genuine three-layer shared genes"
   focus: "gene-level expression"
