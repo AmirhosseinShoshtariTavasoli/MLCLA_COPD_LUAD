@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or its associated analysis workflow, please cite the accompanying MLCLA-Net manuscript."
+title: "MLCLA-Net: A Multilayer Cellular Learning Automata Framework for Evaluating Cross-Disease Transcriptomic Community Structure in COPD and Lung Adenocarcinoma"
+type: software
+authors:
+  - family-names: "Shoshtari Tavasoli"
+    given-names: "Amirhossein"
+  - family-names: "Fathinavid"
+    given-names: "Amirhossein"
+repository-code: "https://github.com/AmirhosseinShoshtariTavasoli/MLCLA_COPD_LUAD"
+license: "MIT"
+keywords:
+  - MLCLA-Net
+  - cellular learning automata
+  - multilayer networks
+  - community detection
+  - transcriptomics
+  - COPD
+  - lung adenocarcinoma
+  - miRNA
+  - bioinformatics
+abstract: >-
+  MLCLA-Net is a multilayer transcriptomic framework for evaluating whether
+  molecular signals shared between chronic obstructive pulmonary disease
+  (COPD) and lung adenocarcinoma (LUAD) form coherent cross-disease network
+  communities when disease-specific topology, miRNA-associated
+  cross-regulatory information, and genuine cross-layer molecular identity
+  are represented simultaneously. The final workflow includes harmonized
+  supra-network construction, cellular-learning-automata optimization,
+  interlayer-coupling sensitivity analysis, structural benchmarking,
+  enrichment of the frozen genuine three-layer shared-gene set, and
+  independent gene-level external validation.
