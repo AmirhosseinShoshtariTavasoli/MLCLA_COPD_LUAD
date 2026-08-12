@@ -1,59 +1,70 @@
 # Data Availability
 
-The datasets analyzed in this study are publicly available from GEO and the Genomic Data Commons.
+The transcriptomic datasets analyzed in this study are publicly available from the Gene Expression Omnibus (GEO) and the NCI Genomic Data Commons (GDC).
 
 ## Discovery datasets
 
-### COPD dataset
+### COPD
 
-- Dataset: GSE38974
+- Dataset: **GSE38974**
 - Repository: Gene Expression Omnibus
-- miRNA platform: GPL7723
-- mRNA platform: GPL4133
-- Sample context: lung tissue from COPD and control samples
-- Use in this study:
-  - differential-expression analysis
-  - COPD miRNA-mRNA association network reconstruction
-  - COPD gene co-expression network reconstruction
+- miRNA platform: **GPL7723**
+- mRNA platform: **GPL4133**
+- Biological material: lung tissue from COPD and control samples
+- Uses in this study:
+  - miRNA differential-expression analysis
+  - mRNA differential-expression analysis
+  - COPD miRNA–mRNA association-network reconstruction
+  - COPD gene co-expression-network reconstruction
 
-### LUAD dataset
+### Lung adenocarcinoma
 
-- Dataset: TCGA-LUAD
-- Repository: Genomic Data Commons
+- Dataset: **TCGA-LUAD**
+- Repository: NCI Genomic Data Commons
 - Data types:
-  - miRNA-seq
-  - mRNA RNA-seq
-  - clinical survival metadata
-- Use in this study:
-  - differential-expression analysis
-  - LUAD miRNA-mRNA association network reconstruction
-  - LUAD gene co-expression network reconstruction
-  - TCGA-LUAD survival-support analysis
+  - miRNA-seq expression
+  - mRNA RNA-seq expression
+- Uses in this study:
+  - miRNA differential-expression analysis
+  - mRNA differential-expression analysis
+  - LUAD miRNA–mRNA association-network reconstruction
+  - LUAD gene co-expression-network reconstruction
 
-## External validation datasets
+Tumor and normal samples are used for differential-expression analysis. Matched primary-tumor expression profiles are used for the LUAD correlation-network analyses.
 
-The following independent GEO datasets were used for external validation:
+## Independent external-validation datasets
 
-- GSE32863
-- GSE19804
-- GSE57148
-- GSE76925
+Gene-level external validation uses four independent GEO datasets:
 
-## Raw data redistribution
+| Dataset | Disease comparison | Platform |
+|---|---|---|
+| GSE32863 | LUAD tumor vs normal | GPL6884 |
+| GSE19804 | LUAD tumor vs normal | GPL570 |
+| GSE57148 | COPD vs control | GPL11154 |
+| GSE76925 | COPD vs control | GPL10558 |
 
-Raw TCGA and GEO data are not redistributed in this repository due to database usage policies, file-size constraints, and reproducibility best practice. Users should download raw and processed input files directly from GEO and the Genomic Data Commons using the accession numbers listed above.
+The validation workflow evaluates the frozen 150-gene genuine three-layer shared set.
 
-## Processed outputs
+## Data redistribution
 
-Selected processed outputs supporting the manuscript may be provided in the `results/` and `supplementary/` folders, including:
+Source GEO and TCGA/GDC datasets are not redistributed in this repository. Users should obtain source expression data and platform annotations directly from GEO and the GDC using the accession identifiers listed above and then process them with the scripts provided in this repository.
 
-- MLCLA-Net retained community outputs
-- baseline comparison workbooks
-- enrichment output summaries
-- external validation summaries
-- survival-support analysis outputs
-- figure source data
+No protected patient-level data are included in the public repository.
 
-## Reproducibility note
+## Repository-provided processed outputs
 
-The repository is intended to provide scripts, configuration files, example inputs, and selected processed outputs sufficient to reproduce the analytical workflow after users download the publicly available source datasets.
+Selected machine-readable outputs supporting the manuscript are provided under `results/` and `supplementary/`, including:
+
+- harmonized MLCLA-Net outputs;
+- structural benchmark summaries and community assignments;
+- the frozen 150-gene genuine three-layer shared set;
+- functional-enrichment summaries;
+- external-validation summaries;
+- manuscript and supplementary figure source outputs;
+- Supplementary Archive S1.
+
+The public repository does not contain survival-analysis outputs or module-level survival-support analyses because those analyses are not part of the final harmonized workflow.
+
+## Reproducibility
+
+The repository provides code, configuration files, example inputs, selected processed outputs, provenance information, and machine-readable supplementary material intended to support reproduction of the final analysis after the public source datasets have been obtained.
