@@ -148,7 +148,7 @@ Under this criterion:
 
 No qualifying MLCLA communities were identified at the prespecified sensitivity settings λ = 0.25, 0.50, or 1.00 either.
 
-Accordingly, the final downstream biological analyses use the **150 genuine three-layer shared genes** as the cross-disease molecular set rather than treating historical MLCLA community labels as validated cross-disease modules.
+Accordingly, the final downstream biological analyses use the **150 genuine three-layer shared genes** as the cross-disease molecular set rather than treating MLCLA community labels as validated cross-disease modules.
 
 ## Interlayer-coupling sensitivity
 
