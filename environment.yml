@@ -1,28 +1,20 @@
 name: mlcla-net
+
 channels:
   - conda-forge
-  - defaults
 
 dependencies:
-  - python=3.10
-  - numpy
-  - pandas
-  - scipy
-  - scikit-learn
-  - networkx
-  - python-louvain
-  - igraph
-  - leidenalg
-  - statsmodels
-  - lifelines
-  - matplotlib
-  - seaborn
-  - plotly
-  - openpyxl
-  - xlsxwriter
-  - pyyaml
-  - tqdm
-  - requests
+  - python=3.12
+  - numpy=1.26.4
+  - pandas=2.2.2
+  - scipy>=1.11,<2
+  - networkx=3.4.2
+  - python-louvain>=0.16,<0.17
+  - python-igraph=0.11.5
+  - leidenalg>=0.10,<0.12
+  - matplotlib>=3.8,<4
+  - openpyxl>=3.1,<4
+  - pyyaml>=6.0,<7
   - pip
   - pip:
-      - gseapy
+      - gseapy>=1.1,<2
