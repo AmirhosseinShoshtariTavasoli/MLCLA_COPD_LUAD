@@ -47,7 +47,7 @@ The final enrichment analysis includes:
 - Reactome;
 - WikiPathways.
 
-Historical community-specific enrichment outputs are not part of the final harmonized analysis.
+Community-specific enrichment outputs are not part of the final harmonized analysis.
 
 ### `external_validation/`
 
@@ -93,7 +93,7 @@ For the primary MLCLA-Net run:
 - internal interlayer alignment = 0.0178;
 - qualifying cross-disease communities = 0.
 
-Because no MLCLA community satisfied the prespecified cross-disease criterion, downstream biological interpretation is based on the frozen set of 150 genuine three-layer shared genes rather than historical retained-community labels.
+Because no MLCLA community satisfied the prespecified cross-disease criterion, downstream biological interpretation is based on the frozen set of 150 genuine three-layer shared genes rather than retained-community labels.
 
 ## Reproducibility
 
