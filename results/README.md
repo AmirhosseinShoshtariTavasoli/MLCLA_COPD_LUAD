@@ -64,7 +64,7 @@ Validation includes statistical support and directional concordance. Statistical
 
 Contains selected final manuscript and supplementary figure outputs and, where appropriate, source data required to reproduce those visualizations.
 
-Figures based on historical retained MLCLA communities are not part of the final harmonized analysis.
+Figures based on retained MLCLA communities are not part of the final harmonized analysis.
 
 ## Final harmonized MLCLA-Net summary
 
