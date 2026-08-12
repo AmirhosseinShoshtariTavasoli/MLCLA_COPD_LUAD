@@ -11,7 +11,4 @@ Reactome,Reactome_2022
 WikiPathways,WikiPathways_2024_Human
 significance_criterion,Adjusted P-value (FDR) < 0.05
 FDR_significant_annotations,78
-community_level_enrichment,Not carried forward in final harmonized analysis
-historical_miRNA_target_set_enrichment,Not carried forward in final harmonized analysis
-cross_method_biological_enrichment_scoring,Not carried forward in final harmonized analysis
 interpretation_rule,Overlapping database annotations are treated as convergent themes rather than independent discoveries
