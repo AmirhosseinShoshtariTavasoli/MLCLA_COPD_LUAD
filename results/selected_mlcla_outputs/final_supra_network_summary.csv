@@ -1,0 +1,18 @@
+category,metric,value,description
+Network,number_of_layers,3,COPD gene co-expression; miRNA-associated cross-regulatory; LUAD gene co-expression
+Network,COPD_layer_nodes,5076,Active node-layer objects
+Network,cross_regulatory_layer_nodes,1996,Active node-layer objects
+Network,LUAD_layer_nodes,2474,Active node-layer objects
+Network,total_node_layer_objects,9546,Sum across genuine layer memberships
+Network,COPD_intralayer_edges,138838,Unique undirected edges
+Network,cross_regulatory_intralayer_edges,3886,Unique undirected edges
+Network,LUAD_intralayer_edges,42629,Unique undirected edges
+Network,total_intralayer_edges,185353,Unique undirected edges
+Identity,COPD_cross_identity_links,1433,Genuine pairwise identifier links
+Identity,COPD_LUAD_identity_links,658,Genuine pairwise identifier links
+Identity,cross_LUAD_identity_links,228,Genuine pairwise identifier links
+Identity,total_identity_links,2319,Genuine pairwise identifier links
+Identity,identifiers_shared_in_at_least_2_layers,2019,After exclusion of 4 unresolved ambiguous matches
+Identity,genes_present_in_all_3_layers,150,Frozen genuine three-layer shared-gene set
+Network,total_supra_network_edges,187672,185353 intralayer + 2319 identity links
+Network,weighting,unweighted,All executable edge weights = 1.0

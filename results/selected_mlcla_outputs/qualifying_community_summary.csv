@@ -1,0 +1,8 @@
+criterion_or_setting,value,result_or_interpretation
+required_layers,3,Community must contain node-layer objects from all three biological layers
+minimum_genuine_three_layer_shared_genes,5,At least five genes genuinely represented in all three layers
+lambda_0.10_qualifying_communities,0,No qualifying MLCLA community
+lambda_0.25_qualifying_communities,0,No qualifying MLCLA community
+lambda_0.50_qualifying_communities,0,No qualifying MLCLA community
+lambda_1.00_qualifying_communities,0,No qualifying MLCLA community
+downstream_biological_basis,150 genuine three-layer shared genes,Historical retained-community labels are not used downstream

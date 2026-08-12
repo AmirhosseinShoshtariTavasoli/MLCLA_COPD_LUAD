@@ -1,0 +1,18 @@
+parameter_or_metric,value,description
+input_network,harmonized COPD-miRNA-LUAD three-layer supra-network,Final corrected executable network
+primary_interlayer_lambda,0.10,Prespecified primary coupling
+reward_rate,0.25,Linear reward-penalty reward parameter
+penalty_rate,0.05,Linear reward-penalty penalty parameter
+maximum_iterations,1000,Maximum allowed iterations
+early_stopping_patience,40,Iterations without objective improvement
+random_seed,42,Primary reproducibility seed
+objective,average intralayer modularity + lambda * interlayer identifier alignment,Global MLCLA objective
+best_iteration,92,Iteration with best global objective
+termination_iteration,132,Stopped after patience interval
+best_global_objective,0.5284,Primary best objective
+average_intralayer_modularity,0.5266,Mean modularity across three biological layers
+internal_interlayer_alignment,0.0178,Pairwise same-identifier alignment term
+COPD_layer_modularity,0.4093,Layer-specific modularity at best iteration
+cross_regulatory_layer_modularity,0.4737,Layer-specific modularity at best iteration
+LUAD_layer_modularity,0.6968,Layer-specific modularity at best iteration
+qualifying_communities,0,All 3 layers + >=5 genuine three-layer shared genes
