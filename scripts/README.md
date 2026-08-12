@@ -1,10 +1,158 @@
-# Structural Baseline Comparison
+# MLCLA-Net Analysis Scripts
 
-This directory contains the community-detection baselines and structural comparison utilities used to benchmark MLCLA-Net on the same harmonized, unweighted three-layer supra-network.
+This directory contains the reproducibility scripts for the MLCLA-Net COPD–LUAD multilayer transcriptomic analysis.
 
-## Methods
+The workflow is organized by analysis stage. Each subdirectory contains the scripts and local README needed for that stage.
 
-The final benchmark includes:
+## Directory structure
+
+```text
+scripts/
+├── 01_preprocessing/
+├── 02_differential_expression/
+├── 03_network_reconstruction/
+├── 04_mlcla_net/
+├── 05_baseline_comparison/
+├── 06_enrichment/
+├── 07_external_validation/
+├── 09_figures/
+└── _utils.py
+```
+
+`08_survival/` is intentionally absent because survival analysis is not part of the final harmonized manuscript workflow.
+
+`09_figures/` retains its original numbering to avoid unnecessary path changes across the repository.
+
+## Workflow overview
+
+### 01_preprocessing
+
+Prepares the COPD GSE38974 and TCGA-LUAD discovery expression matrices.
+
+Main tasks include:
+
+- probe-to-symbol or identifier-to-symbol harmonization;
+- log2 transformation where required;
+- quantile normalization for COPD microarray data;
+- explicit low-expression / low-variance filtering;
+- TCGA sample-barcode harmonization;
+- sample-level PCA and hierarchical-clustering QC;
+- matched miRNA–mRNA sample alignment.
+
+Final retained feature checkpoints:
+
+```text
+COPD miRNA                  378
+COPD mRNA-derived genes  15,641
+LUAD miRNA                1,046
+LUAD mRNA-derived genes 19,203
+```
+
+### 02_differential_expression
+
+Runs disease-specific differential-expression analysis separately for miRNAs and mRNA-derived gene features.
+
+Statistical design:
+
+```text
+test              Welch's two-sample t-test
+effect            mean(case) - mean(control)
+multiple testing  Benjamini-Hochberg
+significance      FDR <= 0.05
+```
+
+Final discovery checkpoints:
+
+```text
+COPD miRNA   112 significant
+COPD mRNA  1,847 significant
+LUAD miRNA   245 significant
+LUAD mRNA  3,972 significant
+```
+
+### 03_network_reconstruction
+
+Reconstructs disease-specific correlation networks used upstream of multilayer integration.
+
+Final executable gene-layer checkpoints:
+
+```text
+COPD gene layer
+  active node-layer objects  5,076
+  intralayer edges         138,838
+
+LUAD gene layer
+  active node-layer objects  2,474
+  intralayer edges          42,629
+```
+
+The final harmonized miRNA-associated cross-regulatory layer contains:
+
+```text
+active node-layer objects  1,996
+intralayer edges           3,886
+```
+
+The exact harmonized 3,886-edge cross-regulatory intermediate should be treated as an audited workflow input rather than reconstructed by an arbitrary merge of broader disease-specific association networks.
+
+### 04_mlcla_net
+
+Builds the harmonized supra-network and runs MLCLA-Net.
+
+Final supra-network:
+
+```text
+COPD gene layer                         5,076 nodes
+miRNA-associated cross-regulatory       1,996 nodes
+LUAD gene layer                         2,474 nodes
+
+total node-layer objects                9,546
+unique intralayer edges               185,353
+pairwise interlayer identity links      2,319
+total supra-network edges             187,672
+genuine three-layer shared genes          150
+```
+
+All executable edges are unweighted:
+
+```text
+weight = 1.0
+```
+
+Primary MLCLA parameters:
+
+```text
+lambda                0.10
+reward rate           0.25
+penalty rate          0.05
+maximum iterations    1000
+early-stop patience   40
+seed                   42
+```
+
+Primary-run checkpoints:
+
+```text
+best iteration                    92
+termination iteration            132
+global objective              0.5284
+average intralayer modularity 0.5266
+interlayer alignment          0.0178
+```
+
+Sensitivity runs use:
+
+```text
+lambda = 0.10, 0.25, 0.50, 1.00
+```
+
+No tested lambda produced a qualifying MLCLA community.
+
+### 05_baseline_comparison
+
+Benchmarks MLCLA-Net against structural community-detection baselines on the same harmonized unweighted supra-network.
+
+Methods:
 
 - MLCLA-Net
 - Louvain
@@ -13,168 +161,108 @@ The final benchmark includes:
 - Greedy Modularity
 - Connected Components
 
-Connected Components is included as a broad structural control rather than as a selective community-detection solution.
+Connected Components is treated as a broad structural control.
 
-## Benchmark topology
+The benchmark is structural only and does not include enrichment, survival, candidate-yield, or composite biological scores.
 
-All methods use the same executable supra-network:
+### 06_enrichment
 
-```text
-node-layer objects = 9,546
-edges              = 187,672
-weighting          = unweighted
-edge weight        = 1.0 for every executable edge
-```
+Runs functional enrichment for the frozen genuine three-layer shared-gene set.
 
-The baseline scripts reject non-unit executable weights.
-
-## Implementations and settings
-
-### Louvain
+Analysis design:
 
 ```text
-implementation = python-louvain best_partition
-resolution     = 1.0
-seed           = 42
+foreground     150 genuine three-layer genes
+background   7,084 harmonized-network gene-like identifiers
+engine       GSEApy / Enrichr
+criterion    adjusted P-value (FDR) < 0.05
 ```
 
-### Leiden
+Libraries:
 
 ```text
-implementation = leidenalg
-partition      = ModularityVertexPartition
-seed           = 42
+GO_Biological_Process_2025
+GO_Molecular_Function_2025
+GO_Cellular_Component_2025
+KEGG_2021_Human
+Reactome_2022
+WikiPathways_2024_Human
 ```
 
-### Label Propagation
+Final result:
 
 ```text
-implementation = networkx asyn_lpa_communities
-seed           = 42
+78 FDR-significant annotations
 ```
 
-### Greedy Modularity
+Community-specific and baseline-method enrichment are not part of the final harmonized workflow.
+
+### 07_external_validation
+
+Validates the frozen 150-gene shared set in four independent GEO cohorts:
 
 ```text
-implementation = igraph community_fastgreedy
+GSE32863  LUAD
+GSE19804  LUAD
+GSE57148  COPD
+GSE76925  COPD
 ```
 
-### Connected Components
+For each dataset:
+
+1. Welch's t-test is performed across all available genes;
+2. Benjamini-Hochberg correction is applied across all genes tested;
+3. the frozen 150-gene set is extracted only after dataset-wide correction.
+
+Final repeated-support checkpoints:
 
 ```text
-implementation = networkx connected_components
-role           = structural control
+82 / 150 genes
+FDR-supported in >=1 LUAD cohort
+and >=1 COPD cohort
+
+13 genes
+FDR-supported in all four cohorts
 ```
 
-## Community labels
+No module-level Fisher exact test is part of the final workflow.
 
-Baseline communities are relabeled deterministically after detection by:
+### 09_figures
 
-1. decreasing community size;
-2. lexicographic order of the smallest node identifier as a tie-breaker.
-
-Labels therefore use forms such as:
+Generates the nine main manuscript figures from finalized upstream outputs.
 
 ```text
-Leiden_00003
-GreedyModularity_00002
-ConnectedComponents_00000
+Figure 1  MLCLA-Net workflow
+Figure 2  COPD transcriptomic/network overview
+Figure 3  LUAD transcriptomic/network overview
+Figure 4  harmonized three-layer supra-network architecture
+Figure 5  MLCLA convergence profile
+Figure 6  lambda-sensitivity trade-off
+Figure 7  structural baseline benchmark
+Figure 8  external validation
+Figure 9  functional enrichment and external support
 ```
 
-## Structural metrics
+Supplementary Figures S1–S5 are maintained separately in the supplementary-material package.
 
-`compare_methods.py` computes:
+## Shared utility module
 
-- total communities;
-- largest-community size;
-- number of communities spanning all three layers;
-- number of qualifying communities;
-- unique frozen shared genes represented in qualifying communities;
-- strict three-layer shared-gene alignment;
-- whole-supra-network modularity;
-- COPD intralayer modularity;
-- cross-regulatory intralayer modularity;
-- LUAD intralayer modularity;
-- average intralayer modularity;
-- baseline runtime when a method run-summary file is supplied.
+`scripts/_utils.py` provides common:
 
-The benchmark is structural only. Enrichment, survival, candidate yield, and composite biological-ranking scores are not part of this comparison.
+- table I/O;
+- YAML loading;
+- logging;
+- log2 transformation;
+- quantile normalization;
+- probe-to-symbol collapse;
+- Benjamini-Hochberg correction.
 
-## Two distinct cross-layer definitions
+## Reproducibility notes
 
-### Qualifying community
+Run scripts from the repository root so relative paths resolve consistently.
 
-A community qualifies when:
+The public workflow should use only the final harmonized inputs and outputs. Raw or protected patient-level data should not be committed to the repository.
 
-1. it contains node-layer objects from all three biological layers; and
-2. it contains at least five genes from the frozen 150-gene genuine three-layer shared set.
+Where the final manuscript does not uniquely preserve a numerical preprocessing or filtering threshold, the scripts require that parameter explicitly rather than embedding an undocumented constant.
 
-A frozen gene can contribute to this count when it is represented in the community; its three layer-specific copies do not need to share that community label.
-
-### Strict alignment
-
-Strict alignment is a separate cross-method metric.
-
-A frozen shared gene is strictly aligned only when its COPD, cross-regulatory, and LUAD layer-specific copies are all assigned to the same community.
-
-## Running the baseline methods
-
-From the repository root:
-
-```bash
-python scripts/05_baseline_comparison/run_louvain.py \
-  --supra-edges results/selected_mlcla_outputs/supra_edges.csv
-
-python scripts/05_baseline_comparison/run_leiden.py \
-  --supra-edges results/selected_mlcla_outputs/supra_edges.csv
-
-python scripts/05_baseline_comparison/run_label_propagation.py \
-  --supra-edges results/selected_mlcla_outputs/supra_edges.csv
-
-python scripts/05_baseline_comparison/run_greedy_modularity.py \
-  --supra-edges results/selected_mlcla_outputs/supra_edges.csv
-
-python scripts/05_baseline_comparison/run_connected_components.py \
-  --supra-edges results/selected_mlcla_outputs/supra_edges.csv
-```
-
-## Comparing MLCLA-Net and baseline partitions
-
-Example:
-
-```bash
-python scripts/05_baseline_comparison/compare_methods.py \
-  --supra-edges results/selected_mlcla_outputs/supra_edges.csv \
-  --shared-genes results/selected_mlcla_outputs/genuine_three_layer_shared_genes_150.csv \
-  --assignment MLCLA=results/selected_mlcla_outputs/MLCLA_primary_community_assignments.csv \
-  --assignment Louvain=results/baseline_comparison/louvain_assignments.csv \
-  --assignment Leiden=results/baseline_comparison/leiden_assignments.csv \
-  --assignment LabelPropagation=results/baseline_comparison/label_propagation_assignments.csv \
-  --assignment GreedyModularity=results/baseline_comparison/greedy_modularity_assignments.csv \
-  --assignment ConnectedComponents=results/baseline_comparison/connected_components_assignments.csv \
-  --runtime-summary Louvain=results/baseline_comparison/louvain_run_summary.csv \
-  --runtime-summary Leiden=results/baseline_comparison/leiden_run_summary.csv \
-  --runtime-summary LabelPropagation=results/baseline_comparison/label_propagation_run_summary.csv \
-  --runtime-summary GreedyModularity=results/baseline_comparison/greedy_modularity_run_summary.csv \
-  --runtime-summary ConnectedComponents=results/baseline_comparison/connected_components_run_summary.csv
-```
-
-To verify structural outputs against the manuscript-reported benchmark, add:
-
-```text
---validate-final
-```
-
-Runtime is intentionally excluded from this exact validation because elapsed time is hardware- and environment-dependent. The manuscript-reported baseline runtimes describe the original benchmark execution environment.
-
-## Outputs
-
-`compare_methods.py` writes:
-
-```text
-structural_benchmark_summary.csv
-community_detail.csv
-shared_gene_alignment_detail.csv
-qualifying_communities.csv
-benchmark_configuration.csv
-```
+Validation flags throughout the repository are designed to verify reported manuscript checkpoints. They do not force or manufacture those results.
