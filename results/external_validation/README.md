@@ -84,8 +84,8 @@ LMNB2 was upregulated in all four cohorts and represents the clearest same-direc
 
 ## Scope and interpretation
 
-The corrected workflow does **not** perform module-level Fisher exact tests because no corrected MLCLA community satisfied the prespecified qualifying criterion.
+The workflow does **not** perform module-level Fisher exact tests because no corrected MLCLA community satisfied the prespecified qualifying criterion.
 
-Historical module-level and survival-based validation results are not part of the final harmonized analysis and should not be added to this folder.
+Module-level and survival-based validation results are not part of the final harmonized analysis and should not be added to this folder.
 
 External statistical replication provides independent expression-level support for the shared-gene set. It does not establish direct miRNA-mRNA regulation, causal equivalence between COPD and LUAD, or preservation of the complete multilayer topology.
