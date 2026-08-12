@@ -173,7 +173,7 @@ community_qualification:
   qualifying_communities_all_tested_lambdas: 0
 
 benchmarking:
-  topology: "same corrected unweighted supra-network"
+  topology: "same harmonized unweighted supra-network"
   methods:
     - "MLCLA-Net"
     - "Louvain"
