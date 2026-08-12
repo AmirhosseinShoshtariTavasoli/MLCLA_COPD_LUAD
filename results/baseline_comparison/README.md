@@ -1,12 +1,12 @@
 # Baseline Comparison
 
-This folder contains selected machine-readable summary outputs from the **final corrected structural benchmark** reported for MLCLA-Net.
+This folder contains selected machine-readable summary outputs from the **final structural benchmark** reported for MLCLA-Net.
 
 The final benchmark compares MLCLA-Net with Louvain, Leiden, asynchronous label propagation, greedy modularity, and connected components on the same harmonized **unweighted** three-layer supra-network.
 
 ## Important scope
 
-The final manuscript benchmark is restricted to **structural partition properties**. Historical composite scores based on candidate yield, enrichment support, survival support, or previous retained MLCLA communities are not part of the corrected benchmark and are not reproduced here.
+The final manuscript benchmark is restricted to **structural partition properties**. Historical composite scores based on candidate yield, enrichment support, survival support, or previous retained MLCLA communities are not part of the finalize benchmark and are not reproduced here.
 
 The benchmark evaluates:
 
