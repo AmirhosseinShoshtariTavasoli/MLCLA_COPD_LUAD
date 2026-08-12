@@ -1,5 +1,5 @@
 parameter_or_metric,value,description
-input_network,harmonized COPD-miRNA-LUAD three-layer supra-network,Final corrected executable network
+input_network,harmonized COPD-miRNA-LUAD three-layer supra-network,Final harmonized executable network
 primary_interlayer_lambda,0.10,Prespecified primary coupling
 reward_rate,0.25,Linear reward-penalty reward parameter
 penalty_rate,0.05,Linear reward-penalty penalty parameter
