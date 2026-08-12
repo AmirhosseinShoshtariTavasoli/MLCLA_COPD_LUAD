@@ -1,0 +1,7 @@
+method,communities,largest_community,three_layer_communities,qualifying_communities,unique_qualifying_shared_genes,strict_aligned_genes_n,strict_alignment_fraction,supra_modularity,COPD_modularity,cross_regulatory_modularity,LUAD_modularity,average_intralayer_modularity,runtime_seconds
+MLCLA,518,1631,1,0,0,1,0.0067,0.5637,0.4093,0.4737,0.6968,0.5266,
+Louvain,177,2021,14,0,0,17,0.1133,0.6339,0.4783,0.2281,0.7092,0.4719,1.009
+Leiden,165,1543,14,1,5,24,0.16,0.6339,0.4909,0.2393,0.7092,0.4798,0.375
+LabelPropagation,443,4713,8,0,0,5,0.0333,0.4647,0.1146,0.358,0.7036,0.3921,0.547
+GreedyModularity,217,2484,8,2,12,27,0.18,0.5566,0.3133,0.2076,0.5339,0.3516,0.899
+ConnectedComponents,144,9115,1,1,150,150,1.0,0.0047,0.0003,0.08,0.0114,0.0306,0.013

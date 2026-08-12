@@ -1,0 +1,7 @@
+method,total_communities,median_size,mean_size,q1_size,q3_size,min_size,max_size,three_layer_communities,qualifying_communities,max_genuine_shared_genes_in_one_community
+MLCLA,518,2.0,18.429,2.0,4.0,1,1631,1,0,1
+Louvain,177,2.0,53.932,2.0,3.0,2,2021,14,0,4
+Leiden,165,2.0,57.855,2.0,3.0,2,1543,14,1,5
+LabelPropagation,443,2.0,21.549,2.0,3.0,2,4713,8,0,1
+GreedyModularity,217,2.0,43.991,2.0,3.0,2,2484,8,2,7
+ConnectedComponents,144,2.0,66.292,2.0,2.0,2,9115,1,1,150

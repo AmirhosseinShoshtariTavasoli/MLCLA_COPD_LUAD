@@ -1,0 +1,8 @@
+method,community,community_size,genuine_shared_genes_n,genuine_shared_genes,qualifies
+MLCLA,None,0,0,None,No
+Louvain,None,0,0,None,No
+Leiden,Leiden_00003,961,5,HOXB4;OBSCN;PMAIP1;S100A9;UNC13B,Yes
+LabelPropagation,None,0,0,None,No
+GreedyModularity,GreedyModularity_00002,2042,7,ANTXR2;CAV1;CAV2;GSTP1;LMO7;PAM;PTPRB,Yes
+GreedyModularity,GreedyModularity_00006,1720,5,CES1;KCNN3;PACSIN3;TXNIP;UNC13B,Yes
+ConnectedComponents,ConnectedComponents_00000,9115,150,All 150 genes listed in genuine_three_layer_shared_genes_150.csv,Yes

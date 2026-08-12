@@ -1,0 +1,15 @@
+parameter,value
+network,Harmonized three-layer supra-network
+node_layer_objects,9546
+edges,187672
+weighting,Unweighted; all executable edge weights = 1.0
+frozen_genuine_shared_gene_set,150 genes
+MLCLA_seed,42
+Louvain_resolution_seed,1.0 / 42
+Leiden_partition_seed,ModularityVertexPartition / 42
+LabelPropagation_seed,42
+Greedy_implementation,igraph community_fastgreedy
+qualifying_community_rule,All 3 layers + >=5 frozen genuine three-layer shared genes
+strict_alignment_definition,All three genuine layer-specific copies assigned to the same community
+runtime_note,MLCLA runtime was not captured and should not be used for direct runtime ranking against baseline methods
+historical_composite_benchmark,Not used in the corrected final benchmark
