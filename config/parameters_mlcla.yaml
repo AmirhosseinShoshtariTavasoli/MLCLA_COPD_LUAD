@@ -35,7 +35,7 @@ network:
   topology:
     weighted: false
     executable_edge_weight: 1.0
-    note: "The corrected executable multilayer topology is unweighted because comparable numerical edge weights were not available across all layers."
+    note: "The executable multilayer topology is unweighted because comparable numerical edge weights were not available across all layers."
 
 optimization:
   primary_interlayer_coupling_lambda: 0.10
@@ -90,8 +90,7 @@ community_results:
   sensitivity_lambda_0_50_qualifying_communities: 0
   sensitivity_lambda_1_00_qualifying_communities: 0
   downstream_biological_set: "150 genuine three-layer shared genes"
-  historical_retained_community_labels_used_downstream: false
-
+  
 sensitivity_results:
   - lambda: 0.10
     best_iteration: 92
