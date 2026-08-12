@@ -1,32 +1,20 @@
 # Core scientific computing
-numpy
-pandas
-scipy
-scikit-learn
+numpy==1.26.4
+pandas==2.2.2
+scipy>=1.11,<2
 
 # Network analysis
-networkx
-python-louvain
-igraph
-leidenalg
+networkx==3.4.2
+python-louvain>=0.16,<0.17
+igraph==0.11.5
+leidenalg>=0.10,<0.12
 
-# Statistics and survival analysis
-statsmodels
-lifelines
+# Functional enrichment
+gseapy>=1.1,<2
 
-# Enrichment analysis
-gseapy
+# Plotting
+matplotlib>=3.8,<4
 
-# Plotting and visualization
-matplotlib
-seaborn
-plotly
-
-# Excel and file I/O
-openpyxl
-xlsxwriter
-
-# Utilities
-pyyaml
-tqdm
-requests
+# File and configuration I/O
+openpyxl>=3.1,<4
+PyYAML>=6.0,<7
