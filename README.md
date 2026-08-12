@@ -24,7 +24,7 @@ The workflow includes:
 * Generation of manuscript and supplementary outputs
 * Reproducibility and provenance reporting
 
-The final harmonized analysis distinguishes **shared molecular identity** from **shared community structure**. Although 150 genes were genuinely represented across all three layers, no MLCLA community satisfied the prespecified cross-disease qualifying criterion in the primary analysis. Downstream biological interpretation therefore focuses on the genuine 150-gene three-layer shared set rather than on historical retained MLCLA community labels.
+The final harmonized analysis distinguishes **shared molecular identity** from **shared community structure**. Although 150 genes were genuinely represented across all three layers, no MLCLA community satisfied the prespecified cross-disease qualifying criterion in the primary analysis. Downstream biological analyses are based on the frozen 150-gene genuine three-layer shared set.
 
 ## Repository structure
 
