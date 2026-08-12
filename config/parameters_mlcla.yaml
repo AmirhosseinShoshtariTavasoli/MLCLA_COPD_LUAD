@@ -1,10 +1,10 @@
 # MLCLA-Net algorithm parameters
-# These parameters correspond to the selected MLCLA run reported in the manuscript.
+# Final harmonized configuration reported in the manuscript and Supplementary Materials.
 
 mlcla:
   algorithm_name: "Multilayer Cellular Learning Automata"
   framework_name: "MLCLA-Net"
-  selected_run_name: "MLCLA-Net selected run"
+  analysis_name: "Final harmonized COPD-LUAD three-layer analysis"
   random_seed: 42
 
 network:
@@ -12,70 +12,146 @@ network:
   layers:
     - name: "COPD_gene_coexpression"
       description: "COPD gene co-expression layer reconstructed from mRNA expression profiles"
+      node_layer_objects: 5076
+      intralayer_edges: 138838
+
     - name: "miRNA_associated_cross_regulatory"
       description: "miRNA-associated cross-regulatory layer"
+      node_layer_objects: 1996
+      intralayer_edges: 3886
+
     - name: "LUAD_gene_coexpression"
       description: "LUAD gene co-expression layer reconstructed from mRNA expression profiles"
+      node_layer_objects: 2474
+      intralayer_edges: 42629
 
-  node_layer_objects: 24150
-  supra_network_edges: 209503
-  nodes_per_layer: 8050
+  total_node_layer_objects: 9546
+  unique_intralayer_edges: 185353
+  pairwise_interlayer_identity_links: 2319
+  total_supra_network_edges: 187672
+  identifiers_represented_in_at_least_two_layers: 2019
+  genuine_three_layer_shared_genes: 150
+
+  topology:
+    weighted: false
+    executable_edge_weight: 1.0
+    note: "The corrected executable multilayer topology is unweighted because comparable numerical edge weights were not available across all layers."
 
 optimization:
+  primary_interlayer_coupling_lambda: 0.10
+  sensitivity_interlayer_coupling_lambdas:
+    - 0.25
+    - 0.50
+    - 1.00
   max_iterations: 1000
-  best_iteration: 282
   early_stopping_patience: 40
-  interlayer_coupling_lambda: 0.1
   reward_rate: 0.25
   penalty_rate: 0.05
+  random_seed: 42
 
 learning_automata:
-  node_representation: "each node-layer object is treated as a learning automaton"
+  node_representation: "Each node-layer object is treated as a learning automaton."
   action_space:
     - "current community label"
     - "labels of intralayer neighbors"
-    - "labels of same-identifier counterparts in other layers"
-  initialization: "nodes sharing the same base identifier across two or more layers are initialized with a common base-label seed"
+    - "labels of same-identifier counterparts represented in other layers"
+  cross_layer_initialization: "Node-layer objects with genuine same-identifier correspondence are initialized consistently at the biological-identifier level."
+  initial_action_probabilities: "Uniform across the candidate actions available at iteration 0."
   update_rule: "linear reward-penalty"
   local_response_components:
     - "intralayer neighborhood agreement"
-    - "interlayer same-identifier alignment"
+    - "cross-layer same-identifier correspondence"
 
 objective:
-  global_objective: "average weighted intralayer modularity plus interlayer alignment term"
-  final_objective_score: 0.8935
-  average_intralayer_modularity: 0.3516
-  interlayer_alignment: 0.4264
+  definition: "average intralayer modularity + lambda * interlayer identifier alignment"
+  primary_lambda: 0.10
+  best_global_objective: 0.5284
+  best_average_intralayer_modularity: 0.5266
+  best_internal_interlayer_alignment: 0.0178
 
-community_filtering:
-  retained_community_criteria:
-    required_layers: 3
-    minimum_shared_identifiers: 5
-  retained_communities: 5
-  unique_shared_identifiers: 228
+primary_run:
+  best_iteration: 92
+  termination_iteration: 132
+  termination_reason: "No objective improvement during the predefined 40-iteration early-stopping patience interval."
+
+layer_specific_modularity_at_best_iteration:
+  COPD_gene_coexpression: 0.4093
+  miRNA_associated_cross_regulatory: 0.4737
+  LUAD_gene_coexpression: 0.6968
+
+qualifying_community_rule:
+  required_layers: 3
+  minimum_genuine_three_layer_shared_genes: 5
+  interpretation: "A qualifying cross-disease community must contain node-layer objects from all three biological layers and at least five genes genuinely represented in all three layers."
+
+community_results:
+  primary_lambda_0_10_qualifying_communities: 0
+  sensitivity_lambda_0_25_qualifying_communities: 0
+  sensitivity_lambda_0_50_qualifying_communities: 0
+  sensitivity_lambda_1_00_qualifying_communities: 0
+  downstream_biological_set: "150 genuine three-layer shared genes"
+  historical_retained_community_labels_used_downstream: false
+
+sensitivity_results:
+  - lambda: 0.10
+    best_iteration: 92
+    termination_iteration: 132
+    global_objective: 0.5284
+    average_intralayer_modularity: 0.5266
+    internal_alignment: 0.0178
+    qualifying_communities: 0
+
+  - lambda: 0.25
+    best_iteration: 246
+    termination_iteration: 286
+    global_objective: 0.5566
+    average_intralayer_modularity: 0.5266
+    internal_alignment: 0.1200
+    qualifying_communities: 0
+
+  - lambda: 0.50
+    best_iteration: 122
+    termination_iteration: 162
+    global_objective: 0.5817
+    average_intralayer_modularity: 0.3583
+    internal_alignment: 0.4467
+    qualifying_communities: 0
+
+  - lambda: 1.00
+    best_iteration: 488
+    termination_iteration: 528
+    global_objective: 1.2074
+    average_intralayer_modularity: 0.2074
+    internal_alignment: 1.0000
+    qualifying_communities: 0
+
+sensitivity_interpretation:
+  objective_comparability: "Global objective values across lambda settings are not directly comparable as standalone partition-quality measures because lambda contributes directly to the objective."
+  structural_tradeoff: "Average intralayer modularity and interlayer alignment should be interpreted separately."
 
 complexity:
   symbols:
     V: "number of node-layer objects"
     E: "number of supra-network edges"
     T: "number of MLCLA optimization iterations"
-    a_avg: "average candidate-action set size per node-layer object"
+    a_bar: "average candidate-action-set size per node-layer object"
   supra_network_construction: "O(V + E)"
-  per_iteration: "O(E + V * a_avg)"
-  full_optimization: "O(T * (E + V * a_avg))"
-  memory_usage: "O(E + V * a_avg)"
+  per_iteration: "O(a_bar * E + E + V)"
+  full_optimization: "O(T * (a_bar * E + E + V))"
+  dominant_term_approximation: "O(T * a_bar * E)"
+  memory_usage: "O(V + E + V * a_bar)"
 
 convergence:
   monitored_metrics:
     - "global objective score"
     - "average intralayer modularity"
-    - "interlayer same-identifier alignment"
-  convergence_interpretation: "best objective reached before maximum iteration limit"
+    - "interlayer identifier alignment"
+    - "iteration-wise label changes"
+  primary_best_iteration: 92
+  primary_termination_iteration: 132
   convergence_figure: "Figure 5"
 
-outputs:
-  community_assignments: "results/selected_mlcla_outputs/community_assignments.csv"
-  retained_communities: "results/selected_mlcla_outputs/retained_communities.csv"
-  shared_identifier_assignments: "results/selected_mlcla_outputs/shared_identifier_assignments.csv"
-  optimization_history: "results/selected_mlcla_outputs/optimization_history.csv"
-  convergence_plot: "results/figures/Figure5_MLCLA_convergence_profile.png"
+reproducibility:
+  final_network_authority: "harmonized supra-network"
+  final_shared_gene_set_size: 150
+  ambiguous_or_date_like_identifiers_excluded_from_frozen_shared_gene_set: true
