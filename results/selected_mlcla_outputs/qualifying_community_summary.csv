@@ -5,4 +5,4 @@ lambda_0.10_qualifying_communities,0,No qualifying MLCLA community
 lambda_0.25_qualifying_communities,0,No qualifying MLCLA community
 lambda_0.50_qualifying_communities,0,No qualifying MLCLA community
 lambda_1.00_qualifying_communities,0,No qualifying MLCLA community
-downstream_biological_basis,150 genuine three-layer shared genes,Historical retained-community labels are not used downstream
+downstream_biological_basis,150 genuine three-layer shared genes,Downstream biological interpretation uses the 150 genuine three-layer shared genes
