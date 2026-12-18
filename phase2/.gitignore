@@ -1,0 +1,17 @@
+# Generated and private source artifacts must not enter Git.
+**/__pycache__/
+*.pyc
+.venv*/
+**/LOCAL_ONLY/
+workflow/**/Results/
+workflow/**/References/
+**/Data/*.zip
+**/Data/*.npz
+**/Data/*.npy
+**/Data/*.tsv
+**/Data/*.csv
+**/LOCAL_PRIVATE/
+Rebuilt/
+*.log
+.env
+.env.*

@@ -1,0 +1,26 @@
+MLCLA-Net Phase 2 | Step 07B | Held-out cohort acquisition and audit
+
+Extract to phase 2. Open the folder containing Scripts, Data, Protocols.
+From that folder, use absolute paths to earlier artifacts (to avoid nested paths):
+$phase2 = "C:\path\to\phase 2"
+py -3.12 .\Scripts\MLCLA_P2_Step07B.py --step07a "$phase2\MLCLA_Phase2_Step07A\MLCLA_Phase2_Step07A\Results\Step07A\20261218T062649_745407Z" --hgnc "$phase2\MLCLA_Phase2_Step04E\References\hgnc_complete_set.txt"
+
+Downloads processed GEO series matrices and platform annotations on first run.
+No new Python packages should be needed. Keep downloaded References and
+provenance JSON files. If automatic downloads fail, get the exact filename(s)
+from these NCBI URLs, place them in References, then rerun the same command:
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE103nnn/GSE103174/matrix/GSE103174_series_matrix.txt.gz
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE31nnn/GSE31210/matrix/GSE31210_series_matrix.txt.gz
+https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL13nnn/GPL13667/annot/GPL13667.annot.gz
+https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz
+If annotations are not available/unusable the script attempts original SOFT:
+https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL13nnn/GPL13667/soft/GPL13667_family.soft.gz
+https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/soft/GPL570_family.soft.gz
+
+No expression effects or module validation are computed in this step.
+Do not delete or re-download the original pinned HGNC file.
+Send terminal output and Step07B_review_bundle.zip.
+Keep LOCAL_ONLY and References. Do not upload subject-level expression or metadata.
+Optional tests: py -3.12 .\Tests\test_step07b.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

@@ -1,0 +1,38 @@
+MLCLA-Net Phase 2 | Step 04B | source schema and sample matching audit
+
+The user's Step04A review contained 8,909 candidates, 2/2 exact historical
+sources, and 0 scan errors. This package pins that review and shortlists
+132 candidate occurrences across 69 filenames, including alternative
+COPD source matrices, original and rebuilt TCGA-LUAD data generations,
+associated metadata, and the four external GEO datasets.
+
+1. Extract the package into phase 2\MLCLA_Phase2_Step04B.
+2. From your Step04A folder, run in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step04B"
+   py -3.12 .\Scripts\MLCLA_P2_Step04B.py --step04a "..\MLCLA_Phase2_Step04A\Results\Step04A\20261217T145759_674531Z"
+
+Use the exact successful Step04A run that was uploaded. It must still
+contain Step04A_review_bundle.zip and the two LOCAL_ONLY files. The script
+verifies the review digest and candidate IDs and resolves the original
+Phase 1 root. It does not change or copy source matrices, or execute
+historical code. Python's standard library is sufficient.
+
+Scanning roughly 2 GB of selected original files and reading the distinct
+matrix contents may take several minutes or longer, especially for
+compressed or OneDrive cloud-only files. Progress is printed every 10
+candidate occurrences. It hashes bytes, deduplicates identical copies
+within a dataset/modality/generation/role, counts matrix dimensions and
+checks candidate column identifiers. Matrix numeric previews are only the
+first 64 feature rows (not full numeric validation). A metadata failure is
+reported by candidate ID so we can investigate; no automatic pairing,
+source selection, normalization, or network rebuilding is performed.
+
+3. Send terminal output plus Results\Step04B\<timestamp>\Step04B_review_bundle.zip.
+   No source expression values, raw sample identifiers, subject IDs, or
+   local absolute paths are included. Keep the Step04A LOCAL_ONLY files.
+
+Optional: py -3.12 .\Tests\test_step04b.py
+          py -3.12 .\Tests\test_integration.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

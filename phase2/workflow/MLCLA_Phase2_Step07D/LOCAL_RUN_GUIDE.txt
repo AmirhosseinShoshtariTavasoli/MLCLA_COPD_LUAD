@@ -1,0 +1,21 @@
+MLCLA-Net Phase 2 | Step07D | Covariate and non-disease sensitivity
+
+Extract to phase 2. Open the folder containing Scripts, Data, Protocols
+and Tests (avoid ambiguity if Windows creates an extra nesting).
+In PowerShell, set the path variable explicitly, then run:
+
+$phase2 = "C:\path\to\phase 2"
+py -3.12 .\Scripts\MLCLA_P2_Step07D.py --step07a "$phase2\MLCLA_Phase2_Step07A\MLCLA_Phase2_Step07A\Results\Step07A\20261218T062649_745407Z" --step07b "$phase2\MLCLA_Phase2_Step07B\MLCLA_Phase2_Step07B\Results\Step07B\20261218T064740_577929Z" --step07c "$phase2\MLCLA_Phase2_Step07C\MLCLA_Phase2_Step07C\Results\Step07C\20261218T070445_782141Z"
+
+If the Step07B References were moved, supply --reference-dir
+with their exact full path. No new downloads or packages are intended.
+No earlier results or Phase 1 files are modified. The primary findings
+remain frozen; this is a secondary sensitivity analysis.
+
+Send terminal output and Step07D_review_bundle.zip, regardless of outcome.
+Keep LOCAL_ONLY and previous References locally. Do not upload expression
+or individual metadata.
+
+Optional checks: py -3.12 .\Tests\test_step07d.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

@@ -1,0 +1,10 @@
+{
+  "backbone_topology_reproduced": true,
+  "community_detection": false,
+  "external_miRNA_validation": false,
+  "old_evidence_summary_rows_reproduced": 8,
+  "phase1_modified": false,
+  "regulatory_primary_edges_accepted": false,
+  "source_release_verified": false,
+  "status": "ARCHIVED_TARGET_PMID_DIAGNOSTIC_COMPLETE_REVIEW_REQUIRED"
+}

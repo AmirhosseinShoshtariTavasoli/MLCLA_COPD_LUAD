@@ -1,0 +1,5 @@
+﻿Graph,Stability,COPD genes,LUAD genes,COPD edges,LUAD edges,Identity links,Shared pairs
+positive 60,12/20,"2,934","6,243","2,465","9,502","1,596",68
+positive 80,16/20,"1,850","5,301","1,317","7,115",873,46
+negative 60,12/20,"1,217","1,357",777,"1,062",155,0
+negative 80,16/20,665,793,379,535,48,0

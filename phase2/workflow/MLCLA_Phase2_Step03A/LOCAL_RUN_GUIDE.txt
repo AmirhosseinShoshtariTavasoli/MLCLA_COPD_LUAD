@@ -1,0 +1,34 @@
+MLCLA-Net Phase 2 | Step 03A
+Controlled adaptive learning ablation
+
+Step 02 review: all nine file hashes verified. All scientific results
+and assignments reproduced on the user's machine.
+
+Step 03A examines whether adaptive probability updates help beyond uniform
+random proposals and conventional greedy moves under the same objective.
+The study varies group sizes, degree heterogeneity, overlap and mixing,
+and uses both conserved-community and negative controls.
+
+To run this step:
+1. Extract the outer ZIP into a new MLCLA_Phase2_Step03A folder under phase 2.
+2. Open that folder in your VS Code PowerShell terminal.
+3. Run:
+
+    py -3.12 .\Scripts\MLCLA_P2_Step03A.py
+
+No extra Python packages are needed for the primary script.
+There are 18 graphs, 3 optimization seeds and 6 method settings (324 runs).
+A progress line prints after each graph. Read the included results and
+protocol. The script creates a timestamped output folder under
+Results/Step03A without accessing or changing Phase 1 or Step 02.
+
+Send the terminal output and newly generated Step03A_review_bundle.zip.
+
+Optional software check:
+
+    py -3.12 .\Tests\test_step03A.py
+
+An extra independent verification script uses scipy and scikit-learn;
+it is not needed to run the primary analysis.
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

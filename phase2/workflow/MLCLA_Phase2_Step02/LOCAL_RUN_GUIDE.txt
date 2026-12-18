@@ -1,0 +1,33 @@
+MLCLA-Net | Phase 2 | Step 02
+Objective-function and optimizer diagnosis
+17 December 2026
+
+STEP 01 REVIEW
+All five reported reference hashes from Supplementary Table S4.5 match
+the local Phase 1 archive. The selected-file search confirmed 13 of 489
+reference members locally, while the other inputs remain available in
+our pinned reference ZIP. The latest uploaded Step 01 bundle is included.
+The original recovery audit and its hashes were reproduced. No additional
+Phase 1 scan is required for Step 02.
+
+RUN
+1. Place the outer ZIP in your existing "phase 2" folder.
+2. Extract its contents into a new folder named MLCLA_Phase2_Step02.
+3. Open that folder in the VS Code PowerShell terminal.
+
+    py -3.12 .\Scripts\MLCLA_P2_Step02.py
+
+The script uses Python standard-library modules only. It reads Data,
+writes a timestamped Results/Step02 subfolder and never accesses Phase 1.
+An included completed execution provides the reference comparison.
+The terminal prints the path to the freshly generated review bundle.
+
+Send the terminal output and that Step02_review_bundle.zip.
+
+Optional correctness check
+    py -3.12 .\Tests\test_step02.py
+
+Read Protocols/Step02_methods.md for the complete diagnostic, equations,
+limitations and next experiment.
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

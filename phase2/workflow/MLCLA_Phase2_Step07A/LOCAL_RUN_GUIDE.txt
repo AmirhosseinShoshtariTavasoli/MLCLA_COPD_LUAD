@@ -1,0 +1,31 @@
+MLCLA-Net Phase 2 | Step 07A | Functional enrichment of frozen shared cores
+
+Extract into phase 2. Open the folder containing Scripts, Data and Protocols.
+This may be nested depending on your extraction program. Run from that folder.
+Use absolute paths to earlier Phase 2 steps, regardless of extraction depth.
+In PowerShell:
+
+$phase2 = "C:\path\to\phase 2"
+py -3.12 .\Scripts\MLCLA_P2_Step07A.py --step06a "$phase2\MLCLA_Phase2_Step06A\Results\Step06A\20261217T202109_248097Z" --step06e "$phase2\MLCLA_Phase2_Step06E\MLCLA_Phase2_Step06E\Results\Step06E\20261218T061249_666965Z" --hgnc "$phase2\MLCLA_Phase2_Step04E\References\hgnc_complete_set.txt"
+
+No additional packages should be needed. Uses existing Python 3.12, numpy, scipy.
+Uses the original pinned HGNC reference downloaded in Step04E; do not download
+a replacement snapshot. If moved, adjust --hgnc to the original file path.
+
+Two exact versioned MSigDB Entrez GMT files will download automatically to
+References. If a download is blocked, manually download from the official
+MSigDB release directory, keeping the exact filename, into References and
+rerun the same command:
+https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Hs/h.all.v2025.1.Hs.entrez.gmt
+https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Hs/c2.cp.reactome.v2025.1.Hs.entrez.gmt
+A manually supplied file will have manual-source provenance, not verified
+server provenance. The file hash and acquisition mode are frozen. Do not mix
+releases or substitute alternative GMT collections.
+
+Reads prior data only; no updates to previous runs, no subject-level analysis.
+Return terminal output and Step07A_review_bundle.zip.
+Keep LOCAL_ONLY and References. Do not upload the individual gene lists
+or redistribute the downloaded GMT database with the project package.
+Optional tests: py -3.12 .\Tests\test_step07a.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

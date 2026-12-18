@@ -1,0 +1,63 @@
+MLCLA-Net Phase 2 | Step 03B development null-calibration experiment
+17 December 2026 | design recorded before execution
+
+Test whether the original eligibility rule (five fully co-assigned
+three-layer identities in a predicted community) produces more convincing
+signals than expected under disrupted cross-layer correspondence.
+
+Use the Step 03A generator, new graph replicates 101,102,103 for each of the
+three overlap designs (aligned, partial, negative) and two mixing levels
+(0.15, 0.35). The topology seeds do not overlap with Step 03A. 18 graphs,
+705 nodes per graph, unequal sizes and heterogeneous degrees, 64
+triplicate identities and 48 pair-only identities. The graph generator's
+truth never enters optimization or scoring. Use greedy exact-gain nodes +
+merges from Step 03A as a conventional control based on that development
+comparison. One optimization seed 42, budget 30 sweeps, lambda 0.10.
+Two coupling definitions: original all-three-only pairs (192); all 240
+explicit identity pairs. Total coupling term weight remains 0.10, averaged
+over the selected pairs. Each arm uses the same explicit identity-component
+initialization rule. No parameter tuning during this experiment.
+
+For every graph create 49 independent null correspondences, with random draws
+with replacement from the specified constrained permutation model. Each draw
+keeps the intralayer edges fixed. For each coverage pattern (which layers
+contain a copy) and layer, bin the existing participating nodes by degree
+tertiles, assigning tied degrees together. Hold the lowest-index represented
+layer fixed for each coverage pattern. Shuffle counterpart nodes across
+identity slots with the same layer, coverage pattern and degree bin. Preserve
+each slot's layer membership and degree-bin vector, the participating nodes,
+their coverage patterns and the number of pair and triple identities. Rebuild
+identity links and reinitialize and rerun the optimizer for every draw.
+Shared null draws for the two coupling definitions and the same optimization
+seed and budget as observed. Do not remove duplicates or use truth labels.
+Degree matching is coarse; this null tests conditional correspondence, not
+patient-sampling uncertainty. Degenerate strata and changed identities
+are recorded.
+
+Primary statistic: for each optimized group containing at least 5 strictly
+co-assigned triplicate identities, compute -log10 of the upper tail of the
+three-way intersection size under independent uniform identity assignments,
+conditional on the three per-layer counts of triplicate copies in the group.
+This is a size-adjusted ranking score only: optimization and degree strata
+invalidate that simple reference distribution as a direct p-value. Take the
+maximum score across eligible groups (zero if none). Compute one-sided
+Monte Carlo p = (1 + number of null maxima >= observed score)/(49+1).
+Use the same null maxima to calibrate each observed eligible group against
+selection across all communities in that graph. Declare adjusted p <= 0.05
+as an exploratory detection. With 49 draws the granularity is 0.02 and
+threshold requires at most one null exceedance. Preserve all raw and
+calibrated eligibility counts. The raw maximum strict count is a secondary
+diagnostic only. Do not tune the score or threshold with this result.
+Use one primary test per graph and per coupling arm. There is no adjustment
+across graphs or arm selection; compare the two prespecified arms
+descriptively. A small negative set and coarse null do not validate FWER.
+The primary comparison is raw vs calibrated positive/negative graph counts.
+Also report Jaccard >= 0.50 one-to-one planted community matching on positives,
+layer ARI, eligible groups and per-module null-adjusted scores. No designated
+global ARI or recovery count on negatives. Clearly distinguish raw eligibility
+from null-calibrated detection and from truth recovery.
+
+Save source, graph conditions, observed identities and partitions,
+null identity digests, null statistics, observed graph and module results,
+and review bundle. Compare exact objective gains at every sweep. Never
+change Phase 1 or previous Phase 2 folders. No raw patient data.

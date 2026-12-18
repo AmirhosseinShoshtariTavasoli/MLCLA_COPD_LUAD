@@ -1,0 +1,33 @@
+MLCLA-Net Phase 2 | Step 04D | feature annotation audit
+
+1. Extract the package into phase 2\MLCLA_Phase2_Step04D.
+2. From your Step04C directory in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step04D"
+   py -3.12 .\Scripts\MLCLA_P2_Step04D.py --step04a "..\MLCLA_Phase2_Step04A\Results\Step04A\20261217T145759_674531Z" --step04c "..\MLCLA_Phase2_Step04C\Results\Step04C\20261217T152000_208992Z"
+
+Use the exact original Step04A and Step04C result directories, including their
+review ZIPs and LOCAL_ONLY files.
+No internet downloads or additional packages are needed.
+
+The script audits all eight feature sets, hashes existing annotation files,
+compares mapping coverage and ambiguity, and corrects the documented GSE76925
+"cont" control label if the original title and characteristic agree.
+It checks GSE19804 histology information, without assuming all lung cancer
+cases are adenocarcinoma. It does NOT approve final gene or miRNA mappings,
+normalize any matrix, reconstruct networks, or modify Phase 1.
+
+Annotation schema REVIEW_REQUIRED messages can occur; send the review bundle
+even when these are present. They mean a source needs inspection, not that
+the entire audit failed. Do not edit historical annotation files.
+
+3. Send terminal output plus Results\Step04D\<timestamp>\Step04D_review_bundle.zip.
+Keep the entire LOCAL_ONLY subfolder on your computer. It contains molecular
+identifier/annotation candidates, source paths and sample maps for later stages.
+Do not upload it.
+
+Optional tests:
+   py -3.12 .\Tests\test_step04d.py
+   py -3.12 .\Tests\test_integration.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

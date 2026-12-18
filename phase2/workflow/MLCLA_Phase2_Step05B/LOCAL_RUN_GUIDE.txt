@@ -1,0 +1,45 @@
+MLCLA-Net Phase 2 | Step 05B | Network stability and selection-aware null pilot
+
+1. Extract this ZIP inside phase 2\MLCLA_Phase2_Step05B.
+2. Run from Step05A in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step05B"
+   py -3.12 .\Scripts\MLCLA_P2_Step05B.py --step05a "..\MLCLA_Phase2_Step05A\Results\Step05A\20261217T182803_429841Z" --step04f "..\MLCLA_Phase2_Step04F\Results\Step04F\20261217T154837_233849Z"
+
+Both exact reviewed runs and their LOCAL_ONLY directories are required.
+No source files or Phase 1 artifacts are changed. No downloads.
+Dependencies: same NumPy and SciPy as Step05A.
+
+IMPORTANT: 83 full disease-level graph reselections are planned. This
+may take considerably longer than Step05A (potentially tens of minutes
+or more depending on CPU, memory and BLAS). Each completed draw is saved
+locally, and progress is printed.
+
+If interrupted, preserve the printed run/checkpoint directory. Restart
+using exactly the same command and add:
+   --resume "Results\Step05B\ACTUAL_TIMESTAMP"
+Replace ACTUAL_TIMESTAMP with the originally printed directory name.
+Alternatively use its full path. Do not start a new run unnecessarily.
+Do not modify partial checkpoint files or inputs.
+
+Design:
+- 20 independent draws without replacement of 80% of primary subjects
+  (14 COPD and 94 LUAD); both modalities use the same subject subsets.
+- 19 randomized expression draws per disease. The gene-gene null
+  independently permutes within-feature subject orders; crossmodal
+  null jointly permutes the miRNA subject order relative to mRNA,
+  retaining within-assay dependence.
+- 5 additional LUAD draws of 17 subjects, matching COPD sample size.
+- Full rules re-applied to each draw, not merely recalculating preselected
+  edges. Both signs and three rule settings retained.
+- Selection frequencies and graph-level null statistics are diagnostic
+  only: no statistical edge significance, no final network filtering.
+  The coarse 19-draw pilot cannot support adjusted statistical claims.
+
+3. When complete, send terminal output and Step05B_review_bundle.zip.
+Keep LOCAL_ONLY unchanged; do not upload it.
+
+Optional synthetic tests:
+   py -3.12 .\Tests\test_step05b.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

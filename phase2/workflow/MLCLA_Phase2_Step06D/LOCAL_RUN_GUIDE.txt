@@ -1,0 +1,35 @@
+MLCLA-Net Phase 2 | Step 06D | Primary conditional correspondence null
+
+Extract into NEW folder phase 2\MLCLA_Phase2_Step06D.
+Keep Step06A/B/C including LOCAL_ONLY unchanged.
+
+From the successful Step06C PowerShell directory:
+   cd "..\MLCLA_Phase2_Step06D"
+   py -3.12 .\Scripts\MLCLA_P2_Step06D.py --step06a "..\MLCLA_Phase2_Step06A\Results\Step06A\20261217T202109_248097Z" --step06b "..\MLCLA_Phase2_Step06B\Results\Step06B\20261218T053959_892701Z" --step06c "..\MLCLA_Phase2_Step06C\Results\Step06C\20261218T054758_943640Z" --workers 4
+
+Fixed primary: positive_60, greedy, matched Leiden start, lambda .10,
+seed42, exact prior optimizer and at most 30 sweeps.
+The script verifies the reviewed archives and pinned graph/partition
+hashes, then reruns the observed primary fit and requires exact
+partition/score reproduction before null fits.
+500 draws in total: observed + 499 degree-stratified shuffled identity
+maps. Each null draw rematches the independent Leiden labels and
+reruns full joint optimization. Report maximum eligible overlap
+ranking score and plus-one max-null adjusted module p-values.
+Fixed alpha .05, resolution .002; no post-hoc switching of graph,
+coupling, seeds or optimizer. Other arms remain descriptive.
+
+Uses 4 parallel workers by default, with one BLAS thread per worker.
+It may take several minutes; progress prints every 10 completed draws.
+Each draw is checkpointed. If interrupted, repeat the same command
+with an extra --resume argument naming the exact printed run directory.
+For example: --resume ".\Results\Step06D\<actual run folder>"
+Do not create/replace a completed review bundle by resuming.
+No downloads, disease-data rebuilding, or mutation of previous steps.
+
+Send terminal output and Step06D_review_bundle.zip.
+All individual genes, full null slot mappings and partitions remain
+LOCAL_ONLY; keep that entire folder, including its checkpoints.
+Optional tests: py -3.12 .\Tests\test_step06d.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

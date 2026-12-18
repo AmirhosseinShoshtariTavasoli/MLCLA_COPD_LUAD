@@ -1,0 +1,39 @@
+MLCLA-Net Phase 2 | Step 06C | Weighted joint optimization and adaptive ablation
+
+Extract into NEW folder phase 2\MLCLA_Phase2_Step06C.
+Keep Step06A and Step06B including LOCAL_ONLY unchanged.
+
+From the successful Step06B PowerShell directory:
+   cd "..\MLCLA_Phase2_Step06C"
+   py -3.12 .\Scripts\MLCLA_P2_Step06C.py --step06a "..\MLCLA_Phase2_Step06A\Results\Step06A\20261217T202109_248097Z" --step06b "..\MLCLA_Phase2_Step06B\Results\Step06B\20261218T053959_892701Z"
+
+The script verifies the reviewed Step06A and Step06B archives and
+individual graph and baseline artifact hashes. It checks the baseline
+partition and alignment on all selected seeds before optimization.
+No need to rerun Louvain or Leiden. Dependencies: Python 3.12, numpy,
+scipy and scikit-learn already used by Step06B.
+
+Per positive graph and seed (42,11,0):
+- exact gain greedy, matched Leiden start, lambda 0, .05, .10, .25, .50;
+- exact gain greedy, identity-only start, lambda .10;
+- adaptive and uniform action proposals, same matched Leiden start,
+  same objective and merge policy, lambda .10.
+Total 48 fits. All have up to 30 sweeps. Stochastic proposals run
+all 30 unless an error is detected. Exact greedy stops on a no-change
+sweep. This is a joint objective-based extension of the earlier
+Phase 2 control and adaptive ablation, NOT a direct replay of the
+historical MLCLA algorithm or a claim that learning is superior.
+
+The primary arm was fixed as positive_60, greedy, matched Leiden
+start, lambda .10, seed 42. Sensitivities are descriptive.
+Every sweep is independently audited for nondecreasing objective
+and exact agreement between calculated and observed gains.
+Residual improving moves/merges are reported, not hidden.
+
+Progress printed after each of 48 fits. It may take several minutes
+depending on CPU. No downloads or permutation/null runs at this step.
+Send the terminal output and Step06C_review_bundle.zip.
+All full graph and partition assignments remain LOCAL_ONLY.
+Optional synthetic tests: py -3.12 .\Tests\test_step06c.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

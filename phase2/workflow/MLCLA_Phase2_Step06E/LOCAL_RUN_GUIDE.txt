@@ -1,0 +1,19 @@
+MLCLA-Net Phase 2 | Step 06E | Component-size sensitivity and frozen module inventory
+
+Extract into NEW folder phase 2\MLCLA_Phase2_Step06E.
+Keep earlier completed run directories and LOCAL_ONLY artifacts unchanged.
+
+From the successful Step06D PowerShell directory:
+   cd "..\MLCLA_Phase2_Step06E"
+   py -3.12 .\Scripts\MLCLA_P2_Step06E.py --step06a "..\MLCLA_Phase2_Step06A\Results\Step06A\20261217T202109_248097Z" --step06b "..\MLCLA_Phase2_Step06B\Results\Step06B\20261218T053959_892701Z" --step06c "..\MLCLA_Phase2_Step06C\Results\Step06C\20261218T054758_943640Z" --step06d "..\MLCLA_Phase2_Step06D\Results\Step06D\20261218T055516_769935Z" --workers 4
+
+499 secondary null fits + exact observed replay. Progress every 25 completed.
+Resume interruption with same command plus --resume ".\Results\Step06E\<actual run folder>".
+No downloads, package installation, or changes to Phase 1 or prior Phase 2 results.
+Optional tests: py -3.12 .\Tests\test_step06e.py
+
+Return terminal output and Step06E_review_bundle.zip.
+The gene lists, network edges, universes, null mapping/partition arrays,
+and checkpoints stay in LOCAL_ONLY. Keep those files for later analyses.
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

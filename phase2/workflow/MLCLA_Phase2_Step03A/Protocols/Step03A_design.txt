@@ -1,0 +1,60 @@
+MLCLA-Net Phase 2 | Step 03A development comparison
+Frozen design before running this comparison (17 December 2026)
+
+Question: Does learning-automata probability adaptation add measurable value
+over uniform random proposals or selecting the exact best local move when
+all methods start from the same explicit identity components, optimize the
+same objective, receive the same maximum number of node sweeps, and have
+identical access to community merges where enabled?
+
+Three proposal policies (greedy, uniform, adaptive linear reward-penalty)
+crossed with node-only and node-plus-merge search. No parameter tuning during
+the experiment. Objective as in Step 02, lambda 0.10. Three optimizer seeds
+(11, 42, 97), 30 sweeps maximum, common shuffled node order per seed, separate
+proposal RNG. Reward/penalty 0.25/0.05, 0.10 uniform exploration mixture.
+Only strictly positive exact objective changes accepted. New actions receive
+mass 1e-6 then normalize. Singleton is a persistent action symbol; its next
+label is allocated only when accepted. No global ground truth supplied to
+the search. Greedy and other policies have the same maximum node visits and
+merge opportunities, but actual runtime can differ. Only greedily terminate
+early on a sweep with zero accepted moves and merges. Stochastic methods use
+all 30 sweeps to permit further exploration. Record all terminal residuals.
+
+Fresh synthetic graphs: 3 overlap designs (aligned, partial, negative) x 2
+mixing settings (0.15, 0.35) x 3 graph replicates, 18 graphs. Each has 3 unequal
+layers, four unequal planted group sizes per layer, degree heterogeneity,
+64 all-three identifiers, and 16 pair-only IDs per pair of layers. All graphs
+have 705 node-layer objects. Each replicate uses independent deterministic
+seeds. The group sizes by layer are [72,90,66,84], [48,42,36,54], [60,45,57,51].
+Triples: aligned has 16 matched IDs per group; partial has 8 fully aligned
+per group plus 4 copies of each of two cyclic shifts per group; negative has
+each possible ordered group triple once. Pair-only identities are balanced
+aligned (4 per group), partial (2 per group aligned and 2 shifted), or
+negative (one per possible group pair). Other nodes are layer-specific.
+Internal edge probabilities use target degrees 18, 9 and 15, with within-
+block and outside-block terms normalized by possible partners per vertex.
+Use the average of both endpoints' base probabilities for unequal groups;
+multiply by independent propensity factors (0.5, 0.8, 1, 1.4, 2, normalized
+within each planted block); cap at 0.95. Report realized mixing and degree
+variation. No signed or weighted edges. This is a developmental test,
+independent of the old benchmark and Step 02's balanced pilot, not a final
+independent validation.
+
+Primary comparison: graph-level average across all 3 paired optimizer seeds
+of F (max 30 sweeps), adaptive + merge vs greedy + merge and uniform + merge,
+and graph-level matched qualifying community counts at Jaccard >= 0.50 on
+the 12 positive graphs only. Secondary: layer ARI; full ARI for positive
+graphs; counts of positive negative-control graphs; within-policy merge
+effect. No global truth partition or full ARI assigned to negatives. Negative
+controls have no qualifying triplet of intact planted groups even under label
+permutation. Eligibility in them is a warning, not a formal real-data FPR.
+Group-level matched recovery is purely descriptive; thresholds 0.25, 0.50,
+0.75 also retained. Report all designs and seeds without dropping failures.
+Compute paired graph-level deltas, win/tie/loss at tolerance 1e-10, medians
+and means; no hypothesis tests for this small development sample. Preserve
+results whether or not learning automata add value.
+
+The previous objective only couples all-three-layer genes. Pair-only links
+enter initialization but do not enter F. This restriction is held fixed to
+isolate the optimization component. Future representation tests should
+vary the coupling definition separately.

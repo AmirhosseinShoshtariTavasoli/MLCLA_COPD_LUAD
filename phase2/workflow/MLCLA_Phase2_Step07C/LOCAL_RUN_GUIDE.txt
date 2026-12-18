@@ -1,0 +1,20 @@
+MLCLA-Net Phase 2 | Step 07C | Held-out disease-only module co-expression
+
+Extract into phase 2. Open the new folder that contains Scripts, Data,
+Protocols and Tests (some Windows extractors create an extra folder).
+
+Run from that folder; set phase2 explicitly in the current PowerShell:
+$phase2 = "C:\path\to\phase 2"
+py -3.12 .\Scripts\MLCLA_P2_Step07C.py --step07a "$phase2\MLCLA_Phase2_Step07A\MLCLA_Phase2_Step07A\Results\Step07A\20261218T062649_745407Z" --step07b "$phase2\MLCLA_Phase2_Step07B\MLCLA_Phase2_Step07B\Results\Step07B\20261218T064740_577929Z"
+
+No new downloads or libraries are intended. Existing Step07B References
+must stay in the previous package. If moved, pass --reference-dir
+with its full path. The script verifies their original digests.
+The script does not use or modify Phase 1 files. It validates all four
+frozen modules in both held-out disease groups. Send the terminal output
+and Step07C_review_bundle.zip, even if the outcome is nonsignificant.
+Do not upload LOCAL_ONLY or the individual expression or sample metadata.
+
+Optional synthetic tests: py -3.12 .\Tests\test_step07c.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

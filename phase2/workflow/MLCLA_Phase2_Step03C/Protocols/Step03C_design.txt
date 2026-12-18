@@ -1,0 +1,50 @@
+MLCLA-Net Phase 2 | Step 03C real-network correspondence null
+17 December 2026 | design recorded before computation
+
+Use the exact harmonized archived Phase 1 graph (Table S4.5 hash):
+9,546 node-layer objects, 185,353 intralayer edges, 2,319 explicit
+identity edges, 150 three-layer identities. Use only explicit declared
+links (exclude all four ambiguous name matches). No network rebuilding
+or patient-level inference in this step.
+
+Same strict qualification (at least five all-three co-assigned genes),
+size-adjusted overlap ranking statistic and stratified full-pipeline
+null as Step03B. Eligibility background is the 150 three-layer identities.
+Two prespecified arms: all3_only (450 objective pairs) and all_explicit
+(2,319 pairs). Both optimize equal mean layer modularity plus lambda=0.10
+times average pair alignment on the selected pairs. Greedy exact-gain
+node moves and disjoint positive merges, 30 sweeps maximum, unchanged
+Step03A optimizer and explicit identity-component initialization.
+Primary optimization seed 42 fixed before computation; additional observed
+seeds 11 and 97 for descriptive stability only, not for significance.
+
+99 null correspondence draws using explicit coverage patterns, layer and
+degree tertile strata exactly as Step03B. Anchor the lowest layer in each
+pattern; permute counterpart nodes within degree and coverage strata. Use
+same maps and seed 42 in both arms. Full reinitialization and optimization
+for each draw. Keep all draws, including ties. Null random seeds are
+93000000 + draw for draw=1..99.
+
+Primary statistic maximum size-adjusted ranking score over eligible
+communities and BOTH coupling arms for each draw. For each eligible
+seed-42 observed module, compute max-null Monte Carlo p with plus-one
+correction (99 draws, denominator 100). This corrects selection across
+observed modules and across the two prespecified arms. Also report
+within-arm max-null p values as descriptive. Graph-level p is the joint
+observed maximum against joint null maxima. Use alpha 0.05, no tuning.
+No p-values for additional observed seeds; they were not included in
+the null maximum. Check recurrence of each seed-42 eligible community
+in each other seed of its own arm by best Jaccard on node-layer objects
+and Jaccard on strict shared IDs for that same match, recording thresholds
+0.50 and 0.75. This is descriptive partition stability, not replication.
+Report all results whether calibrated positive or negative.
+
+Total fits = 2 observed primary + 4 additional observed + 198 null = 204.
+Unless otherwise stated all analyses are conditional on the archived
+real graph. Degree/coverage-matched nulls do not account for patient
+resampling, edge reconstruction, sign, gene ascertainment, or clinical
+confounding. Do not equate significance with a reproducible biological
+module. Record exact input identities and all shuffled slot maps, scores,
+checksums, observed assignments, eligible module genes, and null fit
+diagnostics. Save checkpoints per draw, support safe resume without
+replacing or mutating previous Phase 2 or Phase 1 files.

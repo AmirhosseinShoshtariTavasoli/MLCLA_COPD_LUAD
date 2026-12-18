@@ -1,0 +1,44 @@
+MLCLA-Net Phase 2 | Step 03C
+Real COPD–LUAD identity-null analysis
+
+Step03B review: all 11 hashes verified. All 1,800 scientific results
+matched the reference run. This step applies the conditional identity
+null to the archived real graph.
+
+To run:
+1. Extract the outer ZIP into a new MLCLA_Phase2_Step03C folder under phase 2.
+2. Open that folder in the VS Code PowerShell terminal.
+3. Run:
+
+    py -3.12 .\Scripts\MLCLA_P2_Step03C.py
+
+The primary script uses only the Python standard library. The analysis
+has 204 optimizer fits (99 null mappings x 2 arms, plus 6 observed fits).
+It may take several minutes or longer depending on machine and CPU load.
+Default parallelism is at most four workers. To reduce CPU / memory use,
+append --workers 2 or --workers 1.
+
+Each completed draw is checkpointed with its digest. The first terminal
+line shows the run folder. If interrupted while draws are still running, run the
+command again with --resume followed by the exact quoted run folder.
+Keep the same package and Python environment. For example, from the
+package working directory:
+
+    py -3.12 .\Scripts\MLCLA_P2_Step03C.py --resume ".\Results\Step03C\<timestamp>"
+
+Replace <timestamp> with the folder printed by your interrupted execution.
+You may change worker count on resume. Do not mix the smoke and full modes.
+For a short technical check only, append --smoke. This mode runs two null
+draws and observed fits and deliberately does not compute significance.
+The full experiment requires the default mode.
+
+No Phase 1 or previous Phase 2 directory is modified. Send the terminal
+output and the generated Step03C_review_bundle.zip after the full run.
+
+Optional:
+    py -3.12 .\Tests\test_step03C.py
+
+The secondary independent verification script needs NumPy and SciPy and
+is not required to run the primary analysis.
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

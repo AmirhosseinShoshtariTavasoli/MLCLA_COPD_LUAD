@@ -1,0 +1,34 @@
+MLCLA-Net Phase 2 | Step 04A | biological source inventory
+
+1. Extract this ZIP into a new MLCLA_Phase2_Step04A directory inside phase 2.
+2. In VS Code PowerShell, from Step03C, run:
+
+   cd "..\MLCLA_Phase2_Step04A"
+   py -3.12 .\Scripts\MLCLA_P2_Step04A.py --phase1 "..\..\phase 1"
+
+Use the same Phase 1 path you used in Step01, or replace it with its actual path.
+This package uses only the Python 3.12 standard library. No data downloads,
+network reconstruction, script execution from Phase 1 or modifications to Phase 1 occur.
+The script does read file headers and ZIP member headers, which may take a few minutes
+if the Phase 1 folder is large or contains cloud-only OneDrive files.
+
+The review bundle provides a candidate inventory with filenames, file sizes,
+inferred roles and recognizable generic header fields (not sample IDs or data rows).
+Dataset names and roles are hints, not confirmed source suitability. The script
+only inspects ZIP archives one level deep. It does not open other nested archives.
+Exact named historical workbook and mapping files are hashed when detected.
+If candidates are missing, do not delete, move or overwrite original data.
+We will identify the correct source or retrieval plan after review.
+
+3. Send terminal output plus Results\Step04A\<timestamp>\Step04A_review_bundle.zip.
+   Review filenames in candidates.csv before sharing if they may contain sensitive names.
+   Keep LOCAL_ONLY_candidate_paths.csv and LOCAL_ONLY_source_root.json on your computer.
+   These files are deliberately excluded from the review ZIP and will be needed
+   for source selection in Step04B. The review ZIP contains no expression values.
+
+The included reference run scanned only the archived Phase 1 artifacts available
+in the analysis workspace; it does not represent the contents of your full local folder.
+
+Optional: py -3.12 .\Tests\test_step04a.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

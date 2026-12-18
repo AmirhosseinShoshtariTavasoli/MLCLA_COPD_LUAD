@@ -1,0 +1,164 @@
+{
+  "copd_mrna": {
+    "candidate_id": "Cb127914f286ff1f1",
+    "filename": "GSE38974-GPL4133_series_matrix.txt",
+    "dataset": "GSE38974",
+    "modality": "mRNA",
+    "generation": "source",
+    "sha256": "d9b66a24cb30539f7c114027d31e0d329b9793f42594570480b9fe54825fe866",
+    "expected_bytes": "14608439"
+  },
+  "copd_mirna": {
+    "candidate_id": "Cd67bddc2f3f7f5ae",
+    "filename": "GSE38974-GPL7723_series_matrix.txt",
+    "dataset": "GSE38974",
+    "modality": "miRNA",
+    "generation": "source",
+    "sha256": "22fb452973bf6918a67321d2a8ff6831312545276939b953c761a8af7da06bb1",
+    "expected_bytes": "578503"
+  },
+  "old_copd_map": {
+    "candidate_id": "C9e5d9e30a19b6625",
+    "filename": "sample_mapping_suggested.csv",
+    "dataset": "GSE38974",
+    "modality": "both",
+    "generation": "unverified",
+    "sha256": "e4773c0fa4c6f3acedf8c57e58f1baa64e793ba94843648d0336d323de844b02",
+    "expected_bytes": "1079"
+  },
+  "luad_mrna_counts": {
+    "candidate_id": "Cabc3e24b6ecb2671",
+    "filename": "TCGA-LUAD_counts.tsv",
+    "dataset": "TCGA-LUAD",
+    "modality": "mRNA",
+    "generation": "historical",
+    "sha256": "22fd157d431def470cb46c516a15bfd5bcb15466090c71d06e27abb4d668b8bd",
+    "expected_bytes": "22858407"
+  },
+  "luad_mirna_counts": {
+    "candidate_id": "C5b434acf99aa607e",
+    "filename": "TCGA-LUAD_miRNA_counts.tsv",
+    "dataset": "TCGA-LUAD",
+    "modality": "miRNA",
+    "generation": "historical",
+    "sha256": "c006b81d529427b7978bbffe5f9d630dcb892bf079aa062930c53087b96cb915",
+    "expected_bytes": "2513975"
+  },
+  "luad_mrna_pheno": {
+    "candidate_id": "C27c087822c1ce532",
+    "filename": "TCGA-LUAD_pheno.tsv",
+    "dataset": "TCGA-LUAD",
+    "modality": "mRNA",
+    "generation": "historical",
+    "sha256": "a8a1edd150c69be5d7ebfd9e538393b3d30d0782f93f3e75a53ff33785ff7261",
+    "expected_bytes": "3209"
+  },
+  "luad_mirna_pheno": {
+    "candidate_id": "C5fe35dacfbba8a08",
+    "filename": "TCGA-LUAD_miRNA_pheno.tsv",
+    "dataset": "TCGA-LUAD",
+    "modality": "miRNA",
+    "generation": "historical",
+    "sha256": "0725a3f349ea563f165cad9ad51f75bdfa423d1bfd4e9644751c47252fb13dd7",
+    "expected_bytes": "13614"
+  },
+  "expanded_mrna": {
+    "candidate_id": "C7e96ffea841581e9",
+    "filename": "TCGA-LUAD_STAR_counts_unstranded.gene_by_patient.REBUILT.cleaned.tsv.gz",
+    "dataset": "TCGA-LUAD",
+    "modality": "mRNA",
+    "generation": "rebuilt",
+    "sha256": "e063f97e560b04f4a2c9136aeda46445b6f3fb879ec257755bb489273e69226c",
+    "expected_bytes": "25194958"
+  },
+  "expanded_mirna": {
+    "candidate_id": "Ce0cb33d99c171484",
+    "filename": "TCGA-LUAD_miRNA_counts.mirna_by_patient.tsv.gz",
+    "dataset": "TCGA-LUAD",
+    "modality": "miRNA",
+    "generation": "rebuilt",
+    "sha256": "82bb504639655ca22b1579d405ffce0098e744b7d3fe503e02ede392b8910d4e",
+    "expected_bytes": "474491"
+  },
+  "expanded_mrna_manifest": {
+    "candidate_id": "C7f72b351c50a6561",
+    "filename": "TCGA-LUAD_STAR_counts_manifest.csv",
+    "dataset": "TCGA-LUAD",
+    "modality": "mRNA",
+    "generation": "rebuilt",
+    "sha256": "636fe1b0c8a9a779b8b6f8602c3ae3b57b67a2a7761d89dfbeb1d9549a0d2405",
+    "expected_bytes": "92955"
+  },
+  "expanded_mirna_manifest": {
+    "candidate_id": "C8d3232e9228f7e24",
+    "filename": "TCGA-LUAD_miRNA_manifest.csv",
+    "dataset": "TCGA-LUAD",
+    "modality": "miRNA",
+    "generation": "rebuilt",
+    "sha256": "4d0181acf949e636092dcfa541badad2c305e813d6119abef91b4e4d8a905169",
+    "expected_bytes": "83666"
+  },
+  "gdc_mrna": {
+    "candidate_id": "C9c0112cfb446a2fd",
+    "filename": "LUAD_mRNA_GDC_metadata.tsv",
+    "dataset": "TCGA-LUAD",
+    "modality": "mRNA",
+    "generation": "historical",
+    "sha256": "98801b111a6ad370fbbebc6cc1f8c804fa15645f7036eb8ec8f2426b97b502b8",
+    "expected_bytes": "157562"
+  },
+  "gdc_mirna": {
+    "candidate_id": "Cdb6ed29bb1bc25c0",
+    "filename": "LUAD_miRNA_GDC_metadata.tsv",
+    "dataset": "TCGA-LUAD",
+    "modality": "miRNA",
+    "generation": "historical",
+    "sha256": "997136ebb006509378e1d2b912ba0e60131501915b3f1b4498485aa38498bd95",
+    "expected_bytes": "120573"
+  },
+  "gse32863": {
+    "candidate_id": "Cf4d7119ba0391764",
+    "filename": "GSE32863_series_matrix.txt",
+    "dataset": "GSE32863",
+    "modality": "mRNA",
+    "generation": "external",
+    "sha256": "eec4c25b87fdaa06ca6870c3a587fcea5910047ca2f8c4ea6a08833b0dd9824f",
+    "expected_bytes": "68190949"
+  },
+  "gse19804": {
+    "candidate_id": "C82924e617ebe91b7",
+    "filename": "GSE19804_series_matrix.txt",
+    "dataset": "GSE19804",
+    "modality": "mRNA",
+    "generation": "external",
+    "sha256": "68ca2f1724239bd1ec872b0e759376955c0762d53b3795d2df2841eb4c32124f",
+    "expected_bytes": "52635555"
+  },
+  "gse76925": {
+    "candidate_id": "C244521b6b4ef53c4",
+    "filename": "GSE76925_series_matrix.txt",
+    "dataset": "GSE76925",
+    "modality": "mRNA",
+    "generation": "external",
+    "sha256": "18218f32293e96637276ed5ab2334c95199ec4ebf73b1da2c77c920c2bf6a7c4",
+    "expected_bytes": "84394389"
+  },
+  "gse57148_meta": {
+    "candidate_id": "C31c5ae8ebf40c7a5",
+    "filename": "GSE57148_series_matrix.txt",
+    "dataset": "GSE57148",
+    "modality": "mRNA",
+    "generation": "external",
+    "sha256": "3e75ae532ac95e4eb68ce3dcacf3fb06b17246bd46f3bf4454e25c7db060ca59",
+    "expected_bytes": "303595"
+  },
+  "gse57148_fpkm": {
+    "candidate_id": "C97e39847c2a97294",
+    "filename": "GSE57148_COPD_FPKM_Normalized.txt",
+    "dataset": "GSE57148",
+    "modality": "mRNA",
+    "generation": "external",
+    "sha256": "c0fd4243546eea5841a586e6e3f430ae6c6e214b7028bdf100483bc66b0f284a",
+    "expected_bytes": "51550709"
+  }
+}

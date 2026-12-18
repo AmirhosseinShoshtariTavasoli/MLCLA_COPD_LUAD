@@ -1,0 +1,36 @@
+MLCLA-Net Phase 2 | Step 04C | biological cohort reconciliation
+
+1. Extract the package into phase 2\MLCLA_Phase2_Step04C.
+2. From your Step04B directory, execute in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step04C"
+   py -3.12 .\Scripts\MLCLA_P2_Step04C.py --step04a "..\MLCLA_Phase2_Step04A\Results\Step04A\20261217T145759_674531Z"
+
+Use the exact original Step04A result directory. It must still have its two
+LOCAL_ONLY files and the original review ZIP. The verified Step04B review
+and pinned source selections are included in this package. The script
+checks all 18 selected original file hashes before reading their data.
+No external downloads and no extra Python libraries are required.
+
+This step resolves COPD sample links from the repeated numeric code in the
+original GEO sample titles and requires agreeing diagnosis, audits unique
+sample-type-specific historical TCGA columns and matching barcodes, checks
+expanded TCGA GDC-manifest file links, and assesses external cohort pairing.
+Full numeric QC is performed on the four selected discovery matrices.
+
+The local aligned matrices preserve source values (GEO deposited log2
+expression and historical TCGA integer counts); no additional normalization,
+annotation, feature selection, imputation or network construction occurs.
+If full QC fails, do not use that matrix until we review the failure.
+The expanded TCGA data remain unselected regardless of manifest linkage.
+
+3. Send terminal output plus Results\Step04C\<timestamp>\Step04C_review_bundle.zip.
+   Keep the entire LOCAL_ONLY subfolder on your computer. It contains sample
+   mapping tables, aligned source matrices, source paths and output hashes for
+   future stages. Do NOT upload it. The review ZIP contains aggregate counts,
+   candidate source names/hashes and integrity results, not raw sample IDs.
+
+Optional: py -3.12 .\Tests\test_step04c.py
+          py -3.12 .\Tests\test_integration.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

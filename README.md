@@ -1,3 +1,16 @@
+# Phase 2 - Revised Study
+
+The substantially revised analysis, computational workflow,
+reproducibility materials, and frozen numerical results are
+available in the [Phase 2 directory](phase2/README.md).
+
+The original Phase 1 repository is preserved under the
+v1.0-phase1 version tag.
+
+The following documentation describes the historical Phase 1 study.
+
+---
+
 # MLCLA-Net: A Multilayer Cellular Learning Automata Framework for Evaluating Cross-Disease Transcriptomic Community Structure in COPD and Lung Adenocarcinoma
 
 This repository contains the code, configuration files, selected outputs, supplementary materials, and provenance information supporting the manuscript:

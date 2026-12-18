@@ -1,0 +1,47 @@
+MLCLA-Net Phase 2 | Step 05D Fix 1 | Evidence-stratified backbone and archived target audit
+
+1. Extract the corrected ZIP inside the existing phase 2\MLCLA_Phase2_Step05D folder and allow overwriting package files. Do not remove earlier Results or modify other steps.
+2. Run from Step05C in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step05D"
+   py -3.12 .\Scripts\MLCLA_P2_Step05D.py --step05a "..\MLCLA_Phase2_Step05A\Results\Step05A\20261217T182803_429841Z" --step05b "..\MLCLA_Phase2_Step05B\Results\Step05B\20261217T183937_153171Z" --step05c "..\MLCLA_Phase2_Step05C\Results\Step05C\20261217T191052_318105Z" --step04f "..\MLCLA_Phase2_Step04F\Results\Step04F\20261217T154837_233849Z"
+
+Keep all earlier LOCAL_ONLY files and Phase 1 in place. The script follows
+Step04F's source provenance to Step04E and then recovers Step04A from
+Step04E's verified source provenance. The erroneous Step04F field
+step04a_run (LUAD_mRNA) is ignored without modifying prior artifacts.
+The original review hashes and reference file hashes remain enforced.
+No downloads.
+Dependencies: same Python/NumPy/SciPy environment as earlier steps.
+
+This step:
+- Reconciles Step05C evidence with original discovery and stability arrays.
+- Inventories the 2,465 COPD and 9,502 LUAD externally supported positive
+  gene-gene edges and the negative sensitivity edges. Reports incident
+  canonical nodes, components and actual cross-disease identity coverage.
+  No optimizer or interlayer coupling yet.
+- Audits the archived miRTarBase_MTI.csv previously inventoried in Phase 1
+  (candidate C320ef936438c9eaa; approximately 393 MB). Its release is
+  NOT verified; a fresh hash establishes the local snapshot only.
+- Maps human-human records to canonical HGNC and mature miRNA accessions,
+  retaining mature-to-precursor locus context separately for LUAD.
+- Counts all relevant archived records and a strict provisional evidence
+  tier (functional reporter assay with PMID), plus actual backbone gene
+  membership and cross-disease miRNA locus correspondence coverage.
+  These matches do NOT establish disease-specific or causal regulation.
+  No crossmodal layer is incorporated in the core graph in this step.
+
+The archive is read only and not included in the output ZIP.
+If its file is missing, schema differs or encoding cannot be parsed, a
+source-review status is reported and no target-evidence claims are made.
+The currently archived source could be an old release or otherwise
+different from official downloads; do not infer a release from size/name.
+The audit may take several minutes due to the size of the archived file.
+
+3. Send terminal output plus Step05D_review_bundle.zip.
+Keep LOCAL_ONLY unchanged; do not upload it.
+
+Optional synthetic tests:
+   py -3.12 .\Tests\test_step05d.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

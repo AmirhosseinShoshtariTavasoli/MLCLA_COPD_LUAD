@@ -1,0 +1,3 @@
+﻿cohort,disease,platform,arrays,shared_background_covered,matrix_features,mapped_probes_present,complete_mapped_probes,constant_genes,sample_group_selection_performed
+GSE103174,COPD,GPL13667,53,1427,15040,1428,1428,0,False
+GSE31210,LUAD,GPL570,246,1552,54675,3504,3504,0,False

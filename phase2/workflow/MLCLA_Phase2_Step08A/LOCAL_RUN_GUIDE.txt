@@ -1,0 +1,27 @@
+MLCLA-Net Phase 2 | Step08A | Final evidence freeze (no new analyses)
+
+Extract to phase 2. Open the actual folder containing Scripts and Data.
+Run in PowerShell:
+
+$phase2 = "C:\path\to\phase 2"
+py -3.12 .\Scripts\MLCLA_P2_Step08A.py --phase2 "$phase2"
+
+The script locates exact reviewed archives in the existing Results
+folders using the 25 pinned stage records. It verifies all included
+reports, the Step05E individual reports, and pinned Step06A–07D local
+derived assets. An intentionally omitted Step01 partition comparison
+is verified from the original run if available; otherwise recorded.
+Do not rename/delete previous run directories, archives or LOCAL_ONLY.
+No Phase 1 edits, no downloads, no re-fitting, no new statistical tests.
+
+Exports the 194-gene core inventory, derived module nodes and edges
+with replication evidence, significant pathway gene overlaps,
+one four-module summary and exact selected numerical reports.
+No sample identifiers, subject-level expression matrices, clinical
+metadata or original dataset archives are exported.
+Send the terminal result and Step08A_review_bundle.zip.
+This is a private author review package, not approval to publish it.
+
+Optional synthetic tests: py -3.12 .\Tests\test_step08a.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

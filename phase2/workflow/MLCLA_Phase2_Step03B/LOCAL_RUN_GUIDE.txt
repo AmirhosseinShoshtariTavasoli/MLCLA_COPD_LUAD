@@ -1,0 +1,35 @@
+MLCLA-Net Phase 2 | Step 03B
+Full-pipeline identity-null calibration
+
+Step 03A review: all nine file hashes verified. All 324 assignments
+and scientific outputs matched the submitted review bundle.
+
+Step 03B examines whether the original five-shared-identifier
+eligibility criterion survives conditional correspondence shuffling.
+
+To run:
+1. Extract the outer ZIP into a new MLCLA_Phase2_Step03B folder under phase 2.
+2. Open that folder in the VS Code PowerShell terminal.
+3. Run:
+
+    py -3.12 .\Scripts\MLCLA_P2_Step03B.py
+
+No extra Python packages are needed for the primary script. It runs
+1,800 optimizations in parallel (default at most four workers), and
+prints progress when each of the 18 graph tasks finishes. Task completion
+order depends on the workers. The results are always saved in design order.
+If you need to reduce the CPU use, add --workers 2 or --workers 1.
+
+The script reads a pinned copy of your Step03A review bundle and writes
+a timestamped folder under Results/Step03B. It does not access or modify
+Phase 1 or previous Phase 2 folders.
+
+Send the terminal output and newly generated Step03B_review_bundle.zip.
+
+Optional software check:
+    py -3.12 .\Tests\test_step03B.py
+
+The second independent verification script needs NumPy and SciPy.
+This is optional and is not required for the main run.
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

@@ -1,0 +1,47 @@
+MLCLA-Net Phase 2 | Step 04E | reference-based identifier harmonization
+
+1. Extract the package into phase 2\MLCLA_Phase2_Step04E.
+2. Run from the Step04D directory in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step04E"
+   py -3.12 .\Scripts\MLCLA_P2_Step04E.py --step04a "..\MLCLA_Phase2_Step04A\Results\Step04A\20261217T145759_674531Z" --step04c "..\MLCLA_Phase2_Step04C\Results\Step04C\20261217T152000_208992Z" --step04d "..\MLCLA_Phase2_Step04D\Results\Step04D\20261217T152837_453180Z"
+
+This step verifies the original reviewed run ZIPs and local outputs. It
+downloads three PUBLIC reference files if not cached, records their SHA-256
+digests, then maps the eight feature sets. No Python packages are needed.
+It does not transmit any of your data online.
+
+If a download fails, use the three official links below in your browser and
+save the files with their exact names in the new Step04E References folder:
+
+hgnc_complete_set.txt
+https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+
+miRBase_v21_hsa.gff3
+https://www.mirbase.org/download_version_genome_files/21/hsa.gff3
+
+miRBase_v22_hsa.gff3
+https://www.mirbase.org/download_version_genome_files/22/hsa.gff3
+
+Do not use the unversioned CURRENT miRBase files, or rename an unrelated
+reference to fit a required name. The program validates the GFF release
+header and HGNC schema/size. Rerun the same command after placing files.
+You can append --offline to prevent downloads if all files are present.
+Keep the downloaded bytes and reference_manifest.json unchanged.
+
+3. Send terminal output plus Results\Step04E\<timestamp>\Step04E_review_bundle.zip.
+Keep LOCAL_ONLY and References locally, do not upload them.
+
+The script maps approved HGNC genes and distinguishes mature MIMAT and
+precursor MI accession representations. No expression matrix changes,
+normalization, feature aggregation, network reconstruction or Phase 1 updates.
+GSE19804 remains ineligible as LUAD-specific validation pending histology.
+
+If GPL4133 documented layout validation fails, do not edit the source. Send
+the error so we can resolve the actual annotation schema.
+
+Optional tests:
+   py -3.12 .\Tests\test_step04e.py
+   py -3.12 .\Tests\test_integration.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

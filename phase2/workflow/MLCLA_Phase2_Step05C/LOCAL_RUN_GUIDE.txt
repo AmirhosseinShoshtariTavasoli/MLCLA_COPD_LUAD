@@ -1,0 +1,44 @@
+MLCLA-Net Phase 2 | Step 05C | External mRNA replication
+
+1. Extract this ZIP inside phase 2\MLCLA_Phase2_Step05C.
+2. Run from Step05B in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step05C"
+   py -3.12 .\Scripts\MLCLA_P2_Step05C.py --step05a "..\MLCLA_Phase2_Step05A\Results\Step05A\20261217T182803_429841Z" --step05b "..\MLCLA_Phase2_Step05B\Results\Step05B\20261217T183937_153171Z" --step04f "..\MLCLA_Phase2_Step04F\Results\Step04F\20261217T154837_233849Z"
+
+Requires the exact three reviewed runs and their original LOCAL_ONLY
+directories. Uses the same Python 3.12, NumPy and SciPy environment.
+No downloads and no modification to Phase 1 or earlier results.
+
+Discovery family frozen before examining external correlations:
+- primary-rule mRNA-mRNA, both signs, >=12/20 reselections.
+- COPD: 24,518 positive + 20,773 negative = 45,291 edges.
+- LUAD: 33,896 positive + 11,473 negative = 45,369 edges.
+- >=16/20 is a nested sensitivity subset, not a second testing family.
+
+External cohorts:
+- GSE76925 (111 COPD cases) and GSE57148 (95 COPD cases)
+- GSE32863 (57 lung adenocarcinoma tumors)
+
+Use case/tumor samples alone; match exact HGNC IDs; no cross-dataset
+expression pooling; no graph community detection. Test the same signed
+edge, requiring directional Spearman rho >=0.30. A fixed sequence of
+19,999 Monte Carlo permutations is used for passing edges; the initial
+499 draws are used as a conservative screen. Full permutations reuse
+identical marginal tie-pattern null distributions to save computation.
+Edges lacking coverage or failing screening receive p=1 for correction.
+COPD requires support in both datasets (maximum of the two p-values).
+Benjamini-Yekutieli adjusted q<=0.05 is primary; BH is exploratory.
+Do not interpret a failure to meet these criteria as absence of biology.
+miRNA-mRNA associations are NOT independently validated in this step.
+
+This run may take several minutes or longer, depending on the number of
+distinct tie-pattern pairs. Progress is printed per cohort.
+
+3. Send terminal output plus Step05C_review_bundle.zip.
+Keep LOCAL_ONLY unchanged and do not upload it.
+
+Optional synthetic tests:
+   py -3.12 .\Tests\test_step05c.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

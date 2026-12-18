@@ -1,0 +1,34 @@
+MLCLA-Net Phase 2 | Step 05A | Signed association candidate reconstruction
+
+1. Extract this ZIP inside phase 2\MLCLA_Phase2_Step05A.
+2. Run from Step04F in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step05A"
+   py -3.12 .\Scripts\MLCLA_P2_Step05A.py --step04f "..\MLCLA_Phase2_Step04F\Results\Step04F\20261217T154837_233849Z"
+
+Preserve the exact Step04F reviewed output and LOCAL_ONLY directory.
+NumPy and SciPy are required. If importing them fails, run:
+   py -3.12 -m pip install numpy scipy
+
+This step freezes transparent candidate-generation rules. It uses only
+expression-eligible discovery rows from COPD cases and LUAD primary tumors,
+with verified paired modalities. No Phase 1 changes. No DE-based filtering.
+Rank-correlation computation is blockwise and deterministic apart from
+negligible floating-point variation across platforms. Ranking ties are
+resolved by canonical ID, after rounding correlations to 12 decimals.
+
+The step may take several minutes; blockwise progress is printed.
+Eight signed candidate files are saved in LOCAL_ONLY, with nested strict,
+primary-rule and lenient masks. Only positive gene-gene and negative
+miRNA-gene associations are designated primary candidates.
+These are not statistically significant edges or validated targets.
+No communities, coupling, or biological discovery claims in this step.
+See Protocols/Step05A_protocol.md.
+
+3. Send terminal output and the generated Step05A_review_bundle.zip.
+Keep LOCAL_ONLY unchanged; do not upload it.
+
+Optional synthetic tests:
+   py -3.12 .\Tests\test_step05a.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

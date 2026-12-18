@@ -1,0 +1,38 @@
+MLCLA-Net Phase 2 | Step 06B | Independent weighted community baselines
+
+Extract into NEW folder phase 2\MLCLA_Phase2_Step06B.
+Do not modify Step06A or any of its LOCAL_ONLY graph tables.
+
+From your successful Step06A PowerShell directory:
+   cd "..\MLCLA_Phase2_Step06B"
+   py -3.12 .\Scripts\MLCLA_P2_Step06B.py --step06a "..\MLCLA_Phase2_Step06A\Results\Step06A\20261217T202109_248097Z"
+
+Uses Python 3.12, numpy, scipy, scikit-learn, networkx, igraph and
+leidenalg. The last three were used in your earlier benchmarking
+environment. The script checks installed versions and runs a two-edge
+weighted toy solver benchmark before launching real fits.
+If a required package is missing, report its exact error rather than
+changing the solver or parameter grid.
+
+The script verifies the reviewed Step06A ZIP, all five report hashes,
+and all twelve labeled graph table hashes. Only the two positive graphs
+are used for community detection. It runs separate weighted Leiden and
+weighted NetworkX Louvain per layer, resolution 1, 20 fixed seeds for
+each graph/algorithm/layer: 160 fits, 80 paired independent partitions.
+Primary graph positive_60; primary independent comparator Leiden;
+seed 42 prespecified, other seeds descriptive recurrence/stability.
+
+Reports direct weighted modularity, backend consistency, counts of
+disconnected communities and seed-pair ARI. Computes label-invariant
+ARI/NMI on shared genes, one-to-one maximum alignment between already
+frozen layer partitions, and overlap ranking scores for pairs with at
+least five common genes (not significance tests).
+No joint optimization, coupling calibration, correspondence null or
+clinical/biological claims. Negative graph and miRNA not clustered.
+No prior data mutation or new downloading.
+
+Send terminal output and Step06B_review_bundle.zip.
+All individual-gene assignments remain LOCAL_ONLY.
+Optional synthetic tests: py -3.12 .\Tests\test_step06b.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

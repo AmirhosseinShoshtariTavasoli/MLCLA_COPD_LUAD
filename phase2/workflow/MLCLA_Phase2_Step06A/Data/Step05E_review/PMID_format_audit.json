@@ -1,0 +1,70 @@
+{
+  "COPD_candidate_negative": {
+    "corrected_strict": 1,
+    "corrected_valid_pmid": 112,
+    "format:empty": 325,
+    "format:exact_integer_decimal": 112,
+    "old_strict": 0,
+    "old_valid_pmid": 0,
+    "reporter_functional_context": 1,
+    "rows": 437,
+    "strict_newly_recovered": 1
+  },
+  "COPD_candidate_positive": {
+    "corrected_strict": 1,
+    "corrected_valid_pmid": 220,
+    "format:empty": 271,
+    "format:exact_integer_decimal": 220,
+    "old_strict": 0,
+    "old_valid_pmid": 0,
+    "reporter_functional_context": 1,
+    "rows": 491,
+    "strict_newly_recovered": 1
+  },
+  "LUAD_candidate_negative": {
+    "corrected_strict": 25,
+    "corrected_valid_pmid": 180,
+    "format:empty": 75,
+    "format:exact_integer_decimal": 180,
+    "old_strict": 0,
+    "old_valid_pmid": 0,
+    "reporter_functional_context": 25,
+    "rows": 255,
+    "strict_newly_recovered": 25
+  },
+  "LUAD_candidate_positive": {
+    "corrected_strict": 8,
+    "corrected_valid_pmid": 206,
+    "format:empty": 128,
+    "format:exact_integer_decimal": 206,
+    "old_strict": 0,
+    "old_valid_pmid": 0,
+    "reporter_functional_context": 8,
+    "rows": 334,
+    "strict_newly_recovered": 8
+  },
+  "human_human": {
+    "corrected_strict": 15656,
+    "corrected_valid_pmid": 1248083,
+    "format:empty": 2756392,
+    "format:exact_integer_decimal": 1248083,
+    "format:other_token": 4,
+    "old_strict": 0,
+    "old_valid_pmid": 0,
+    "reporter_functional_context": 15657,
+    "rows": 4004479,
+    "strict_newly_recovered": 15656
+  },
+  "human_mapped": {
+    "corrected_strict": 15247,
+    "corrected_valid_pmid": 1217871,
+    "format:empty": 1934109,
+    "format:exact_integer_decimal": 1217871,
+    "format:other_token": 3,
+    "old_strict": 0,
+    "old_valid_pmid": 0,
+    "reporter_functional_context": 15248,
+    "rows": 3151983,
+    "strict_newly_recovered": 15247
+  }
+}

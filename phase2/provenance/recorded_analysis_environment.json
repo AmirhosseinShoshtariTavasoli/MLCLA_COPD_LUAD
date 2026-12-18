@@ -1,0 +1,12 @@
+{
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "versions": {
+    "igraph": "0.11.5",
+    "leidenalg": "0.10.2",
+    "networkx": "3.4.2",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.4.2",
+    "scipy": "1.13.0"
+  },
+  "source": "Step06B reviewed config.json; not a full dependency lock for all steps"
+}

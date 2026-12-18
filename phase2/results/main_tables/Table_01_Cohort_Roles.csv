@@ -1,0 +1,8 @@
+﻿Cohort,Disease,Role,Disease n,Other n,Eligible genes
+GSE38974,COPD,Discovery,17,8,"17,394"
+TCGA-LUAD,LUAD,Discovery,117,0,"14,445"
+GSE76925,COPD,Edge selection,111,40,"15,668"
+GSE57148,COPD,Edge selection,95,91,"12,313"
+GSE32863,LUAD,Edge selection,57,57,"17,762"
+GSE103174,COPD,Held-out module validation,37,16,"1,427 / 1,596"
+GSE31210,LUAD,Held-out module validation,226,20,"1,552 / 1,596"

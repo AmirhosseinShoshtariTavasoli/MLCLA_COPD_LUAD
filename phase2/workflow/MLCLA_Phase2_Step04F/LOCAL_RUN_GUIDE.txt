@@ -1,0 +1,42 @@
+MLCLA-Net Phase 2 | Step 04F | disease-specific expression preparation
+
+1. Extract this package inside phase 2\MLCLA_Phase2_Step04F.
+2. Run from Step04E in VS Code PowerShell:
+
+   cd "..\MLCLA_Phase2_Step04F"
+   py -3.12 .\Scripts\MLCLA_P2_Step04F.py --step04e "..\MLCLA_Phase2_Step04E\Results\Step04E\20261217T154022_443477Z"
+
+The script follows the previously verified Step04E source provenance to the
+exact Step04A/C/D runs and requires their original LOCAL_ONLY files.
+Keep the Step04E References folder unchanged.
+No downloads. NumPy is required (normally already present). If importing
+NumPy fails, install it in the same Python 3.12 environment using:
+   py -3.12 -m pip install numpy
+
+Four discovery matrices:
+- COPD 17 cases plus 8 controls, deposited log2 expression, median per gene
+  across uniquely mapped probes. Primary case-only feature eligibility.
+- LUAD 117 primary tumor subjects, log2(count-sum CPM+1), separate positive-
+  count median-ratio composition sensitivity when supported.
+
+Three eligible external cohort matrices:
+- GSE32863: 57 verified tumor/normal pairs, deposited robust-spline log2.
+- GSE76925: 111 COPD cases and 40 controls, deposited log2.
+- GSE57148: 95 COPD cases and 91 controls, log2(deposited FPKM+1).
+- GSE19804 held out because LUAD histology is not confirmed.
+
+No cross-disease sample pooling, no re-log on processed arrays, no DE
+selection, no network construction. Primary mRNA universe is protein-coding;
+broader HGNC mappings and probe concordance sensitivity masks are retained.
+The program creates compressed NPZ matrices, feature eligibility tables,
+sample metadata and eligible cross-assay miRNA locus links locally.
+
+3. Send terminal output and Results\Step04F\<timestamp>\Step04F_review_bundle.zip.
+Do NOT upload the LOCAL_ONLY directory; retain it unchanged for network
+analysis. Step04E References must remain local, too.
+
+Optional software tests:
+   py -3.12 .\Tests\test_step04f.py
+   py -3.12 .\Tests\test_integration.py
+
+Repository note: local Data archives, Results, References and LOCAL_ONLY inputs are not shipped here. Use the original local Phase 2 execution tree. These instructions describe the historical local execution.

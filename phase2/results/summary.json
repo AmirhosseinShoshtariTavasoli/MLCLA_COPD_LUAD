@@ -1,0 +1,36 @@
+{
+  "adaptive_superiority_established": false,
+  "adjusted_heldout_supported": [
+    12,
+    28,
+    34,
+    64
+  ],
+  "core_genes": 194,
+  "disease_specificity_established": false,
+  "listed_reports": 200,
+  "local_files_verified": 41,
+  "module_edges": 1560,
+  "module_node_layer_objects": 926,
+  "new_statistical_tests": false,
+  "non_disease_coherence_supported": [
+    12,
+    28,
+    34,
+    64
+  ],
+  "primary_heldout_supported": [
+    12,
+    28,
+    34,
+    64
+  ],
+  "public_release_performed": false,
+  "review_pin_sha256": "97a2f462c7b0b287cf23c8305e347f301dd9c6a25204b5a7527dbaec7f062469",
+  "script_sha256": "fb36699161c38b5e16325c4ee71beb77f58f02ccf16acf0aba3cc659989476b6",
+  "significant_pathway_gene_occurrences": 202,
+  "stages": 25,
+  "status": "FINAL_EVIDENCE_FREEZE_COMPLETE_AUTHOR_REVIEW_REQUIRED",
+  "unavailable_intentional_omissions": [],
+  "verified_reports": 200
+}

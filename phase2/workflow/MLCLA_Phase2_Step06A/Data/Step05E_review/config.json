@@ -1,0 +1,13 @@
+{
+  "archived_source_sha256": "d27a5cc73c9ebc52ce8ab4d8d7e2cf272bcb7b3d0548702848d83115de0e3875",
+  "parser_scope": "Only exact integral decimal suffixes added; no threshold relaxation",
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "reference_hashes": {
+    "hgnc_complete_set.txt": "40c6b8be5076a51627fad2ce94a7d3b454d02eeae29a235548b1d73834bca4ea",
+    "miRBase_v21_hsa.gff3": "6ef9efb0da29f356c1b39f1e840ad64cee228c92768fee9ffa487b0552bc39e1",
+    "miRBase_v22_hsa.gff3": "d02c0b4e9a401e66240418a572a10732b103dd64acfd10f59df171bcbbd40f59"
+  },
+  "script_sha256": "61014bd174992e86d4fe7cc2d39b65618fae6aa496abb694da2d2431daa85cb4",
+  "step05d_review_sha256": "4372715c0b9034ab4ccd537d5bb63ca07e031cfb724b493ae1bd485761cf1dc7",
+  "step05d_script_sha256": "6a838dc6f7203c27654c284b5f066d6ecc60fe3d353f575afc998b27ed14ffef"
+}

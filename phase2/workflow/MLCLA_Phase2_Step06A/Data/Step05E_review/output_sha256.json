@@ -1,0 +1,7 @@
+{
+  "PMID_format_audit.json": "a9f5f7bdedefa9968726915877e382210749ca164405c1044f57d8d24b3cf9e6",
+  "config.json": "ceacc7e4630f1df8f931f5c867a7ff5cc824eb232a4e5f98e168e6d5642025dd",
+  "crossmodal_evidence_comparison.csv": "291f8bb51e20205dc54d43d89f84210ad359d946f9fe809464aacc9a9449db4c",
+  "crossmodal_locus_coverage.csv": "b9d90ec88d5ce5eddeec9fef7e63d0002214c8e1fd58278f4e7ca55c4cfe64f1",
+  "summary.json": "bf85e57bd263c17342048418cd328e08973f7a0d4cf20530e3412d90e9145ded"
+}
