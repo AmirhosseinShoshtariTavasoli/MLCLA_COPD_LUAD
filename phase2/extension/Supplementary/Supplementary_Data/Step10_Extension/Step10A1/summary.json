@@ -1,0 +1,30 @@
+{
+  "covariate_sensitivity_estimated": 0,
+  "covariate_sensitivity_status": "COVARIATE_SUPPORT_GATE_NOT_MET",
+  "cross_study_independence_verified": false,
+  "estimated": 4,
+  "exploratory_holm_supported": 1,
+  "family": 4,
+  "frozen_cores_changed": false,
+  "independent_replication": false,
+  "limitations": [
+    "Same COPD cohort after source-based donor mapping; not independent replication.",
+    "Unequal mapping coverage and nonrandom missingness may change the represented population; mapped/unmapped covariate summaries are descriptive.",
+    "Original four gene panels held fixed; constant panels not repaired by dropping genes.",
+    "Approximate centered bootstrap, pointwise intervals; four-test exploratory family not a replacement for original eight-test primary family.",
+    "Technical replicate processing, confounding and between-study donor overlap remain unverified. LUAD still title-linked only; description amendment does not validate donor links."
+  ],
+  "luad_independence_verified": false,
+  "mapped_donor_identity_source": "Public versioned LGRC tissue-to-subject mapping; unresolved specimens excluded",
+  "matched_case": 111,
+  "matched_control": 56,
+  "missing_case": 33,
+  "missing_control": 35,
+  "original_full_inference_replaced": false,
+  "original_primary_family": 8,
+  "original_tested_genes_changed": false,
+  "raw_expression_exported": false,
+  "source_reparse_verified": true,
+  "status": "DONOR_MAPPED_SENSITIVITY_COMPLETE_REVIEW_REQUIRED",
+  "technical_replicates_verified": false
+}

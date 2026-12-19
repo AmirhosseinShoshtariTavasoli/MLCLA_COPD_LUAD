@@ -1,0 +1,45 @@
+{
+  "BY_significant": 18,
+  "all_tests": 1212,
+  "clinical_claims": false,
+  "exploratory": true,
+  "independent_biological_replication_claimed": false,
+  "mapped_background": 1596,
+  "module_summary": {
+    "12": {
+      "BH_significant": 0,
+      "BY_significant": 0,
+      "best_stratified_q_BY": 0.5957750881934579,
+      "best_term": "REACTOME_DEVELOPMENTAL_CELL_LINEAGES",
+      "tests": 303
+    },
+    "28": {
+      "BH_significant": 17,
+      "BY_significant": 13,
+      "best_stratified_q_BY": 4.314934284228397e-15,
+      "best_term": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+      "tests": 303
+    },
+    "34": {
+      "BH_significant": 6,
+      "BY_significant": 5,
+      "best_stratified_q_BY": 0.00011151224171065487,
+      "best_term": "REACTOME_ADAPTIVE_IMMUNE_SYSTEM",
+      "tests": 303
+    },
+    "64": {
+      "BH_significant": 0,
+      "BY_significant": 0,
+      "best_stratified_q_BY": 1.0,
+      "best_term": "HALLMARK_KRAS_SIGNALING_DN",
+      "tests": 303
+    }
+  },
+  "status": "FROZEN_CORE_FUNCTIONAL_ENRICHMENT_COMPLETE_REVIEW_REQUIRED",
+  "tested_core_modules": [
+    12,
+    28,
+    34,
+    64
+  ]
+}

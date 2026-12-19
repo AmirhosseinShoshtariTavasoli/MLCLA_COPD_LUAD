@@ -1,0 +1,43 @@
+Public adaptation of original run instructions. Use your own private local analysis directory (replace C:\path\to\local_phase2). The exact historical review ZIPs must be restored locally to Data/ from the original author archive; their names and hashes are in ../../provenance/required_inputs.csv. Never commit restored private dependencies or generated Results/References. Original START_HERE not redistributed.
+
+MLCLA Phase II | Step 10A.1 — Donor-mapped COPD sensitivity
+=========================================================
+Extract as a separate folder in your phase 2 project. Do not overwrite any
+existing Step10A or Step09 folders. This step is offline and uses your actual
+previously downloaded sources and private artifacts. No additional install
+is needed if numpy, scipy and pyreadr are present as in previous steps.
+
+Copy this complete PowerShell block. It locates the innermost extracted folder
+automatically rather than depending on your current location.
+
+$phase2 = "C:\path\to\local_phase2"
+$script = Get-ChildItem -LiteralPath "$phase2\MLCLA_Phase2_Step10A1" -Recurse -File -Filter "MLCLA_P2_Step10A1.py" | Select-Object -First 1
+if (-not $script) { throw "Cannot find Step10A1 script. Verify archive extraction under phase 2." }
+Set-Location -LiteralPath (Split-Path (Split-Path $script.FullName -Parent) -Parent)
+
+py -3.12 .\Tests\test_step10a1.py
+
+$step10a = "$phase2\MLCLA_Phase2_Step10A\MLCLA_Phase2_Step10A\Results\Step10A\20261219T103110_108701Z"
+$step09b = "$phase2\MLCLA_Phase2_Step09B_Fix1\MLCLA_Phase2_Step09B_Fix1\Results\Step09B_Fix1\20261218T183820_112763Z"
+$step09c = "$phase2\MLCLA_Phase2_Step09C\MLCLA_Phase2_Step09C\Results\Step09C\20261219T082718_471405Z"
+$step07a = "$phase2\MLCLA_Phase2_Step07A\MLCLA_Phase2_Step07A\Results\Step07A\20261218T062649_745407Z"
+$references = "$phase2\MLCLA_Phase2_Step09B\MLCLA_Phase2_Step09B\References"
+py -3.12 .\Scripts\MLCLA_P2_Step10A1.py --step10a "$step10a" --step09b "$step09b" --step09c "$step09c" --step07a "$step07a" --reference-dir "$references"
+
+Expected 12 new synthetic tests. Optionally rerun original test suites:
+py -3.12 .\Tests\test_step09c.py
+py -3.12 .\Tests\test_step09d.py
+
+The run verifies the original source archive cached in Step10A References.
+If you moved that exact archive, add --lgrc-archive "C:\path\COPDSexualDimorphism.data_1.48.0.tar.gz"
+to the final command. Do not download a different version or substitute sources.
+The actual fixed-panel bootstrap (9,999 draws), and if eligible covariate
+sensitivity (4,999 draws), may take a few minutes.
+
+Send only Step10A1_review_bundle.zip from Results\Step10A1\<timestamp> and
+aggregate terminal output. Keep all LOCAL_ONLY and References private.
+
+Important: review of the uploaded Step10A confirmed 167 mapped distinct
+donors, not all 235. This is donor-mapped subset robustness, not independent
+replication. The included small LUAD metadata-field amendment does not
+independently verify pairs. No GitHub or manuscript modifications.

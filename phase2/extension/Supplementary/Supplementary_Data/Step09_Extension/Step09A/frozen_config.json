@@ -1,0 +1,54 @@
+{
+  "baseline_methods": [
+    "leiden",
+    "louvain"
+  ],
+  "baseline_minimum_intersection": 5,
+  "baseline_seed": 42,
+  "candidate_coherence_family": "all independent intersections >=5 plus fixed four joint cores; no outcome-based exclusion",
+  "frozen_core_sizes": {
+    "12": 50,
+    "28": 66,
+    "34": 39,
+    "64": 39
+  },
+  "heldout_coverage": 0.8,
+  "heldout_draws": 9999,
+  "holdout_joint_test": "max p of two disease cohorts; Holm across entire comparison family",
+  "minimum_disease_n": 25,
+  "nested_graph": "positive_80",
+  "nested_matching": "one-to-one maximum sum conditional Jaccard; both full and conditional reported",
+  "nested_seeds": [
+    42,
+    11,
+    0
+  ],
+  "no_new_primary_modules": true,
+  "null_draws": 499,
+  "numpy": "1.26.4",
+  "prior_cohort_reuse": true,
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "script_sha256": "20c7859097622c12b5f57e15bb27167c54d223c6b11325ba2b4eee92a5c8b5bb",
+  "status": "SECONDARY_COMPARATOR_AND_RECONSTRUCTION_SENSITIVITY",
+  "structural_alpha": 0.05,
+  "upstream_review_sha256": {
+    "Step06A_review_bundle.zip": "e046236b2d6aae28ba6578386924e8a5e2d97ff64bf7a3dd2ff8ce854678a796",
+    "Step06B_review_bundle.zip": "464812a6942fa560c9fd7f7e2557335ffbe6c199bcf1f77581bbdac95b904402",
+    "Step06C_review_bundle.zip": "b61d948e74d34dd39e65846411a0b7bc0eeefc87949e9bbc4270703f9668af49",
+    "Step06D_review_bundle.zip": "127e0c2f1f3f608716ee352d58f465d622fc389f31f018ec84d065c4e0248c06",
+    "Step06E_review_bundle.zip": "c9f3d8e63229d47d80863f59edb7d489cdf46c05aac793d15a84613ed51aca07",
+    "Step07A_review_bundle.zip": "f711353c02db78695a3e7ecf2e13219d9fbf2119a299601e3af7f00e853a379f",
+    "Step07B_review_bundle.zip": "2d2b9bd9cda625311afa305d4a2b17eba31bbe2d725a44d8e058bcf712f74dca",
+    "Step07C_review_bundle.zip": "8b941f1db9c626ed41f11611cd842c5b6bc9d954eb6741ea885ed0572e5570fa"
+  },
+  "upstream_script_sha256": {
+    "MLCLA_P2_Step06B.py": "17850f5613180cb840f982d5d0c6f8c13ef3e5546ff40f2031186bc1d5daee64",
+    "MLCLA_P2_Step06C.py": "5d8c0cfa9cbee23dae47579a3e1e19d2f258784d8ad918ca5223dc7d7a040654",
+    "MLCLA_P2_Step06D.py": "5d3e612621e49594885fc651ae814077a2083ea01a89a546768a60e2ffe3c201",
+    "MLCLA_P2_Step06E.py": "e92af2a424fc3484d11fdb6d261ee6a0fcef7377539ede7eec1fb12fa90a6ff7",
+    "MLCLA_P2_Step07A.py": "2165b03a17a9ca38d8c53ee7f5cb9ce27e92823baf5bd232f8fa34d00946d21f",
+    "MLCLA_P2_Step07B_Fix1.py": "ec69f87c5b32b4993da0e932d744efa510572ece289c9e92d5511b142de5204b",
+    "MLCLA_P2_Step07C.py": "ba008fb46a35b71d761c90c0ae37169304646101ab01e10a2f99dfe8391632d6",
+    "MLCLA_P2_Step09A.py": "20c7859097622c12b5f57e15bb27167c54d223c6b11325ba2b4eee92a5c8b5bb"
+  }
+}

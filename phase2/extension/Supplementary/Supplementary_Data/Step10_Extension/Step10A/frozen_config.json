@@ -1,0 +1,29 @@
+{
+  "baseline_reviews": {
+    "Step09B_Fix1": "2767ec0a0f698ba49a5d1fdab902ecacde4936f1586ed8229f71835baf1a094c",
+    "Step09C": "a35e53d075a1a20c29ab3f46ed7601a41f77bbe2165ad5980c7d141939b653d0",
+    "Step09D": "ad6f0a456dc53a8c8ee723219f94d05d5d995e3caea4c6df5957d57570e68ecf"
+  },
+  "core_sizes": {
+    "12": 50,
+    "28": 66,
+    "34": 39,
+    "64": 39
+  },
+  "package_version": "1.48.0",
+  "private_metadata_input_sha256": {
+    "GSE43458_GPL6244_candidate_analysis_samples.csv": "d8757db3ea857f10131ff79c8158f1d17a65c6acdfd00e7aa31ada8af9898532",
+    "GSE43458_GPL6244_metadata_long.csv": "90ce508d199fd3bd637804906c667c66c2678e9b0a23c9a292954537b8d02c2b",
+    "GSE43458_GPL6244_pairs.csv": "b4a96ee38d40b345c1cae9b07b1a8b556a56041084c75129162eb5b235e4e593",
+    "GSE43458_GPL6244_sample_candidates.csv": "68e38a6852fdf27c28d82896e1fce7df8d0f48b53c80726adabef60b3a98c3a5",
+    "GSE47460_GPL14550_candidate_analysis_samples.csv": "acadbecbd98aacae33cf2e55f7ebc0287429933e90e37c91adab16d27cd2d03e",
+    "GSE47460_GPL14550_pairs.csv": "dd66c1d332423089339614b69148ff2889dc378ffb3b064497e132cd621827ca",
+    "GSE47460_GPL14550_sample_candidates.csv": "ab65a173637cfc7f0e41841d417edfd1d5443378ae6d7eb88ac97fb77dfcb613",
+    "GSE47460_GPL6480_candidate_analysis_samples.csv": "3cf823a2bef9df4c4650488a1f6008e2dc68a735286a3cb3b2130e7f51ec67ff",
+    "GSE47460_GPL6480_pairs.csv": "dd66c1d332423089339614b69148ff2889dc378ffb3b064497e132cd621827ca",
+    "GSE47460_GPL6480_sample_candidates.csv": "401623d8fcf75b8ba6ef87835c9fd34f00be17edda6f0e2379bd6159de614351"
+  },
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "scope": "outcome-blind identity audit only; no expression or effects",
+  "script_sha256": "4bec13048f0fc14a9e89a8018013dbe5a3474ada3d00d5760540e5b134e43202"
+}

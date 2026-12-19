@@ -1,0 +1,34 @@
+{
+  "comparison_descriptive": true,
+  "core_genes": 194,
+  "core_sizes": {
+    "12": 50,
+    "28": 66,
+    "34": 39,
+    "64": 39
+  },
+  "heldout_evaluation_performed": false,
+  "independent_replication": false,
+  "limitations": [
+    "The shared graph universe was selected using previous edge-replication evidence; fitting uses discovery expression only, not a fully discovery-selected universe.",
+    "COPD discovery n=17; WGCNA modules may be unstable.",
+    "WGCNA uses dense signed topological overlap, while MLCLA uses sparse positive multilayer graphs and cross-layer identity links; overlap is descriptive, not a matched objective benchmark.",
+    "No tuning or selection based on held-out outcomes; power 6 remains a sensitivity analysis.",
+    "Grey means unassigned; no new module promotion or causal claims."
+  ],
+  "results": {
+    "12": {
+      "assigned_genes": 1356,
+      "grey_genes": 240,
+      "non_grey_modules": 20
+    },
+    "6": {
+      "assigned_genes": 1341,
+      "grey_genes": 255,
+      "non_grey_modules": 17
+    }
+  },
+  "status": "WGCNA_CONSENSUS_DISCOVERY_COMPARISON_COMPLETE_REVIEW_REQUIRED",
+  "superiority_established": false,
+  "universe": 1596
+}

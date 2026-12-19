@@ -1,0 +1,7 @@
+{
+  "R_version": "4.6.2",
+  "WGCNA_version": "1.74",
+  "dynamicTreeCut_version": "1.63.1",
+  "fastcluster_version": "1.3.0",
+  "platform": "x86_64-w64-mingw32"
+}

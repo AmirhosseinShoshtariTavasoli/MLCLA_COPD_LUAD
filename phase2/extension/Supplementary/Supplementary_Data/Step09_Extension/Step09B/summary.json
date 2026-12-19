@@ -1,0 +1,19 @@
+{
+  "cohorts_completed": 2,
+  "cohorts_expected": 3,
+  "cohorts_selected_for_inference": false,
+  "frozen_core_unchanged": true,
+  "gene_or_module_effects_computed": false,
+  "independence_confirmed": false,
+  "limitations": [
+    "Exact GSM checks are limited to previous local metadata/matched samples; distinct accessions do not prove donor independence.",
+    "Step04C local metadata checked against its local manifest, not an externally pinned local-file digest.",
+    "LTRC tissue identifiers are not validated donor IDs; replication and group conflicts require review.",
+    "GT title pairing is metadata-based, not independently verified.",
+    "No disease/control association or differential-coherence statistic has been computed."
+  ],
+  "raw_sample_data_exported": false,
+  "size_coverage_gates": 0,
+  "source_errors": 1,
+  "status": "DISEASE_CONTROL_SOURCE_AUDIT_PARTIAL_REVIEW_REQUIRED"
+}

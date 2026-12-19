@@ -1,0 +1,12 @@
+{
+  "baseline_frozen_matches.csv": "392b656bd8f516bb9e25718750af5ce9e7860fb088646bf33d41eb947d31efeb",
+  "baseline_graph_tests.csv": "ad22e76ed27c39e449c5ce2491d3adc61ec1abfd4f035a959a03e15d222d6839",
+  "baseline_module_tests.csv": "cc9b68ddd5ac40a556c44066aec7744467b5b4e65e16fc51bdafe022c2711e1d",
+  "baseline_null_maxima.csv": "19b80eaed891dcfdc225c5e589faa1850c9a7688c472c5a0f126217f5bb1743d",
+  "comparative_heldout_coherence.csv": "ae3aca9acacfc500666db6d9a800b1da55017b5a77ae510f08d929b3a5045bb0",
+  "comparative_heldout_conjunction.csv": "03e2987f50e68145a1d24b7a545ff7a7c75d9a8058aa3d39d1e60613c8f8cb61",
+  "frozen_config.json": "f7fcc3bf88ec45c143ca02d2157c661a3f73f2c1141febde77fb30377fa11990",
+  "local_artifact_sha256.json": "0e46a5f664c67d73b20c033c4ee37780102cb995f345c107604b54d2b772fe00",
+  "nested_frozen_recurrence.csv": "7223ae34b3cf47b26f34eada6912f944f64e929c1ec1bd784c4fedd25da074af",
+  "summary.json": "340251f776d9b786c8b93182e20032ae39a066ee4fe4aae118fe0212e2a299c7"
+}

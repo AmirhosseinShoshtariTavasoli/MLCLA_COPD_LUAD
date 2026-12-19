@@ -1,0 +1,5 @@
+﻿group,mapping,n,age_available,age_mean,age_sd,sex_available,female,male,smoking_available,never_smoking,ever_smoking
+case,donor_mapped,111,111,66.50450450450451,8.613809075995752,111,52,59,111,4,107
+case,unmapped,33,33,63.78787878787879,10.60588744447387,33,13,20,33,5,28
+control,donor_mapped,56,56,64.78571428571429,12.604060364118288,56,34,22,56,21,35
+control,unmapped,35,35,62.2,9.408381744956118,35,17,18,24,3,21

@@ -1,0 +1,5 @@
+﻿community,core_size,COPD_status,LUAD_status,COPD_effective_p,LUAD_effective_p,conjunction_p,holm_p,supported
+12,50,tested,tested,0.0001,0.0001,0.0001,0.0004,True
+28,66,tested,tested,0.0001,0.0001,0.0001,0.0004,True
+34,39,tested,tested,0.0001,0.0001,0.0001,0.0004,True
+64,39,tested,tested,0.0001,0.0001,0.0001,0.0004,True

@@ -1,0 +1,10 @@
+stage,tests_run,exit_code,test_scope
+Step09A,7,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay
+Step09B,6,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay
+Step09B_Fix1,8,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay
+Step09C,9,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay
+Step09D,8,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay
+Step10A,19,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay
+Step10A1,12,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay
+Step10B1,12,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay
+Step10B2,14,0,Synthetic/unit tests with original pinned Data archives in separate build environment (Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0); not a raw-data replay

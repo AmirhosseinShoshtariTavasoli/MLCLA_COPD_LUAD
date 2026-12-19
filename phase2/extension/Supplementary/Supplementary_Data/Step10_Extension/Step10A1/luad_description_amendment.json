@@ -1,0 +1,39 @@
+{
+  "amendment": "normalize exact !Sample_description to sample_description; no pairing or membership change",
+  "corrected": {
+    "candidate_pairs": 30,
+    "case_description_counts": {
+      "number_concordant": 30
+    },
+    "control_description_counts": {
+      "generic_description": 30
+    },
+    "description_conflicting_pairs": 0,
+    "donors_reused_across_pairs": 0,
+    "matched_donors_repeated": 0,
+    "pair_status_counts": {
+      "NO_INDEPENDENT_CROSSWALK": 30
+    },
+    "provided_crosswalk": false,
+    "status": "TITLE_PAIRING_ONLY_NO_INDEPENDENT_CROSSWALK"
+  },
+  "independent_crosswalk_verified": false,
+  "original": {
+    "candidate_pairs": 30,
+    "case_description_counts": {
+      "missing_or_unrecognized_description": 30
+    },
+    "control_description_counts": {
+      "missing_or_unrecognized_description": 30
+    },
+    "description_conflicting_pairs": 0,
+    "donors_reused_across_pairs": 0,
+    "matched_donors_repeated": 0,
+    "pair_status_counts": {
+      "NO_INDEPENDENT_CROSSWALK": 30
+    },
+    "provided_crosswalk": false,
+    "status": "TITLE_PAIRING_ONLY_NO_INDEPENDENT_CROSSWALK"
+  },
+  "renamed_description_field_rows": 110
+}

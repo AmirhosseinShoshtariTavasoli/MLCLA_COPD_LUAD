@@ -1,0 +1,3 @@
+﻿cohort,status,arrays,disease_subjects,eligible_background,unique_disease_codes_verified,group_counts,stage_counts,cross_study_donor_overlap_verified
+GSE103174,metadata_and_variance_audited,53,37,1427,True,"{""CS"": 23, ""FS"": 14, ""NS"": 10, ""S"": 6}",{},False
+GSE31210,metadata_and_variance_audited,246,226,1552,True,"{""normal"": 20, ""primary_tumor"": 226}","{""IA"": 114, ""IB"": 54, ""II"": 58}",False

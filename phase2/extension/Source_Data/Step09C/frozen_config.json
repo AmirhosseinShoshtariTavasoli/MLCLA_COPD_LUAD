@@ -1,0 +1,39 @@
+{
+  "alpha": 0.05,
+  "cohort_designs": {
+    "GSE43458_GPL6244": [
+      30,
+      30,
+      true,
+      110
+    ],
+    "GSE47460_GPL14550": [
+      144,
+      91,
+      false,
+      429
+    ]
+  },
+  "core_sizes": {
+    "12": 50,
+    "28": 66,
+    "34": 39,
+    "64": 39
+  },
+  "coverage": 0.8,
+  "family": 8,
+  "interval": "95% basic bootstrap pointwise; percentile diagnostic",
+  "numpy": "1.26.4",
+  "primary_draws": 9999,
+  "python": "3.12.3",
+  "scipy": "1.13.0",
+  "script_sha256": "6b8a1b53bf3d40b21b2dc3dc596c3fbc1c0c2129d419b4b7ccc9a70546ab0096",
+  "seed": 2026121901,
+  "sensitivity": "same complete-covariate overlap-age subset, separate group rank residualization; descriptive only",
+  "sensitivity_draws": 4999,
+  "statistic": "mean signed within-module Spearman correlation, disease minus control, fixed cohort-specific common genes",
+  "step07a_sha256": "f711353c02db78695a3e7ecf2e13219d9fbf2119a299601e3af7f00e853a379f",
+  "step09b_fix1_sha256": "2767ec0a0f698ba49a5d1fdab902ecacde4936f1586ed8229f71835baf1a094c",
+  "test": "centered nonparametric subject bootstrap, approximate two-sided; Holm all eight",
+  "valid_draw_fraction": 0.99
+}

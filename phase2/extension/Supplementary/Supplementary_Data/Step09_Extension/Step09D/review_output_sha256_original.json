@@ -1,0 +1,10 @@
+{
+  "common_gene_sensitivity.csv": "7511436f4de15c405606a45ac658abe6a95391c916164fcf7f9b73fac80097e3",
+  "frozen_config.json": "73741ce6b1751408b612dceb36e9307439aaf0cac553e21126f7294371e42038",
+  "gene_contributions.csv": "18772b76e3704aca969444c9b3a72c34a32da2c53c24a9a20a3d9dae679d95cb",
+  "gene_deletion_summary.csv": "2b2029e123383f50f0ee5fe271f1560fcc0e024d53246b14c2b9af62f1309ebf",
+  "local_artifact_sha256.json": "cb48c46093df6728e7ccb2e19e0398d44806281e0fd449435f461ea9df20abef",
+  "previous_pathway_context.csv": "29902917d1a5f50ad95366482d502e4132d6983d5ca78daa57f5d2e4a5c2b6bc",
+  "specimen_deletion_summary.csv": "c135a317228be470656c28fc52cfeba9b4074f49304ca095dbdac5b7ce28540c",
+  "summary.json": "93d37f6d4834cb0712ec1b2bdf761b1a6fd1a28e6895323e36f4474c57ceddaa"
+}

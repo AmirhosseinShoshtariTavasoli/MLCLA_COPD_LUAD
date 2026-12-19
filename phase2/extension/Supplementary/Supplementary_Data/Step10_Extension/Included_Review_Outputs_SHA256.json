@@ -1,0 +1,33 @@
+{
+  "Step10A": {
+    "frozen_config.json": "e679468df87dc0b01e7a5eb38c5b478b57ce572683123a31c20ca4947e4c7214",
+    "source_manifest.json": "ea2f0a8f68d789ba967f1ec09775c5e11eda3734f90eec58ab16055773c77eda",
+    "summary.json": "f6d365c7adaa0ac3312a2a5a069aedf35ee7d3ecf3fa98865e92fda40f6c9d64"
+  },
+  "Step10A1": {
+    "donor_mapped_differential_coherence.csv": "4356843ddeb5c777430e3fe5a65586a8ac0e05e1a589bca992e77ae4b6e92feb",
+    "fixed_panel_coverage.csv": "7c6b2c28619e4e7c79f1276086d98d0d1b0525ca9b3e634b61b61df5c112a2a9",
+    "frozen_config.json": "a45ce4acf558bb560eeeb491383dd55e8622fbb7b46204bd673e7d327fd9caa9",
+    "luad_description_amendment.json": "8250794637257ef4742983af8a25523d1051d2cf9e9bcb336cae7b4df5418279",
+    "mapped_covariate_gate.json": "0f6b24382809cc40905eaaf9fba4faff5841bad72c357d305989debab96bf127",
+    "mapped_covariate_sensitivity.csv": "d7f0292e1118f5b0886a6d66d659cce942a421c437860155d7acd49f20fb7b2d",
+    "mapping_selection_covariates.csv": "36705cf4d37fd053dd39ab5a93f2e06c569f0a337a285517c2a43d83a7d6a584",
+    "summary.json": "7c87cf2a0c76f988fbfb5b638ba6fb43ba5af4fd350a95df3f993db94d00689f"
+  },
+  "Step10B1": {
+    "all_core_module_overlaps.csv": "c87cd73ffdbaccf31418ce35938feb031de43af45df5da6b4da2c6c39660376f",
+    "best_core_module_overlaps.csv": "aca1e0aae56ea1ceedcc289d56a35b330c151a43c5ad955be75a4e357f2a606a",
+    "frozen_config.json": "97d8365038b1c3cd3af14345d078e754a3ae9557010fb948ad5a00b46b8edc02",
+    "runtime.json": "960fe339687909c8c174f8cbab36cb25b5257ef58d01891b3e985171e022dd18",
+    "summary.json": "c31c36e408880de3cdae55e37910f2fc458a65741dab3d2dde9c33abc3ea81d3",
+    "wgcna_module_sizes.csv": "5ba420d54daf399f78eacb42d1d74b8e44f24091659e0fb327b445849952cfd7"
+  },
+  "Step10B2": {
+    "cohort_qc.csv": "1c52181216ee26c50ff4f0d12c389d732cfa754eb365f809bd10bde3d0efbc25",
+    "conjunction_holm.csv": "ef89de442d69c1634a523df761b919861883a4b336b9531490ab08e1834615a9",
+    "frozen_config.json": "d4366573427959c276cc4688a0a0dd44df1bc8cd28188e83c1301d54ac7b458b",
+    "frozen_match_contrasts.csv": "7e11818f245bc7933c68ee584faceb685457c5576c73d45e52ae3ccc5b6e1c5a",
+    "module_coherence_and_edge_pattern.csv": "978bffa6e13b6cd30f97186c8e8e186822fadf0d9abac8beeb6e751d91b6c22d",
+    "summary.json": "3b1dde8deca0b740c6859688df10866269af97ba047fab6a1438b4250b4b1e9c"
+  }
+}

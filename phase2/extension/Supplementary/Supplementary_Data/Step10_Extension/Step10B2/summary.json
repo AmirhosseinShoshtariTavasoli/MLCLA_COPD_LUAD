@@ -1,0 +1,47 @@
+{
+  "cohort_tests": 82,
+  "cohort_tests_estimated": 77,
+  "family_sizes": {
+    "primary": 24,
+    "sensitivity": 21
+  },
+  "fixed_modules": 41,
+  "formal_WGCNA_Zsummary_computed": false,
+  "independent_participant_overlap_verified": false,
+  "joint_support": {
+    "12": {
+      "MLCLA": {
+        "supported": 4,
+        "total": 4
+      },
+      "WGCNA": {
+        "supported": 17,
+        "total": 20
+      }
+    },
+    "6": {
+      "MLCLA": {
+        "supported": 4,
+        "total": 4
+      },
+      "WGCNA": {
+        "supported": 15,
+        "total": 17
+      }
+    }
+  },
+  "limitations": [
+    "The external cohorts were previously analyzed for MLCLA cores; comparator evaluation is exploratory, not a new blinded validation.",
+    "Cross-study donor independence is unverified; bootstrap resamples arrays under a working independence assumption.",
+    "Common universe and null strata depend on prior graph construction; the null is conditional, not genome-wide.",
+    "Coverage masks are fixed by measured/variable genes, no outcome-based trimming; different modules can have different covered members.",
+    "Signed edge-pattern concordance is descriptive, not WGCNA Zsummary; discovery COPD n=17 limits stability.",
+    "Pointwise bootstrap intervals are not simultaneous tests; method-wide superiority, causality and clinical utility are not established."
+  ],
+  "matched_contrasts": 16,
+  "no_refitting": true,
+  "original_inference_replaced": false,
+  "pointwise_intervals": 16,
+  "status": "WGCNA_COMPARATIVE_EXTERNAL_COHERENCE_COMPLETE_REVIEW_REQUIRED",
+  "superiority_established": false
+}

@@ -1,0 +1,25 @@
+{
+  "gse10072_role": "retained audit, no primary four-core inference due to original coverage shortfall",
+  "gse43458_role": "new metadata-only primary LUAD candidate; never-smoker matched specimens only; no effects evaluated",
+  "gse75037_role": "not included: prior GSE32863 and proposed GSE75037 derive from overlapping source institutions and EDRN/Canary tissue collections, donor overlap unverified",
+  "original_audit_sha256": "a48c9e0bd219f0d4d08237cdf09144ee920fc7b9c17cac5a6f829e75676433cd",
+  "original_coverage_upper_bound": {
+    "GSE10072_GPL96": {
+      "12": "36/50",
+      "28": "59/66",
+      "34": "32/39",
+      "64": "19/39"
+    }
+  },
+  "source_independence_confirmed": false,
+  "sources": [
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14550",
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM254625",
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43458",
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM1062765",
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM1062805",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5492382/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3396362/"
+  ],
+  "thresholds_unchanged": true
+}

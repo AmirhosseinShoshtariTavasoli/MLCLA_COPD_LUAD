@@ -1,0 +1,52 @@
+{
+  "Step09A": {
+    "baseline_frozen_matches.csv": "392b656bd8f516bb9e25718750af5ce9e7860fb088646bf33d41eb947d31efeb",
+    "baseline_graph_tests.csv": "ad22e76ed27c39e449c5ce2491d3adc61ec1abfd4f035a959a03e15d222d6839",
+    "baseline_module_tests.csv": "cc9b68ddd5ac40a556c44066aec7744467b5b4e65e16fc51bdafe022c2711e1d",
+    "baseline_null_maxima.csv": "19b80eaed891dcfdc225c5e589faa1850c9a7688c472c5a0f126217f5bb1743d",
+    "comparative_heldout_coherence.csv": "ae3aca9acacfc500666db6d9a800b1da55017b5a77ae510f08d929b3a5045bb0",
+    "comparative_heldout_conjunction.csv": "03e2987f50e68145a1d24b7a545ff7a7c75d9a8058aa3d39d1e60613c8f8cb61",
+    "frozen_config.json": "f7fcc3bf88ec45c143ca02d2157c661a3f73f2c1141febde77fb30377fa11990",
+    "nested_frozen_recurrence.csv": "7223ae34b3cf47b26f34eada6912f944f64e929c1ec1bd784c4fedd25da074af",
+    "summary.json": "340251f776d9b786c8b93182e20032ae39a066ee4fe4aae118fe0212e2a299c7"
+  },
+  "Step09B": {
+    "frozen_config.json": "7bdf6ef57df7d73d3ac1e10b3dfde4962a35f79ab70e79320bd4ac4a2392ce04",
+    "summary.json": "505c2b571599a4a46e49bd3bdb325b2c68e62898370d9ac190876bd642415fa8"
+  },
+  "Step09B_Fix1": {
+    "annotation_schema.csv": "cd2f4db03a5b420ced36e133c130aff46f98ef6d12713356ce8357032a17286c",
+    "cohort_inventory.csv": "af7805c8afbde73dc1f95b12a8908959151b040534917391819c2efe133377fa",
+    "covariate_availability.csv": "52ffc43763b033945f6b33fcca40b76cc5e69d0a5ca424d7837cb07fb7cfafa9",
+    "covariate_category_counts.csv": "652ea179e7e31615d8995a1f3b80e33c6fce97b91a4d298d43b0b30516852af7",
+    "cross_platform_overlap.json": "009cee9c47399631d51d63f77b672414ebe39f3f22af21afe66a15b2306dba82",
+    "frozen_config.json": "7fa71631be5dde27833edef7c7f775d2adb0024dfa59b55b71fbd58ba6e0fdff",
+    "mapping_and_label_qc.csv": "b100d21a7619961a5f04861ec29b5122d2db02522104edb40442829030455b1d",
+    "metadata_field_inventory.csv": "0a854b7dbf2f8e0e0c10fdcfb05ac9a4c8b0295eb8720c46de5c34c90abbc292",
+    "module_coverage.csv": "16d559ee2523afcf4df0fcfefcdbdc79291813154299339585f6c0faa7d73423",
+    "original_coverage_replay.csv": "d8dc43ef63a40c130ea651fbc18f41e948fd47afc381d49fe3f94c745210595e",
+    "prior_accession_overlap.csv": "84e07618f1ada97c9febb0205ec89c9a8b6ef9077d6343f3fc404c34fe44caef",
+    "reference_manifest.json": "f629b26e5b1b7481964bc519e668ff6f78469b51e4b8eec688720d34ce3721b5",
+    "repair_and_candidate_decision.json": "216e1ff12401262e0d6798763765604906b9d77546d96b3be68a1baf91a44fda",
+    "source_errors.csv": "ff76cf627362287c887d04acb623cb03a8ac7fcd7da32aa93a453bb2d329c5a7",
+    "summary.json": "6e54c880927dfcde4868bdf0e1feba7a5cab3b91694ee40506b1d6a3119a9152"
+  },
+  "Step09C": {
+    "covariate_gate.json": "445c9bd7593a2cfc2b8e847ac6849473094c3a3f6cf46d2ab1aec59d1d14ca3b",
+    "covariate_sensitivity.csv": "74eae05429a4eec2112c7daa56e624921e631d5d69d26d2582c9cc4c0b3a4b1f",
+    "cross_cohort_gene_intersection.csv": "59d5a3c2ad22617537d84ac427be4fa498327e5de40358d9b310e2281fe7d3d5",
+    "frozen_config.json": "68c9895b82259f74f58ff735ce77baaab08f1ceaa9c2b58a7fac9f71f752775b",
+    "primary_differential_coherence.csv": "072b2688affae67ae52fb70e0878493ba22acd54c827c38bb88551a968c02dff",
+    "summary.json": "479586e0003c3f72757f534af17fde279ae9e058302fccdb755225b95c44e552",
+    "tested_gene_coverage.csv": "24a38042912d9bacf3b46dd1a2043b720366e6263854ca3da176c9861cf9d95d"
+  },
+  "Step09D": {
+    "common_gene_sensitivity.csv": "7511436f4de15c405606a45ac658abe6a95391c916164fcf7f9b73fac80097e3",
+    "frozen_config.json": "73741ce6b1751408b612dceb36e9307439aaf0cac553e21126f7294371e42038",
+    "gene_contributions.csv": "18772b76e3704aca969444c9b3a72c34a32da2c53c24a9a20a3d9dae679d95cb",
+    "gene_deletion_summary.csv": "2b2029e123383f50f0ee5fe271f1560fcc0e024d53246b14c2b9af62f1309ebf",
+    "previous_pathway_context.csv": "29902917d1a5f50ad95366482d502e4132d6983d5ca78daa57f5d2e4a5c2b6bc",
+    "specimen_deletion_summary.csv": "c135a317228be470656c28fc52cfeba9b4074f49304ca095dbdac5b7ce28540c",
+    "summary.json": "93d37f6d4834cb0712ec1b2bdf761b1a6fd1a28e6895323e36f4474c57ceddaa"
+  }
+}

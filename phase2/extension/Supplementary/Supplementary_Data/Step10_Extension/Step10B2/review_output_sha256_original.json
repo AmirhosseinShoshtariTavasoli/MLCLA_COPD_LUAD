@@ -1,0 +1,9 @@
+{
+  "cohort_qc.csv": "1c52181216ee26c50ff4f0d12c389d732cfa754eb365f809bd10bde3d0efbc25",
+  "conjunction_holm.csv": "ef89de442d69c1634a523df761b919861883a4b336b9531490ab08e1834615a9",
+  "frozen_config.json": "d4366573427959c276cc4688a0a0dd44df1bc8cd28188e83c1301d54ac7b458b",
+  "frozen_match_contrasts.csv": "7e11818f245bc7933c68ee584faceb685457c5576c73d45e52ae3ccc5b6e1c5a",
+  "local_artifact_sha256.json": "31f3c8d3da097531a848ff072a6ac4fb3782891cf9766d840ac52574d8713428",
+  "module_coherence_and_edge_pattern.csv": "978bffa6e13b6cd30f97186c8e8e186822fadf0d9abac8beeb6e751d91b6c22d",
+  "summary.json": "3b1dde8deca0b740c6859688df10866269af97ba047fab6a1438b4250b4b1e9c"
+}

@@ -1,0 +1,18 @@
+{
+  "annotation_schema.csv": "cd2f4db03a5b420ced36e133c130aff46f98ef6d12713356ce8357032a17286c",
+  "cohort_inventory.csv": "af7805c8afbde73dc1f95b12a8908959151b040534917391819c2efe133377fa",
+  "covariate_availability.csv": "52ffc43763b033945f6b33fcca40b76cc5e69d0a5ca424d7837cb07fb7cfafa9",
+  "covariate_category_counts.csv": "652ea179e7e31615d8995a1f3b80e33c6fce97b91a4d298d43b0b30516852af7",
+  "cross_platform_overlap.json": "009cee9c47399631d51d63f77b672414ebe39f3f22af21afe66a15b2306dba82",
+  "frozen_config.json": "7fa71631be5dde27833edef7c7f775d2adb0024dfa59b55b71fbd58ba6e0fdff",
+  "local_artifact_sha256.json": "fab41d2269c1a27666b725ed8bfdce75c35a579f265347031657d34f191ec9f9",
+  "mapping_and_label_qc.csv": "b100d21a7619961a5f04861ec29b5122d2db02522104edb40442829030455b1d",
+  "metadata_field_inventory.csv": "0a854b7dbf2f8e0e0c10fdcfb05ac9a4c8b0295eb8720c46de5c34c90abbc292",
+  "module_coverage.csv": "16d559ee2523afcf4df0fcfefcdbdc79291813154299339585f6c0faa7d73423",
+  "original_coverage_replay.csv": "d8dc43ef63a40c130ea651fbc18f41e948fd47afc381d49fe3f94c745210595e",
+  "prior_accession_overlap.csv": "84e07618f1ada97c9febb0205ec89c9a8b6ef9077d6343f3fc404c34fe44caef",
+  "reference_manifest.json": "f629b26e5b1b7481964bc519e668ff6f78469b51e4b8eec688720d34ce3721b5",
+  "repair_and_candidate_decision.json": "216e1ff12401262e0d6798763765604906b9d77546d96b3be68a1baf91a44fda",
+  "source_errors.csv": "ff76cf627362287c887d04acb623cb03a8ac7fcd7da32aa93a453bb2d329c5a7",
+  "summary.json": "6e54c880927dfcde4868bdf0e1feba7a5cab3b91694ee40506b1d6a3119a9152"
+}

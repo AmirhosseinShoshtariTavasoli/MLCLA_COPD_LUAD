@@ -1,0 +1,6 @@
+{
+  "LTRC_tissue_code_overlap": 0,
+  "exact_GSM_overlap": 0,
+  "explicit_donor_code_overlap": 0,
+  "pooling_permitted": false
+}

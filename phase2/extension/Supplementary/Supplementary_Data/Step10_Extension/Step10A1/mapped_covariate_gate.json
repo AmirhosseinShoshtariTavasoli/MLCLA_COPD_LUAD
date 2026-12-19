@@ -1,0 +1,7 @@
+{
+  "complete_case": 111,
+  "complete_control": 56,
+  "restricted_case": 111,
+  "restricted_control": 49,
+  "status": "COVARIATE_SUPPORT_GATE_NOT_MET"
+}

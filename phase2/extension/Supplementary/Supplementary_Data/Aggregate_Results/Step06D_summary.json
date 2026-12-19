@@ -1,0 +1,23 @@
+{
+  "alpha": 0.05,
+  "biological_replication_claimed": false,
+  "calibrated_modules": 4,
+  "conditional_on_frozen_graph": true,
+  "eligible_modules": 52,
+  "independent_max_score_null_median": 2.193469603576122,
+  "independent_max_score_observed": 22.92156540790667,
+  "median_null_alignment": 0.6710526315789473,
+  "median_null_changed_slots": 1587.0,
+  "miRNA_in_primary": false,
+  "minimum_null_changed_slots": 1577,
+  "null_95_percentile": 56.68218244330033,
+  "null_draws": 499,
+  "null_max": 69.41619186853306,
+  "null_median_max": 48.047325097962705,
+  "observed_draws": 1,
+  "observed_primary_max": 99.54432666271242,
+  "other_arms_inferential": false,
+  "primary_graph_p": 0.002,
+  "smallest_possible_p": 0.002,
+  "status": "PRIMARY_WEIGHTED_CORRESPONDENCE_NULL_COMPLETE_REVIEW_REQUIRED"
+}

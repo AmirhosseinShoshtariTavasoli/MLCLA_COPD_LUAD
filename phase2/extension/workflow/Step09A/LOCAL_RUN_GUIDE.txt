@@ -1,0 +1,29 @@
+Public adaptation of original run instructions. Use your own private local analysis directory (replace C:\path\to\local_phase2). The exact historical review ZIPs must be restored locally to Data/ from the original author archive; their names and hashes are in ../../provenance/required_inputs.csv. Never commit restored private dependencies or generated Results/References. Original START_HERE not redistributed.
+
+MLCLA-Net Phase 2 | Step 09A
+Conventional partition-intersection baseline + nested-core robustness
+
+Extract the ZIP into the existing "phase 2" folder.
+Open the actual extracted folder containing Scripts, Data, Protocols, Tests.
+NOTE: do not copy the files over any old Step folder, or modify any old result.
+No new downloads are needed. Previous References/LOCAL_ONLY must remain local.
+The empirical data are not included in this package.
+Optional tests: py -3.12 .\Tests\test_step09a.py
+
+Set $phase2 in your current PowerShell session, then run this single command.
+The paths reflect the run directories you previously reported:
+
+$phase2 = "C:\path\to\local_phase2"
+
+py -3.12 .\Scripts\MLCLA_P2_Step09A.py --step06a "$phase2\MLCLA_Phase2_Step06A\Results\Step06A\20261217T202109_248097Z" --step06b "$phase2\MLCLA_Phase2_Step06B\Results\Step06B\20261218T053959_892701Z" --step06c "$phase2\MLCLA_Phase2_Step06C\Results\Step06C\20261218T054758_943640Z" --step06e "$phase2\MLCLA_Phase2_Step06E\MLCLA_Phase2_Step06E\Results\Step06E\20261218T061249_666965Z" --step07a "$phase2\MLCLA_Phase2_Step07A\MLCLA_Phase2_Step07A\Results\Step07A\20261218T062649_745407Z" --step07b "$phase2\MLCLA_Phase2_Step07B\MLCLA_Phase2_Step07B\Results\Step07B\20261218T064740_577929Z"
+
+If you relocated Step07B's References folder, add --reference-dir "FULL PATH".
+Do not bypass any checksum, membership, or replay error. Report it for review.
+This step reuses existing fits; it does not rerun the 499 optimizer refits.
+The comparative held-out tests can take several minutes.
+Expected terminal status:
+CONVENTIONAL_BASELINE_AND_NESTED_CORE_COMPARISON_COMPLETE_REVIEW_REQUIRED
+
+Send the terminal output and Step09A_review_bundle.zip, whatever the result.
+Keep LOCAL_ONLY locally; do not upload it. Nothing is published automatically.
+See Protocols/Step09A_Protocol.md and Phase2_Extension_Roadmap.md.

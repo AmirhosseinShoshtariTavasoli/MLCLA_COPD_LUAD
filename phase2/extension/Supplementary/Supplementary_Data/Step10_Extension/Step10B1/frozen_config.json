@@ -1,0 +1,41 @@
+{
+  "TOMType": "signed",
+  "blocks": 1,
+  "calibration": "single quantile",
+  "calibrationQuantile": 0.95,
+  "consensusQuantile": 0,
+  "corType": "pearson_on_within_cohort_average_ranks",
+  "deepSplit": 2,
+  "discovery_matrix_sha256": {
+    "COPD": "a268401b9b404f5731d9620cd1392b022209cc112fc6919db5f58e69e186b318",
+    "LUAD": "b704a99ac46e1a339f75f6e821b6f059cdc682d9a2bbb6b0fa466ade5dd106e5"
+  },
+  "discovery_samples": {
+    "COPD": 17,
+    "LUAD": 117
+  },
+  "graph_universe_preselected_using_previous_edge_replication": true,
+  "grey_excluded": true,
+  "heldout_expression_used_for_fit": false,
+  "mergeCutHeight": 0.25,
+  "minModuleSize": 30,
+  "n_genes": 1596,
+  "networkType": "signed",
+  "primary_power": 12,
+  "r_script_sha256": "32f7a80840c975ed35dd914287c51db431caa6a49ef6728b8853728610b8928c",
+  "rank_input_sha256": {
+    "COPD": "7b338a6256750a7cdae4ea6c8388a7f7bf58dcea234230bf024b3948577c3ce9",
+    "LUAD": "e8a1b8d5516d24c0adc182e14b2547b1adaa5295e157662e167644a0a9a10d7f"
+  },
+  "review_sha256": {
+    "Step04F": "924bc0b2d348d55b8d52a2609ee8be3926f85b344a9307f0cda69fed85ac76cc",
+    "Step06A": "e046236b2d6aae28ba6578386924e8a5e2d97ff64bf7a3dd2ff8ce854678a796",
+    "Step07A": "f711353c02db78695a3e7ecf2e13219d9fbf2119a299601e3af7f00e853a379f",
+    "Step10A1": "56cf93ce194d15b0c19c9b20795f3a44f6e70a092a154f11394fd5514b2b2f53"
+  },
+  "sampleForCalibration": false,
+  "seed": 2026121912,
+  "sensitivity_power": 6,
+  "threads": 1,
+  "wrapper_sha256": "d80dc1a735f0f08c5cde5fd4d68b7bb73bdcc2c4a8f4bfc17efaa939ac9666b3"
+}

@@ -1,0 +1,39 @@
+Public adaptation of original run instructions. Use your own private local analysis directory (replace C:\path\to\local_phase2). The exact historical review ZIPs must be restored locally to Data/ from the original author archive; their names and hashes are in ../../provenance/required_inputs.csv. Never commit restored private dependencies or generated Results/References. Original START_HERE not redistributed.
+
+MLCLA Phase II — Step 10B1 | WGCNA consensus discovery comparison
+
+1. Extract this archive into your existing phase 2 folder. Run PowerShell.
+2. Copy the following commands. The recursive script lookup prevents nested ZIP path errors.
+   R is required. If no Rscript executable is found, install R for Windows from
+   https://cran.r-project.org/bin/windows/base/ then rerun the R lookup.
+
+$phase2 = "C:\path\to\local_phase2"
+$script = Get-ChildItem -LiteralPath "$phase2\MLCLA_Phase2_Step10B1" -Recurse -File -Filter "MLCLA_P2_Step10B1.py" | Select-Object -First 1
+Set-Location -LiteralPath (Split-Path (Split-Path $script.FullName -Parent) -Parent)
+py -3.12 .\Tests\test_step10b1.py
+
+$r = Get-Command Rscript.exe -ErrorAction SilentlyContinue
+if ($r) { $rscript = $r.Source } else { $rscript = (Get-ChildItem -LiteralPath "C:\Program Files\R" -Recurse -File -Filter "Rscript.exe" -ErrorAction SilentlyContinue | Where-Object { $_.Directory.Name -eq "bin" } | Sort-Object FullName -Descending | Select-Object -First 1).FullName }
+if (-not $rscript) { throw "Install R for Windows, then repeat the R lookup." }
+& $rscript --version
+& $rscript --vanilla .\Scripts\install_wgcna.R
+if ($LASTEXITCODE -ne 0) { throw "WGCNA package check/install failed. Send aggregate error output." }
+
+# Locate ONLY the reviewed original runs (not the packaged Data copies).
+function Find-ReviewedRun([string]$step, [string]$hash) {
+    $items = @(Get-ChildItem -LiteralPath $phase2 -Recurse -File -Filter "${step}_review_bundle.zip" |
+        Where-Object { (Test-Path -LiteralPath (Join-Path $_.DirectoryName "LOCAL_ONLY") -PathType Container) -and ((Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash -ieq $hash) })
+    if ($items.Count -ne 1) { throw "Found $($items.Count) matching original runs for $step; select the reviewed run manually." }
+    return $items[0].DirectoryName
+}
+$step04f = Find-ReviewedRun "Step04F" "924bc0b2d348d55b8d52a2609ee8be3926f85b344a9307f0cda69fed85ac76cc"
+$step06a = Find-ReviewedRun "Step06A" "e046236b2d6aae28ba6578386924e8a5e2d97ff64bf7a3dd2ff8ce854678a796"
+$step07a = Find-ReviewedRun "Step07A" "f711353c02db78695a3e7ecf2e13219d9fbf2119a299601e3af7f00e853a379f"
+py -3.12 .\Scripts\MLCLA_P2_Step10B1.py --step04f "$step04f" --step06a "$step06a" --step07a "$step07a" --rscript "$rscript"
+
+3. Expected successful status:
+   WGCNA_CONSENSUS_DISCOVERY_COMPARISON_COMPLETE_REVIEW_REQUIRED
+   Send Step10B1_review_bundle.zip and terminal output only.
+   Keep the LOCAL_ONLY directory and original source data private. If R fails, show
+   the first relevant error from LOCAL_ONLY/R_console.log, with local identifiers removed.
+4. No manuscript changes or GitHub update yet. Step 10B2 follows review.

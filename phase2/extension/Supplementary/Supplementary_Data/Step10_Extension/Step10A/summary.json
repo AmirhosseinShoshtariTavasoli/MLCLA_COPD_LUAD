@@ -1,0 +1,72 @@
+{
+  "LUAD": {
+    "candidate_pairs": 30,
+    "case_description_counts": {
+      "missing_or_unrecognized_description": 30
+    },
+    "control_description_counts": {
+      "missing_or_unrecognized_description": 30
+    },
+    "description_conflicting_pairs": 0,
+    "donors_reused_across_pairs": 0,
+    "matched_donors_repeated": 0,
+    "pair_status_counts": {
+      "NO_INDEPENDENT_CROSSWALK": 30
+    },
+    "provided_crosswalk": false,
+    "status": "TITLE_PAIRING_ONLY_NO_INDEPENDENT_CROSSWALK"
+  },
+  "biological_effects_computed": false,
+  "cross_platform_overlap_scope": "mapped selected case/control specimens only",
+  "donor_independence_across_studies_verified": false,
+  "external_source_provenance_requires_author_review": true,
+  "frozen_cores_changed": false,
+  "limitations": [
+    "Public LGRC mapping is finite; unmatched tissue is unresolved, not a unique donor.",
+    "A GEO description or title is not an independent crosswalk; source-note verification for optional LUAD data is manual.",
+    "LGRC donor mapping does not resolve technical replicate handling, study-to-study donor overlap, or confounding.",
+    "The secondary platform is descriptive; never pooled. No source or pair may be selected by effect."
+  ],
+  "matched_donor_overlap_between_platforms": 0,
+  "new_inference_authorized": false,
+  "no_expression_read": true,
+  "platform_pooling_permitted": false,
+  "primary_COPD": {
+    "candidate_case": 144,
+    "candidate_control": 91,
+    "cross_group_mapped_donors": 0,
+    "distinct_case_donors": 111,
+    "distinct_control_donors": 56,
+    "full_mapping": false,
+    "mapped_specimens_with_repeated_donor": 0,
+    "mapped_subset_minimum_25_each": true,
+    "matched_case": 111,
+    "matched_control": 56,
+    "repeated_mapped_donors": 0,
+    "status": "PARTIAL_PUBLIC_CROSSWALK_REVIEW_REQUIRED",
+    "status_counts": {
+      "matched": 167,
+      "missing_tissue": 68
+    }
+  },
+  "secondary_COPD": {
+    "candidate_case": 75,
+    "candidate_control": 17,
+    "cross_group_mapped_donors": 0,
+    "distinct_case_donors": 53,
+    "distinct_control_donors": 9,
+    "full_mapping": false,
+    "mapped_specimens_with_repeated_donor": 0,
+    "mapped_subset_minimum_25_each": false,
+    "matched_case": 53,
+    "matched_control": 9,
+    "repeated_mapped_donors": 0,
+    "status": "PARTIAL_PUBLIC_CROSSWALK_REVIEW_REQUIRED",
+    "status_counts": {
+      "matched": 62,
+      "missing_tissue": 30
+    }
+  },
+  "status": "IDENTITY_AUDIT_COMPLETE_AUTHOR_REVIEW_REQUIRED",
+  "technical_replicate_processing_verified": false
+}

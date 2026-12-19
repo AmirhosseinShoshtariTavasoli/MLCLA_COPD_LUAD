@@ -1,0 +1,24 @@
+{
+  "analysis": "descriptive common-gene sensitivity and additive gene/leave-one-out decomposition; no additional hypothesis tests",
+  "common_gene_sizes": {
+    "12": 40,
+    "28": 56,
+    "34": 32,
+    "64": 35
+  },
+  "core_sizes": {
+    "12": 50,
+    "28": 66,
+    "34": 39,
+    "64": 39
+  },
+  "draws": 4999,
+  "numpy": "1.26.4",
+  "primary_unchanged": true,
+  "python": "3.12.3",
+  "script_sha256": "3ed7c731c35c3453ed963ce802e2a80cff6819565cb9cf7b213a9cc285fc945a",
+  "seed": 2026121908,
+  "step07a_sha256": "f711353c02db78695a3e7ecf2e13219d9fbf2119a299601e3af7f00e853a379f",
+  "step09b_fix1_sha256": "2767ec0a0f698ba49a5d1fdab902ecacde4936f1586ed8229f71835baf1a094c",
+  "step09c_sha256": "a35e53d075a1a20c29ab3f46ed7601a41f77bbe2165ad5980c7d141939b653d0"
+}

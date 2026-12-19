@@ -1,0 +1,9 @@
+﻿dataset,representation,features,mapped_features,unique_canonical_ids,canonical_ids_with_multiple_features,protein_coding_mapped_features,protein_coding_unique_ids
+COPD_mRNA,gene,45220,31648,18830,7752,29821,17394
+LUAD_mRNA,gene,60665,42272,42272,0,19217,19217
+GSE32863,gene,48803,28376,19067,6149,26830,17762
+GSE19804,gene,54675,41664,19783,10757,37808,17032
+GSE76925,gene,32831,23729,16843,5080,22355,15668
+GSE57148,gene,16739,14757,14757,0,14626,14626
+COPD_miRNA,mirna,1981,513,513,0,,
+LUAD_miRNA,mirna,1881,1851,1851,0,,

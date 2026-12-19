@@ -1,0 +1,9 @@
+﻿disease,sign,stability_count_min,candidate_edges,matched_any_edges,old_strict_edges,corrected_strict_edges,newly_recovered_strict_edges,incident_candidate_edges,distinct_backbone_genes,strict_incident_edges,strict_distinct_backbone_genes
+COPD,negative,12,5619,179,0,1,1,655,557,1,1
+COPD,positive,12,5523,169,0,1,1,668,564,0,0
+LUAD,negative,12,2421,99,0,10,10,1332,847,5,5
+LUAD,positive,12,4318,136,0,5,5,2388,1361,5,5
+COPD,negative,16,2714,80,0,1,1,198,180,1,1
+COPD,positive,16,2644,84,0,0,0,215,196,0,0
+LUAD,negative,16,1261,50,0,7,7,609,429,3,3
+LUAD,positive,16,2579,79,0,3,3,1325,829,2,2

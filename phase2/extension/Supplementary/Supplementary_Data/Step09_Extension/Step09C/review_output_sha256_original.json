@@ -1,0 +1,10 @@
+{
+  "covariate_gate.json": "445c9bd7593a2cfc2b8e847ac6849473094c3a3f6cf46d2ab1aec59d1d14ca3b",
+  "covariate_sensitivity.csv": "74eae05429a4eec2112c7daa56e624921e631d5d69d26d2582c9cc4c0b3a4b1f",
+  "cross_cohort_gene_intersection.csv": "59d5a3c2ad22617537d84ac427be4fa498327e5de40358d9b310e2281fe7d3d5",
+  "frozen_config.json": "68c9895b82259f74f58ff735ce77baaab08f1ceaa9c2b58a7fac9f71f752775b",
+  "local_artifact_sha256.json": "55c5ac4cd407cbf7416d052e15e117409a2bc12cb5313957a8db15bf65734a9e",
+  "primary_differential_coherence.csv": "072b2688affae67ae52fb70e0878493ba22acd54c827c38bb88551a968c02dff",
+  "summary.json": "479586e0003c3f72757f534af17fde279ae9e058302fccdb755225b95c44e552",
+  "tested_gene_coverage.csv": "24a38042912d9bacf3b46dd1a2043b720366e6263854ca3da176c9861cf9d95d"
+}

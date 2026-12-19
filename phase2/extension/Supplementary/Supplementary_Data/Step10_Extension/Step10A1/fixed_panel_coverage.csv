@@ -1,0 +1,5 @@
+﻿community,original_core_size,fixed_tested_genes,case_variable_genes,control_variable_genes,common_variable_genes,fixed_panel_eligible,gene_membership_sha256
+12,50,41,41,41,41,True,5a04efa595253f0611c05a0b888bb7c2ebb11b1ea4c0242554900cdda0362f24
+28,66,56,56,56,56,True,8a977a274299cb76f5a05559e5641b632aea7d18f7c1e17eac9b1d59970df3d2
+34,39,32,32,32,32,True,ee5412804ed3c2c68afd961efbd9bd8e61afb38f03cc229b1065e24955e4a946
+64,39,36,36,36,36,True,e8176eccfe99c0995e47a48db67aa6c0f32032fbb0bee59dbfd63342407bba10

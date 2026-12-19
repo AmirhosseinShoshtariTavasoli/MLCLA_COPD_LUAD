@@ -1,0 +1,23 @@
+{
+  "acquisition": "https://bioconductor.org/packages/3.23/data/experiment/src/contrib/COPDSexualDimorphism.data_1.48.0.tar.gz",
+  "archive_bytes": 35966786,
+  "archive_sha256": "528b786d3a8324a3e4911caed92a61d63fd9167433d8275fd5de181f43d9a212",
+  "luad_source": "GEO GSE43458 (title and description only unless external crosswalk supplied)",
+  "metadata_sha256": {
+    "lgrc.expr.meta": "4d07c5550f1480a36f992ed8d8dabec9ba6fd252b20102b6253dbd458cebd9c1",
+    "lgrc.meta": "241b44af30554888be10dbffd505172a7090489ab2480ea98982ce2911b65d3a"
+  },
+  "package_source_urls": [
+    "https://bioconductor.org/packages/3.23/data/experiment/src/contrib/COPDSexualDimorphism.data_1.48.0.tar.gz",
+    "https://bioconductor.posit.co/packages/3.23/data/experiment/src/contrib/COPDSexualDimorphism.data_1.48.0.tar.gz"
+  ],
+  "row_counts": {
+    "expr.meta": 229,
+    "meta": 254
+  },
+  "source_package": "COPDSexualDimorphism.data",
+  "source_package_doi": "10.18129/B9.bioc.COPDSexualDimorphism.data",
+  "source_package_version": "1.48.0",
+  "status": "PARSED_PUBLIC_LGRC_METADATA_AUTHOR_REVIEW_REQUIRED",
+  "version": "1.48.0"
+}

@@ -1,0 +1,5 @@
+﻿cohort,annotation_file,probe_header,entrez_header,symbol_header,annotation_rows,duplicate_probe_ids
+GSE47460_GPL14550,GPL14550_platform_only.soft,ID,GENE,GENE_SYMBOL,42545,0
+GSE47460_GPL6480,GPL6480.annot.gz,ID,Gene ID,Gene symbol,41108,0
+GSE10072_GPL96,GPL96_platform_only.soft,ID,ENTREZ_GENE_ID,Gene Symbol,22283,0
+GSE43458_GPL6244,GPL6244.annot.gz,ID,Gene ID,Gene symbol,33297,0

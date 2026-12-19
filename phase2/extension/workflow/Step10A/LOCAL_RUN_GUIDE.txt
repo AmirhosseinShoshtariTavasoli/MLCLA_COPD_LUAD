@@ -1,0 +1,47 @@
+Public adaptation of original run instructions. Use your own private local analysis directory (replace C:\path\to\local_phase2). The exact historical review ZIPs must be restored locally to Data/ from the original author archive; their names and hashes are in ../../provenance/required_inputs.csv. Never commit restored private dependencies or generated Results/References. Original START_HERE not redistributed.
+
+MLCLA Phase II | Step 10A — Donor identity and tumor–normal pair audit
+====================================================================
+Extract into phase 2 as a separate folder. Open PowerShell in the innermost
+folder containing Scripts, Tests and Data. Do not overwrite any previous run.
+
+1. Run synthetic tests (19; only standard Python dependencies for tests):
+   py -3.12 .\Tests\test_step10a.py
+
+2. Install the optional R-data metadata reader (Python only; no R required):
+   py -3.12 -m pip install pyreadr
+
+3. Run this block (known prior phase2 run path from Step09D; change it only
+if you moved that folder):
+
+$phase2 = "C:\path\to\local_phase2"
+$step09b = "$phase2\MLCLA_Phase2_Step09B_Fix1\MLCLA_Phase2_Step09B_Fix1\Results\Step09B_Fix1\20261218T183820_112763Z"
+py -3.12 .\Scripts\MLCLA_P2_Step10A.py --step09b "$step09b"
+
+The script tries the fixed-version Bioconductor source archive and caches it
+in References. It only parses metadata objects; it does not read the previous
+expression matrices. Download time depends on file size and connectivity.
+
+If download fails, source package version 1.48.0:
+https://bioconductor.posit.co/packages/3.23/data/experiment/html/COPDSexualDimorphism.data.html
+Download the source tar.gz locally from that entry, then rerun:
+py -3.12 .\Scripts\MLCLA_P2_Step10A.py --step09b "$step09b" --lgrc-archive "C:\path\COPDSexualDimorphism.data_1.48.0.tar.gz"
+
+If you cannot access the package or install pyreadr, still send the first
+run's partial review bundle. Do not assume missing mappings are unique donors.
+The source archive is not included in this kit and the actual parser and
+coverage could not be exercised on the source in ChatGPT's workspace.
+
+4. Send the terminal output and Step10A_review_bundle.zip from the new
+Results\Step10A\<timestamp> folder. This is the ONLY upload needed.
+Never send LOCAL_ONLY, References, raw expression, donor or specimen lists.
+
+Optional LUAD independent crosswalk: only if supplied by an authoritative
+source (not reconstructed from numbered titles). See Protocol and template.
+Do not create a mapping just because the pair numbers appear to agree.
+The script does not authenticate a provided crosswalk: human review is needed.
+
+This is an identity audit, not a rerun of Step09C or 09D. No effects or
+P-values computed and no manuscript/GitHub changes. We will review the
+aggregate findings and determine whether any donor-aware reanalysis is needed
+before advancing to Step10B.

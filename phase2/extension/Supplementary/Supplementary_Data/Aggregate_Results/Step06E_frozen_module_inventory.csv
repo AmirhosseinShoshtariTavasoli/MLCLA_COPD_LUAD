@@ -1,0 +1,5 @@
+﻿community,core_genes,primary_adjusted_p,copd_nodes,copd_internal_edges,copd_core_edges,copd_source_components,copd_core_source_components,copd_largest_source_component,luad_nodes,luad_internal_edges,luad_core_edges,luad_source_components,luad_core_source_components,luad_largest_source_component,exact_shared_core_edges,core_edge_union
+12,50,0.002,77,66,27,18,18,28,192,283,18,12,12,4441,1,44
+28,66,0.002,135,150,39,12,12,137,183,406,66,8,8,4441,8,97
+34,39,0.004,65,85,43,6,6,51,92,288,73,5,5,4441,18,98
+64,39,0.002,94,125,20,8,8,73,88,157,22,11,11,4441,2,40

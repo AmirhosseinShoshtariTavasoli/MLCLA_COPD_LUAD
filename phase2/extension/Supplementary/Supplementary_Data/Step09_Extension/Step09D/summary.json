@@ -1,0 +1,21 @@
+{
+  "common_gene_comparisons": 8,
+  "covariate_replayed": 8,
+  "donor_independence_verified": false,
+  "frozen_core_unchanged": true,
+  "gene_decompositions": 24,
+  "gene_rows": 1011,
+  "limitations": [
+    "Descriptive follow-up on same cohorts and results; not independent replication.",
+    "Gene contributions are additive summaries of changes in all within-module pairwise correlations, not causal drivers or individually significant genes.",
+    "Deletion analyses assess numerical sensitivity, not new significance or independent validation.",
+    "Prior module-level pathway enrichment cannot be attributed to individual genes; overlapping pathway context summaries are not independent.",
+    "Common gene comparison does not overcome cohort design, platform, bulk cell composition or independence limitations."
+  ],
+  "novel_p_values_computed": false,
+  "previous_BY_pathway_context_rows": 36,
+  "primary_replayed": 8,
+  "raw_expression_exported": false,
+  "sample_deletion_comparisons": 8,
+  "status": "MODULE_INTERPRETATION_AND_INFLUENCE_COMPLETE_REVIEW_REQUIRED"
+}

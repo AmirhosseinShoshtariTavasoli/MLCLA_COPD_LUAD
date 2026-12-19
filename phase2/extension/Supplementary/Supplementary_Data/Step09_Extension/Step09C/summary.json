@@ -1,0 +1,26 @@
+{
+  "algorithm_superiority_claimed": false,
+  "causal_claims": false,
+  "clinical_claims": false,
+  "cohorts": [
+    "GSE47460_GPL14550",
+    "GSE43458_GPL6244"
+  ],
+  "covariate_sensitivity_estimated": 8,
+  "covariate_sensitivity_status": "ELIGIBLE",
+  "donor_independence_verified": false,
+  "frozen_core_unchanged": true,
+  "holm_supported": 3,
+  "limitations": [
+    "COPD distinct tissue codes are candidate independent units, not verified donor identifiers; bootstrap inference is conditional on that assumption.",
+    "LUAD title-number matching agrees with series design but lacks independent donor crosswalk. Matched normal is from cancer patients, not population controls.",
+    "GEO accession disjointness does not prove donor independence.",
+    "Unadjusted effects may reflect cell composition, smoking, technical effects or other confounding. Covariate sensitivity is restricted, descriptive, and cannot establish causality.",
+    "Approximate bootstrap inference; small paired cohort and finite-sample rank bias possible. CIs are pointwise.",
+    "Different assayed gene subsets and comparison designs prevent direct COPD/LUAD effect-size equality claims."
+  ],
+  "primary_estimated": 8,
+  "primary_tests": 8,
+  "raw_expression_exported": false,
+  "status": "DIFFERENTIAL_COHERENCE_COMPLETE_REVIEW_REQUIRED"
+}

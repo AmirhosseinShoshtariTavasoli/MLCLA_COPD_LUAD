@@ -1,0 +1,12 @@
+**/Data/
+**/References/
+**/Results/
+**/LOCAL_ONLY/
+**/__pycache__/
+*.pyc
+*.npz
+*.rda
+*.RData
+*.RDS
+*.rds
+.venv*/

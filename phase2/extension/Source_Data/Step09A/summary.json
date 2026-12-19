@@ -1,0 +1,26 @@
+{
+  "algorithmic_superiority_claimed": false,
+  "comparison_family": 35,
+  "disease_specificity_claimed": false,
+  "existing_holdout_reused": true,
+  "frozen_joint_conjunction_pass": 4,
+  "frozen_primary_unchanged": true,
+  "methods": {
+    "leiden": {
+      "conjunction_pass": 14,
+      "conventional_calibrated": 6,
+      "conventional_eligible": 16,
+      "structural_and_coherence_pass": 6
+    },
+    "louvain": {
+      "conjunction_pass": 13,
+      "conventional_calibrated": 8,
+      "conventional_eligible": 15,
+      "structural_and_coherence_pass": 8
+    }
+  },
+  "nested_inference": "descriptive, conditional on coverage; not newly calibrated",
+  "nested_rows": 12,
+  "original_joint_coherence_replayed": true,
+  "status": "CONVENTIONAL_BASELINE_AND_NESTED_CORE_COMPARISON_COMPLETE_REVIEW_REQUIRED"
+}

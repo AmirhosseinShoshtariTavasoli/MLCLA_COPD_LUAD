@@ -1,0 +1,11 @@
+{
+  "donor_mapped_differential_coherence.csv": "4356843ddeb5c777430e3fe5a65586a8ac0e05e1a589bca992e77ae4b6e92feb",
+  "fixed_panel_coverage.csv": "7c6b2c28619e4e7c79f1276086d98d0d1b0525ca9b3e634b61b61df5c112a2a9",
+  "frozen_config.json": "a45ce4acf558bb560eeeb491383dd55e8622fbb7b46204bd673e7d327fd9caa9",
+  "local_artifact_sha256.json": "e3907e1121f8c27b1f9448c401eb8633f0b7495f3145bfac5c9bc502a9052eb9",
+  "luad_description_amendment.json": "8250794637257ef4742983af8a25523d1051d2cf9e9bcb336cae7b4df5418279",
+  "mapped_covariate_gate.json": "0f6b24382809cc40905eaaf9fba4faff5841bad72c357d305989debab96bf127",
+  "mapped_covariate_sensitivity.csv": "d7f0292e1118f5b0886a6d66d659cce942a421c437860155d7acd49f20fb7b2d",
+  "mapping_selection_covariates.csv": "36705cf4d37fd053dd39ab5a93f2e06c569f0a337a285517c2a43d83a7d6a584",
+  "summary.json": "7c87cf2a0c76f988fbfb5b638ba6fb43ba5af4fd350a95df3f993db94d00689f"
+}

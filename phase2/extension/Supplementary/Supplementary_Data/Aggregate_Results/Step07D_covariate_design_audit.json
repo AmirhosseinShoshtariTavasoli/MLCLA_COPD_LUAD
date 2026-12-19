@@ -1,0 +1,57 @@
+{
+  "GSE103174": {
+    "age_status": "included_age",
+    "category_counts": {
+      "sex": {
+        "female": 10,
+        "male": 27
+      },
+      "smoking": {
+        "no": 14,
+        "yes": 23
+      }
+    },
+    "design_columns": [
+      "intercept",
+      "sex=male",
+      "smoking=yes",
+      "ranked_age"
+    ],
+    "design_rank": 4,
+    "disease_samples": 37,
+    "eligible_background": 1427,
+    "residual_df": 33,
+    "status": "tested"
+  },
+  "GSE31210": {
+    "age_status": "included_age (years)",
+    "category_counts": {
+      "gender": {
+        "female": 121,
+        "male": 105
+      },
+      "pathological stage": {
+        "ia": 114,
+        "ib": 54,
+        "ii": 58
+      },
+      "smoking status": {
+        "ever-smoker": 111,
+        "never-smoker": 115
+      }
+    },
+    "design_columns": [
+      "intercept",
+      "gender=male",
+      "smoking status=never-smoker",
+      "pathological stage=ib",
+      "pathological stage=ii",
+      "ranked_age (years)"
+    ],
+    "design_rank": 6,
+    "disease_samples": 226,
+    "eligible_background": 1552,
+    "residual_df": 220,
+    "status": "tested"
+  }
+}

@@ -1,0 +1,6 @@
+PRIVATE — do not upload this filled file
+Record the authoritative source (document or author communication), date,
+acquisition method, source version/hash, scope, and evidence that the source
+explicitly maps GEO GSMs to pseudonymous subjects independent of title numbers.
+State any restrictions and unresolved pairs. No real names or contact data.
+Do not infer a subject identifier from sample titles or order.

@@ -1,0 +1,36 @@
+{
+  "cohort_preference": "GSE47460 GPL14550 primary candidate, GPL6480 separate descriptive, no pooling; GSE10072 verified metadata pair candidates; author review first",
+  "cohorts": [
+    [
+      "GSE47460",
+      "GPL14550",
+      429
+    ],
+    [
+      "GSE47460",
+      "GPL6480",
+      153
+    ],
+    [
+      "GSE10072",
+      "GPL96",
+      107
+    ]
+  ],
+  "core_sizes": {
+    "12": 50,
+    "28": 66,
+    "34": 39,
+    "64": 39
+  },
+  "group_selection": "metadata only, candidate unique LTRC tissue labels or exact GT titles, no donor crosswalk assumed",
+  "hgnc_sha256": "40c6b8be5076a51627fad2ce94a7d3b454d02eeae29a235548b1d73834bca4ea",
+  "minimum_common_coverage": 0.8,
+  "minimum_per_group": 25,
+  "no_effects_computed": true,
+  "script_sha256": "7d1317bcdef79eea91b028ed48aeeb63824e746bfe9eeeffa34b4ed3c657407d",
+  "step04c_sha256": "9c9e8e189c024a2094bf18d4ab186333fb1732d9ce10da58f3ced1618dc33655",
+  "step07a_sha256": "f711353c02db78695a3e7ecf2e13219d9fbf2119a299601e3af7f00e853a379f",
+  "step07b_sha256": "2d2b9bd9cda625311afa305d4a2b17eba31bbe2d725a44d8e058bcf712f74dca",
+  "step09a_sha256": "84038f4c9c821d41b3d0ce75f79bc9a28a528e713ff0a73b78248c2ab9a9f5c6"
+}

@@ -1,0 +1,45 @@
+{
+  "bootstrap": "joint array resample, rerank all genes, no gene deletion; percentile pointwise 95%, >=95% valid draws",
+  "bootstrap_draws": 1999,
+  "bootstrap_seed_rule": "seed + 900000 + cohort_index",
+  "cohorts": [
+    "GSE103174",
+    "GSE31210"
+  ],
+  "conjunction": "maximum effective p across both cohorts; Holm within each fixed family",
+  "core_nulls": "replayed pinned original draws; original inference unchanged",
+  "coverage_threshold": 0.8,
+  "discovery_samples": {
+    "COPD": 17,
+    "LUAD": 117
+  },
+  "edge_pattern": "Pearson correlation of aligned upper-triangular signed Spearman edge vectors, same covered genes; descriptive only; sign agreement treats abs(rho)<=1e-12 as zero",
+  "external_disease_samples": {
+    "COPD": 37,
+    "LUAD": 226
+  },
+  "null": "uniform within frozen 77 joint degree/component strata; same algorithm as Step07C",
+  "null_draws": 9999,
+  "numpy": "1.26.4",
+  "primary_family": "four MLCLA cores + all 20 WGCNA power12 non-grey modules",
+  "python": "3.12.3",
+  "scipy": "1.13.0",
+  "script_sha256": {
+    "MLCLA_P2_Step06B.py": "17850f5613180cb840f982d5d0c6f8c13ef3e5546ff40f2031186bc1d5daee64",
+    "MLCLA_P2_Step06C.py": "5d8c0cfa9cbee23dae47579a3e1e19d2f258784d8ad918ca5223dc7d7a040654",
+    "MLCLA_P2_Step06D.py": "5d3e612621e49594885fc651ae814077a2083ea01a89a546768a60e2ffe3c201",
+    "MLCLA_P2_Step06E.py": "e92af2a424fc3484d11fdb6d261ee6a0fcef7377539ede7eec1fb12fa90a6ff7",
+    "MLCLA_P2_Step07A.py": "2165b03a17a9ca38d8c53ee7f5cb9ce27e92823baf5bd232f8fa34d00946d21f",
+    "MLCLA_P2_Step07B_Fix1.py": "ec69f87c5b32b4993da0e932d744efa510572ece289c9e92d5511b142de5204b",
+    "MLCLA_P2_Step07C.py": "ba008fb46a35b71d761c90c0ae37169304646101ab01e10a2f99dfe8391632d6",
+    "MLCLA_P2_Step10B1.py": "d80dc1a735f0f08c5cde5fd4d68b7bb73bdcc2c4a8f4bfc17efaa939ac9666b3",
+    "MLCLA_P2_Step10B2.py": "d7877affde2373118c5cffc96dbe5d3e71a43fe5a501f4d0085014a01483d71e"
+  },
+  "seed": 2026121913,
+  "sensitivity_family": "four MLCLA cores + all 17 WGCNA power6 non-grey modules",
+  "step04f_review_sha256": "924bc0b2d348d55b8d52a2609ee8be3926f85b344a9307f0cda69fed85ac76cc",
+  "step07a_review_sha256": "f711353c02db78695a3e7ecf2e13219d9fbf2119a299601e3af7f00e853a379f",
+  "step07b_review_sha256": "2d2b9bd9cda625311afa305d4a2b17eba31bbe2d725a44d8e058bcf712f74dca",
+  "step07c_review_sha256": "8b941f1db9c626ed41f11611cd842c5b6bc9d954eb6741ea885ed0572e5570fa",
+  "step10b1_review_sha256": "da7ed2438736b58078da52cb3bc8c9656089984ce1b237363c491cfea2afba7f"
+}

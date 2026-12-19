@@ -1,0 +1,31 @@
+{
+  "biological_replication_claimed": false,
+  "core_ids_passing_sensitivity": [
+    12,
+    28,
+    34,
+    64
+  ],
+  "draws": 499,
+  "median_changed_slots": 1519.0,
+  "minimum_changed_slots": 1492,
+  "no_new_module_promotion": true,
+  "null_95_percentile": 57.10906479149932,
+  "null_max": 65.07408443900816,
+  "null_median_max": 49.28373507547022,
+  "observed_max": 99.54432666271242,
+  "permutable_slots": 1582,
+  "primary_core_genes": 194,
+  "primary_core_ids": [
+    12,
+    28,
+    34,
+    64
+  ],
+  "primary_graph_p": 0.002,
+  "secondary_only": true,
+  "sensitivity_graph_p": 0.002,
+  "singleton_slots": 14,
+  "status": "COMPONENT_SIZE_NULL_SENSITIVITY_AND_MODULE_INVENTORY_COMPLETE_REVIEW_REQUIRED",
+  "strata": 77
+}

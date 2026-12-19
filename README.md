@@ -1,3 +1,10 @@
+<!-- mlcla-phase2-step09-10-extension -->
+## Phase II — Steps 09–10 extension
+
+[Current Step 09–10 reproducibility extension](phase2/extension/README.md): conventional partitions, disease–control differential coherence, donor-mapped COPD sensitivity, consensus WGCNA and matched external-coherence comparisons. The original Phase II freeze and historical Phase 1 are preserved. Inspect the aggregate numerical reports, analysis snapshots, figure-reproduction inputs and separate extension integrity verifier. The extension documents mixed comparative findings, partial donor mapping and other limitations; it does not establish overall method superiority or independent replication.
+
+---
+
 # Phase 2 - Revised Study
 
 The substantially revised analysis, computational workflow,

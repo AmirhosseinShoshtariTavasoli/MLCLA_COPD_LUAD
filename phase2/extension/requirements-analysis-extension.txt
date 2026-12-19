@@ -1,0 +1,5 @@
+# Install the existing Phase 2 analysis requirements in a separate environment first.
+# Observed versions for the additional Python analyses; not a full environment lock.
+numpy==1.26.4
+scipy==1.13.0
+pyreadr==0.5.9

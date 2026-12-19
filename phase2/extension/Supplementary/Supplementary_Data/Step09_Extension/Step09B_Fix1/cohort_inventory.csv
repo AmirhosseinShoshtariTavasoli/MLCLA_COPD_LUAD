@@ -1,0 +1,5 @@
+﻿cohort,arrays,expected_arrays,case,control,other,unresolved,codes_present,explicit_donor_present,repeated_or_ambiguous_code_groups,conflicting_code_groups,complete_candidate_pairs,case_candidates,control_candidates,background_all,background_common,modules_passing_coverage,prior_GSM_overlap_sum,metadata_size_coverage_gate,donor_independence_verified,selected_for_inference
+GSE47460_GPL14550,429,429,144,91,193,1,429,0,0,0,0,144,91,1375,1375,4,0,True,False,False
+GSE47460_GPL6480,153,153,75,17,61,0,153,0,0,0,0,75,17,1370,1370,4,0,False,False,False
+GSE10072_GPL96,107,107,58,49,0,0,107,0,0,0,33,33,33,1270,1270,2,0,False,False,False
+GSE43458_GPL6244,110,110,40,30,40,0,110,0,0,0,30,30,30,1555,1555,4,0,True,False,False

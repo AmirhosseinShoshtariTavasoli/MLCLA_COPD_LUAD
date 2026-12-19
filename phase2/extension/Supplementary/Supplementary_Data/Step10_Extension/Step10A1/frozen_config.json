@@ -1,0 +1,41 @@
+{
+  "analysis_scope": "retrospective donor-mapped subset sensitivity; same original 09C genes; no independent replication",
+  "bootstrap_draws": 9999,
+  "covariate_draws": 4999,
+  "covariate_seed": 2026121911,
+  "fixed_core_sizes": {
+    "12": 50,
+    "28": 66,
+    "34": 39,
+    "64": 39
+  },
+  "fixed_tested_genes": {
+    "12": 41,
+    "28": 56,
+    "34": 32,
+    "64": 36
+  },
+  "full_group_sizes": [
+    144,
+    91
+  ],
+  "group_sizes": [
+    111,
+    56
+  ],
+  "multiplicity": "exploratory distinct 4-test Holm family; unestimable p=1; original eight-test family preserved",
+  "numpy": "1.26.4",
+  "python": "3.12.3",
+  "scipy": "1.13.0",
+  "script_sha256": "57bebb1a9694a2d86c53dacc0c68c20983639bc8325957620b276a0784594de6",
+  "seed": 2026121910,
+  "source_archive_sha256": "528b786d3a8324a3e4911caed92a61d63fd9167433d8275fd5de181f43d9a212",
+  "step07a_review_sha256": "f711353c02db78695a3e7ecf2e13219d9fbf2119a299601e3af7f00e853a379f",
+  "step09b_review_sha256": "2767ec0a0f698ba49a5d1fdab902ecacde4936f1586ed8229f71835baf1a094c",
+  "step09c_review_sha256": "a35e53d075a1a20c29ab3f46ed7601a41f77bbe2165ad5980c7d141939b653d0",
+  "step09c_script_sha256": "6b8a1b53bf3d40b21b2dc3dc596c3fbc1c0c2129d419b4b7ccc9a70546ab0096",
+  "step09d_script_sha256": "3ed7c731c35c3453ed963ce802e2a80cff6819565cb9cf7b213a9cc285fc945a",
+  "step10a_review_sha256": "78d779c2f6fc76ff7ab3f076e2748526213e7a97510dd95967bd373e16c0f27b",
+  "step10a_script_sha256": "4bec13048f0fc14a9e89a8018013dbe5a3474ada3d00d5760540e5b134e43202",
+  "valid_draw_fraction": 0.99
+}
